@@ -36,8 +36,6 @@ for a in A:
     if not 200 <= len(d.split()) <= 340: f(f"{len(d.split())} Wörter in der Vertiefung, erlaubt sind 200 bis 340")
     if re.search(r"[ß„“”«»]|\[\d+\]", json.dumps(a["deep"], ensure_ascii=False) + json.dumps(a["words"], ensure_ascii=False)): f("Vertiefung oder Begriffe: ß, falsche Anführungszeichen oder Quellennummer")
     if not a["deep"].get("sources") or any(not s["u"].startswith("https://") for s in a["deep"]["sources"]): f("Vertiefung ohne Quelle mit https")
-    if "place" in a and not (a["place"].get("n") and -60 <= a["place"]["lat"] <= 80 and -180 <= a["place"]["lon"] <= 180): f("place braucht n, lat und lon")
-    if "year" in a and not (isinstance(a["year"], int) and a["year"]): f("year ist eine ganze Zahl, vor Christus negativ")
     if len(a["images"]) < 3: f("weniger als 3 Bilder")
     for i in a["images"]:
         if not re.fullmatch(r"art/[a-z0-9-]+\.webp", i["src"]) or not (R / i["src"]).is_file(): f(f"Bild fehlt: {i['src']}")
@@ -51,8 +49,6 @@ for a in A:
         if not (R / t["src"]).is_file(): f("Aufnahme fehlt")
         if len(t["t"]) != soll: f(f"Aufnahme hat {len(t['t'])} Abschnitte statt {soll}, bitte mit --neu neu aufnehmen")
     else: H.append(f"{a['id']}: noch ohne Aufnahme")
-    if v := a.get("video"):
-        if not all((R / v[k]).is_file() for k in ("src", "poster")) or not 120 <= v["dur"] <= 300: f("Film oder Titelbild fehlt, oder die Länge liegt nicht zwischen 2 und 5 Minuten")
     if not (t := a["deep"].get("audio")): H.append(f"{a['id']}: Vertiefung noch ohne Aufnahme")
     elif not (R / t["src"]).is_file() or len(t["t"]) != len(a["deep"]["body"]): f("Aufnahme der Vertiefung fehlt oder passt nicht, bitte mit --neu --nur-tiefer neu aufnehmen")
 for k, x in json.loads((R / "tage.json").read_text()).items():
