@@ -1,9 +1,11 @@
 """Hört eine Aufnahme ab und vergleicht sie Wort für Wort mit der richtigen Aussprache.
 
-So erkennt tools/stimme.py verschluckte oder fremd ausgesprochene Wörter. Braucht espeakng-loader und phonemizer-fork
-(richtige Aussprache) und lädt beim ersten Mal ein Modell zur Lauterkennung (rund 320 MB).
+So erkennt tools/stimme.py verschluckte oder fremd ausgesprochene Wörter. Zwei Ohren hören zu: eines schreibt Laute auf (feine
+Fehler), eines schreibt den Text auf wie ein Mensch, der zuhört (was hier falsch ankommt, ist wirklich falsch). Braucht espeakng-loader,
+phonemizer-fork und faster-whisper und lädt beim ersten Mal rund 800 MB Modelle.
 """
 import json, re
+from difflib import SequenceMatcher
 import numpy as np
 
 MODELL = "onnx-community/wav2vec2-lv-60-espeak-cv-ft-ONNX"
@@ -38,6 +40,8 @@ class Gehoer:
         EspeakWrapper.set_library(espeakng_loader.get_library_path()); EspeakWrapper.set_data_path(espeakng_loader.get_data_path())
         self.soll = EspeakBackend("de", with_stress=False, language_switch="remove-flags")
         self.netz = onnxruntime.InferenceSession(hf_hub_download(MODELL, "onnx/model_quantized.onnx"), providers=["CPUExecutionProvider"])
+        from faster_whisper import WhisperModel
+        self.schreiber = WhisperModel("Systran/faster-whisper-small", device="cpu", compute_type="int8")
         self.laute = {v: k for k, v in json.load(open(hf_hub_download(MODELL, "vocab.json"))).items()}
 
     def hoere(self, w, sr):
@@ -51,10 +55,10 @@ class Gehoer:
             vor = i
         return "".join(aus)
 
-    def pruefe(self, text, w, sr):
-        """Je Wort: (Wort, Fehlermass). Ab etwa 1 ist etwas deutlich falsch."""
+    def pruefe(self, text, w, sr, laute={}):
+        """Je Wort: (Wort, Fehlermass). Ab etwa 1 ist etwas deutlich falsch. laute: Lautschrift für Namen und Fremdwörter."""
         worte = re.findall(r"[^\W\d_]+", text)
-        R = [(c, i) for i, x in enumerate(self.soll.phonemize([x.replace("Cä", "Zä") for x in worte], strip=True)) for c in _klassen(x)]
+        R = [(c, i) for i, x in enumerate(laute.get(w0, p) for w0, p in zip(worte, self.soll.phonemize([x.replace("Cä", "Zä") for x in worte], strip=True))) for c in _klassen(x)]
         H = _klassen(self.hoere(w, sr)); a, b = len(R), len(H)
         if not a: return []
         D = np.zeros((a + 1, b + 1))
@@ -70,3 +74,29 @@ class Gehoer:
             elif i and abs(D[i, j] - D[i - 1, j] - _fehlt(R[i - 1][0])) < 1e-9: mass[k] += _fehlt(R[i - 1][0]); i -= 1
             else: mass[k] += _fehlt(H[j - 1]); j -= 1
         return list(zip(worte, mass))
+
+    def lautschrift(self, worte, laute={}):
+        return [_klassen(laute.get(w, p)) for w, p in zip(worte, self.soll.phonemize([w.replace("Cä", "Zä") for w in worte], strip=True))]
+
+    def mitschrift(self, text, w, sr, ausschreiben=lambda t: t, laute={}):
+        """Schreibt mit, was ankommt. Gibt die falsch verstandenen Wörter zurück und zu jedem Satz (Satzzeichen, Beginn, Ende in Sekunden)."""
+        n = int(len(w) * 16000 / sr)
+        x = np.interp(np.linspace(0, len(w) - 1, n), np.arange(len(w)), w).astype(np.float32)
+        gehoert, zeit = [], []
+        for s in self.schreiber.transcribe(x, language="de", beam_size=3, word_timestamps=True, condition_on_previous_text=False)[0]:
+            for u in s.words:
+                for y in re.findall(r"[^\W\d_]+", ausschreiben(u.word.strip())): gehoert.append(y); zeit.append((u.start, u.end))
+        soll = re.findall(r"[^\W\d_]+", text)
+        if not gehoert: return soll, []
+        A, B = self.lautschrift(soll, laute), self.lautschrift(gehoert)
+        # Laute beider Fassungen aneinanderlegen, unabhängig davon, wo das Mitgeschriebene Wörter trennt
+        a, b = [(c, i) for i, l in enumerate(A) for c in l.lower()], [(c, i) for i, l in enumerate(B) for c in l.lower()]
+        treffer, partner = [0] * len(A), {}
+        for m in SequenceMatcher(None, [c for c, _ in a], [c for c, _ in b], autojunk=False).get_matching_blocks():
+            for k in range(m.size): treffer[a[m.a + k][1]] += 1; partner[a[m.a + k][1]] = b[m.b + k][1]
+        falsch = [w for w, l, t in zip(soll, A, treffer) if l and t < .6 * len(l)]
+        saetze, i, start = [], 0, 0
+        for s in re.split(r"(?<=[.!?:])\s+(?=[A-ZÄÖÜ])", text):
+            i += len(re.findall(r"[^\W\d_]+", s))
+            if i - 1 in partner: ende = zeit[partner[i - 1]][1]; saetze.append((s[-1], start, ende)); start = ende
+        return falsch, saetze
