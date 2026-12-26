@@ -16,11 +16,30 @@ Bestehende Artikel nie löschen, ausser es wird ausdrücklich verlangt.
 ## Thema
 Das Thema ist zufällig, damit man nie weiss, was kommt. Kein Wochenplan.
 
-- `geschichte`, `schweiz`, `natur` (Tiere und Pflanzen), `koerper` (Körper und Medizin), `psychologie`, `technik` (Technik und Erfindungen), `weltall`, `kunst` (Kunst und Architektur), `essen` (Essen und Trinken), `sprache` (Sprache und Bräuche)
-- `geografie`: Welt und Länder, auch wie es anderswo zu- und hergeht
-- `persoenlichkeiten`: ein Mensch und das eine, was man über ihn wissen sollte
-- `wirtschaft`: Wirtschaft und Finanzen, zum Beispiel wie Zinsen, Marken oder Preise funktionieren
-- `alltag`: Dinge, die man jeden Tag sieht oder braucht und nie hinterfragt hat
+Es gibt 20 Themen. Jeder Artikel gehört zu genau einem. Zugeteilt wird in dieser Reihenfolge, die erste zutreffende Zeile gilt:
+
+1. `persoenlichkeiten`: Der Artikel handelt von einem bestimmten Menschen und dem einen, was man über ihn wissen sollte.
+2. `schweiz`: Die Antwort gilt nur für die Schweiz (Geschichte, Politik, Landschaft, Eigenheiten).
+3. Sonst das Fach, das die Frage beantwortet, nicht der Gegenstand. Wie ein Flugzeug fliegt, ist `wissenschaft`. Warum Billigflüge billig sind, ist `wirtschaft`.
+
+- `geschichte`: vergangene Ereignisse, Epochen, Herkunft von Dingen
+- `politik` (Politik und Recht): Staaten, Wahlen, Gesetze, internationale Organisationen. Erklären, nie Partei ergreifen.
+- `wirtschaft` (Wirtschaft und Finanzen): Geld, Preise, Firmen, Marken, Handel
+- `geografie`: Länder, Grenzen, Städte, Meere, Berge, Erdbeben und Vulkane
+- `natur` (Tiere und Pflanzen)
+- `klima` (Klima und Wetter): Wetter, Jahreszeiten, Klimawandel, Energie und Umwelt
+- `koerper` (Gesundheit): Körper, Krankheiten, Schlaf, Medikamente
+- `essen` (Ernährung): Lebensmittel, Trinken, Kochen, Nährstoffe
+- `psychologie`: Denken, Gefühle, Verhalten
+- `religion` (Religion und Bräuche): Religionen, Feiertage, Rituale
+- `technik` (Technologie): Geräte, Internet, Verkehrsmittel, Erfindungen, ohne künstliche Intelligenz
+- `ki` (Künstliche Intelligenz)
+- `wissenschaft` (Physik und Chemie): Naturgesetze und Stoffe, auch im Alltag
+- `weltall` (Weltraum): Sterne, Planeten, Raumfahrt
+- `kunst` (Kunst und Architektur): Bilder, Bauten, Gestaltung, Bücher
+- `musik` (Musik und Film)
+- `sprache`: Wörter, Redensarten, Schrift
+- `sport`: Regeln, Rekorde, Hintergründe, keine Resultate vom Wochenende
 
 `thema.py` lost nur das Themengebiet aus. Die Frage dazu wählt der Lauf selbst, und zwar sorgfältig. Zuerst fünf Fragen notieren, dann die beste nehmen.
 
@@ -36,7 +55,7 @@ Eine Frage taugt, wenn alle vier Punkte stimmen:
 
 Nicht geeignet sind Kuriositäten ohne Bezug und Fragen, die sich niemand stellt. Beispiele, die nicht gut ankamen: Warum malen Forscher Kühen Zebrastreifen auf? Warum meldete man den Bienen den Tod des Imkers? Warum mietete man im 18. Jahrhundert eine Ananas?
 
-Kein Sport, nichts, was schon in `articles.json` steht. Tagespolitik nur als kurzer Bezug, sachlich und ohne Partei zu ergreifen. Nicht jeder Titel muss mit "Warum" beginnen.
+Nichts, was schon in `articles.json` steht. Tagespolitik nur als kurzer Bezug, sachlich und ohne Partei zu ergreifen. Nicht jeder Titel muss mit "Warum" beginnen.
 
 ## Text
 - Deutsch in Schweizer Schreibweise (ss statt ß), gerade Anführungszeichen, nicht gendern, keine Namen des Lesers.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="ki">
+<ellipse cx="500" cy="716" rx="220" ry="24" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#klein)"><g fill="#cfa863"><rect x="356" y="118" width="26" height="560" rx="10"/><rect x="428" y="118" width="26" height="560" rx="10"/><rect x="546" y="118" width="26" height="560" rx="10"/><rect x="618" y="118" width="26" height="560" rx="10"/><rect x="220" y="254" width="560" height="26" rx="10"/><rect x="220" y="326" width="560" height="26" rx="10"/><rect x="220" y="444" width="560" height="26" rx="10"/><rect x="220" y="516" width="560" height="26" rx="10"/></g></g>
+<g filter="url(#gross)"><rect x="286" y="184" width="428" height="428" rx="54" fill="#24384d"/></g>
+<g filter="url(#klein)"><rect x="350" y="248" width="300" height="300" rx="34" fill="#5b879b"/></g>
+<g filter="url(#klein)"><path d="M482,302 Q502.2,393.8 594,414 Q502.2,434.2 482,526 Q461.8,434.2 370,414 Q461.8,393.8 482,302Z" fill="#fffdf8"/><path d="M592,264 Q599.6,298.4 634,306 Q599.6,313.6 592,348 Q584.4,313.6 550,306 Q584.4,298.4 592,264Z" fill="#eadfca"/></g><circle cx="322" cy="220" r="10" fill="#5b879b"/>
+</svg>

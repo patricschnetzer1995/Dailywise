@@ -8,7 +8,7 @@ import {fileURLToPath} from "node:url";
 const root=join(dirname(fileURLToPath(import.meta.url)),".."),Q=join(root,"art/quelle"),Z=join(root,"art");
 
 export const FARBEN={weiss:"#fffdf8",papier:"#f6f1e7",creme:"#eadfca",sand:"#d9c7a5",ocker:"#cfa863",terra:"#c78468",rost:"#a3604a",rose:"#dfb6a7",salbei:"#afbea2",moos:"#7f9775",wald:"#506752",nebel:"#cddce2",himmel:"#a5c3d1",petrol:"#5b879b",blau:"#28527a",nacht:"#24384d",flieder:"#cbbfd3",pflaume:"#8d7796",stein:"#bcb6aa",grau:"#777a7d",tinte:"#2f3133",holz:"#95745a",dunkelholz:"#5f4837",haut:"#e2c3a5",hautdunkel:"#b08263"};
-export const GRUND={geschichte:"#ece2d3",schweiz:"#efdfd8",geografie:"#dce7ea",persoenlichkeiten:"#eadfdc",natur:"#e1e8d9",koerper:"#f1e0da",psychologie:"#e6e0eb",technik:"#dee5ea",weltall:"#dcdfeb",wirtschaft:"#e7e5d5",alltag:"#f0e6d6",kunst:"#eee1d2",essen:"#f2e8d2",sprache:"#ebe1e5"};
+export const GRUND={geschichte:"#ece2d3",schweiz:"#efdfd8",geografie:"#dce7ea",persoenlichkeiten:"#eadfdc",natur:"#e1e8d9",koerper:"#f1e0da",psychologie:"#e6e0eb",technik:"#dee5ea",weltall:"#dcdfeb",wirtschaft:"#e7e5d5",politik:"#e2e4ea",klima:"#dbe7ec",ki:"#e2e1ee",wissenschaft:"#dfeae6",musik:"#f0e2dc",religion:"#efe4d4",sport:"#dfe9dc",kunst:"#eee1d2",essen:"#f2e8d2",sprache:"#ebe1e5"};
 
 const vol=(id,r,dx,dy,hell,dunkel,sr,sy,so)=>`<filter id="${id}" filterUnits="userSpaceOnUse" x="-60" y="-60" width="1120" height="920" color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceAlpha" stdDeviation="${r}" result="b"/>
