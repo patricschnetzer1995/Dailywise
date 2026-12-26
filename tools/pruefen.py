@@ -16,7 +16,7 @@ for a in A:
     if entwurf: H.append(f"{a['id']}: noch ein Entwurf"); a = {"deep": {"body": [{"p": "x " * 200}], "sources": [{"u": "https://"}]}, "words": [], "rel": [], **a}
     if fehlt := [k for k in ("id", "date", "topic", "title", "short", "images", "body", "tell", "more", "sources", "talk", "quiz", "deep", "words", "rel") if not a.get(k) and not (entwurf and k in ("words", "rel"))]:
         f(f"Felder fehlen: {fehlt}"); continue
-    if not re.fullmatch(r"[a-z0-9-]+", a["id"]) or a["id"] in ("heute", "archiv", "themen", "mehr", "woche", "merk", "karte", "zeit", "wissen", "duell", "wunsch", "warum") or re.match(r"(t-|d-|q\d+$)", a["id"]): f("id ungültig")
+    if not re.fullmatch(r"[a-z0-9-]+", a["id"]) or a["id"] in ("heute", "archiv", "themen", "mehr", "woche", "merk", "karte", "zeit", "wissen", "duell", "wunsch", "warum", "quiz") or re.match(r"(t-|d-|q\d+$)", a["id"]): f("id ungültig")
     date.fromisoformat(a["date"])
     if a["topic"] not in THEMEN: f("Thema unbekannt")
     text = " ".join([a["title"], a["short"], a["tell"]] + [b.get("p", b.get("h", "")) for b in a["body"]] + [i["alt"] + i["cap"] for i in a["images"]] + [a["talk"]] + [x for q in a["quiz"] for x in (q["q"], q["e"], *q["a"])])
