@@ -49,7 +49,7 @@
 {"q": "Warum sank die durchschnittliche Arbeitszeit in Japan so stark?", "a": ["Weil Vollzeitstellen verboten wurden", "Weil alle nur noch vier Tage arbeiten", "Weil mehr Menschen Teilzeit arbeiten"], "r": 2, "e": "Teilzeit drückt den Durchschnitt, die Arbeitszeit der Festangestellten änderte sich seit den 2000er-Jahren wenig."},
 {"q": "Was bedeutet das japanische Wort Karoshi?", "a": ["Tod durch Überarbeitung", "Anstellung auf Lebenszeit", "Ausflug mit der Firma"], "r": 0, "e": "Das Wort steht für Menschen, die an den Folgen von zu viel Arbeit sterben."}],
 "audio":{"src": "audio/japan-arbeit.m4a", "dur": 182.5, "t": [0.25, 3.28, 12.68, 28.72, 31.91, 56.99, 58.8, 74.93, 87.61, 105.34, 107.48, 127.72, 149.49, 151.53, 176.93]},
-"kurz":{"p": "In Japan galt lange ein Tausch: Die Firma vermeidet Entlassungen, dafür machen die Angestellten Überstunden, wenn viel zu tun ist. Dazu kommt, dass die Aufgaben oft unklar sind und man nie richtig fertig ist. Verbindliche Obergrenzen gibt es erst seit 2019. Im Durchschnitt arbeiten Japaner heute sogar weniger als Amerikaner. Das liegt aber stark an der Teilzeit. 15 Prozent arbeiten immer noch mindestens 49 Stunden pro Woche."}},
+"kurz":{"p": "In Japan galt lange ein Tausch: Die Firma vermeidet Entlassungen, dafür machen die Angestellten Überstunden, wenn viel zu tun ist. Dazu kommt, dass die Aufgaben oft unklar sind und man nie richtig fertig ist. Verbindliche Obergrenzen gibt es erst seit 2019. Im Durchschnitt arbeiten Japaner heute sogar weniger als Amerikaner. Das liegt aber stark an der Teilzeit. 15 Prozent arbeiten immer noch mindestens 49 Stunden pro Woche.", "audio": {"src": "audio/japan-arbeit-kurz.m4a", "dur": 32.2, "t": [0.25, 3.29]}}},
 
 {"id":"ruanda",
 "date":"2026-12-28",
