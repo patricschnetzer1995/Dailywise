@@ -1,4 +1,55 @@
 [
+{"id":"ruanda",
+"date":"2026-12-28",
+"topic":"geschichte",
+"title":"Warum schaute die Welt beim Völkermord in Ruanda zu?",
+"short":"Weil Warnungen liegen blieben und keine Grossmacht eingreifen wollte. In rund 100 Tagen wurden über 800'000 Menschen getötet.",
+"images":[
+{"src": "art/ruanda-1.webp", "alt": "Eine Flamme in einer Steinschale vor grünen Hügeln", "cap": "In Kigali brennt jedes Jahr ab dem 7. April während 100 Tagen eine Flamme für die Opfer."},
+{"src": "art/ruanda-2.webp", "alt": "Karte von Ruanda mit den Nachbarländern und der Hauptstadt Kigali", "cap": "Ruanda liegt mitten in Afrika und ist kleiner als die Schweiz."},
+{"src": "art/ruanda-3.webp", "alt": "25 Helme in fünf Reihen, nur drei davon sind blau", "cap": "Jeder Helm steht für rund 100 Blauhelme. Mitten im Völkermord blieben nur die drei blauen übrig."}],
+"body":[
+{"p": "Frühling 1994. In Ruanda werden Menschen von Soldaten, Milizen und auch von den eigenen Nachbarn getötet. Die Opfer sind vor allem Tutsi, dazu Hutu, die sich gegen das Morden stellen. Nach rund 100 Tagen sind über 800'000 Menschen tot.[1] Soldaten der UNO waren die ganze Zeit im Land."},
+{"h": "Wie aus Nachbarn Feinde wurden"},
+{"p": "Hutu und Tutsi lebten lange mit gemeinsamen Traditionen zusammen. Die Kolonialmächte Deutschland und Belgien bevorzugten die Minderheit der Tutsi und begründeten das rassistisch. Belgien schrieb die Gruppe sogar in die Ausweise. So wurde aus einer Zugehörigkeit eine feste Grenze.[1] Vor dem Völkermord hetzten Radiosender monatelang gegen die Tutsi.[1] Forscher schätzen, dass ein einziger Sender rund ein Zehntel der Gewalt mitverursachte.[2]"},
+{"fig": 1},
+{"h": "Die Warnung kam früh"},
+{"p": "Am 11. Januar 1994, drei Monate vorher, schickte der Kommandant der Blauhelme eine dringende Nachricht nach New York. Roméo Dallaire hatte einen Informanten. Milizen könnten in 20 Minuten bis zu 1000 Tutsi töten, sagte dieser. Dallaire wollte ihre Waffenlager ausheben. Die Zentrale lehnte ab.[3] Sie wollte alles vermeiden, was zu einem Einsatz von Gewalt führen könnte.[4]"},
+{"p": "Am 6. April wurde das Flugzeug des Präsidenten abgeschossen, von wem, ist bis heute umstritten.[5] Dann begann das Morden. Rund 2000 Menschen flüchteten in eine Schule, in der Blauhelme stationiert waren. Als diese abzogen, wurden viele von ihnen getötet.[4]"},
+{"h": "Warum niemand half"},
+{"p": "Kurz zuvor waren Einsätze in Somalia gescheitert. Der Sicherheitsrat scheute darum ein neues Risiko.[4] Als belgische Blauhelme ermordet wurden, zog Belgien seine Truppe ab.[4] Am 21. April verkleinerte die UNO die Mission von rund 2500 auf 270 Soldaten.[1][6]"},
+{"fig": 2},
+{"p": "In den USA mieden Beamte wochenlang das Wort Völkermord. In einem internen Papier stand der Grund: Es könnte die Regierung verpflichten, etwas zu tun.[7]"},
+{"h": "Was danach kam"},
+{"p": "Im Juli besiegte eine Rebellenarmee, die von Tutsi geführt wurde, die Regierung und beendete den Völkermord.[5] Die UNO liess ihr Verhalten später untersuchen. Das Urteil: Es fehlte an Mitteln und am Willen. Schon 2500 gut eingesetzte Soldaten hätten die Massaker stoppen oder wenigstens begrenzen können.[4] US-Präsident Bill Clinton sagte 1998 in Kigali, man habe nicht schnell genug gehandelt und das Verbrechen nicht beim Namen genannt.[8]"}],
+"tell":"Drei Monate vor dem Völkermord in Ruanda warnte der Kommandant der Blauhelme die UNO. Sie liess ihn nicht handeln.",
+"deep":{"body": [{"h": "Der Hauptmann, der trotzdem fuhr"}, {"p": "Mbaye Diagne war Hauptmann aus dem Senegal und Verbindungsoffizier der UNO. Ganz am Anfang brachte er die Kinder der ermordeten Premierministerin in Sicherheit. Danach fuhr er gegen die Vorschriften immer wieder allein durch Kigali. Er versteckte Tutsi in seinem Auto und brachte sie an Orte, die von der UNO bewacht wurden."}, {"p": "Wie viele er rettete, weiss niemand genau. Die Schätzungen reichen von 400 bis über 1000 Menschen. Am 31. Mai 1994 tötete ihn eine Granate an einer Strassensperre. Seit 2014 trägt eine Medaille der UNO für aussergewöhnlichen Mut seinen Namen."}, {"h": "Das erste Urteil wegen Völkermord"}, {"p": "Noch 1994 schuf die UNO ein eigenes Gericht für Ruanda, mit Sitz in Tansania. 1998 verurteilte es den Bürgermeister Jean-Paul Akayesu. Es war das erste Mal, dass ein internationales Gericht jemanden wegen Völkermord schuldig sprach. Das Gericht hielt auch fest, dass Vergewaltigung ein Mittel des Völkermords sein kann. Später wurden Verantwortliche einer Zeitung und eines Radiosenders verurteilt, weil sie zum Morden aufgerufen hatten."}, {"h": "Gericht im Dorf"}, {"p": "Hunderttausende hatten mitgemacht, viel zu viele für gewöhnliche Gerichte. Ruanda setzte darum Dorfgerichte ein, die Gacaca heissen. Bis 2012 behandelten sie über eine Million Fälle. Menschenrechtler kritisierten, dass manche Urteile nicht glaubwürdig waren. Auch Verbrechen der siegreichen Rebellen kamen dort nicht zur Sprache."}, {"p": "Heute steht in ruandischen Ausweisen nicht mehr, ob jemand Hutu oder Tutsi ist."}], "sources": [{"t": "Mbaye Diagne", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Mbaye_Diagne"}, {"t": "The Rwanda Genocide", "s": "Holocaust-Museum der USA", "u": "https://encyclopedia.ushmm.org/content/en/article/the-rwanda-genocide"}, {"t": "Gedenken an den Völkermord in Ruanda", "s": "Bundeszentrale für politische Bildung", "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/307318/gedenken-an-den-voelkermord-in-ruanda/"}, {"t": "Rwanda commemorates 30 years since genocide", "s": "Al Jazeera, 2024", "u": "https://www.aljazeera.com/news/2024/4/7/rwanda-holds-weeklong-mourning-to-commemorate-1994-genocide"}]},
+"words":[
+{"w": "Milizen", "e": "Bewaffnete Gruppen, die nicht zur regulären Armee gehören. In Ruanda hiess eine davon Interahamwe."},
+{"w": "Blauhelme", "e": "Soldaten, die verschiedene Länder der UNO ausleihen, um einen Frieden zu überwachen. Ihre Helme sind hellblau."},
+{"w": "Sicherheitsrat", "e": "Das mächtigste Gremium der UNO. Seine 15 Mitglieder entscheiden über Einsätze und Strafmassnahmen."}],
+"more":{"t": "Gedenken an den Völkermord in Ruanda", "s": "Bundeszentrale für politische Bildung", "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/307318/gedenken-an-den-voelkermord-in-ruanda/"},
+"sources":[
+{"t": "Gedenken an den Völkermord in Ruanda", "s": "Bundeszentrale für politische Bildung", "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/307318/gedenken-an-den-voelkermord-in-ruanda/"},
+{"t": "Propaganda and Conflict: Evidence from the Rwandan Genocide", "s": "Harvard Kennedy School", "u": "https://www.hks.harvard.edu/publications/propaganda-and-conflict-evidence-rwandan-genocide"},
+{"t": "The Genocide Fax", "s": "Holocaust-Museum der USA", "u": "https://www.ushmm.org/id/genocide-prevention/countries/rwanda/turning-points/genocide-fax-part-i"},
+{"t": "Report of the independent inquiry into the actions of the UN during the 1994 genocide", "s": "Untersuchungsbericht der UNO, 1999", "u": "https://reliefweb.int/report/rwanda/report-independent-inquiry-actions-united-nations-during-1994-genocide-rwanda"},
+{"t": "The Rwanda Genocide", "s": "Holocaust-Museum der USA", "u": "https://encyclopedia.ushmm.org/content/en/article/the-rwanda-genocide"},
+{"t": "Canadian Peacekeepers in Rwanda", "s": "The Canadian Encyclopedia", "u": "https://www.thecanadianencyclopedia.ca/en/article/canadian-peacekeepers-in-rwanda"},
+{"t": "The US and the Genocide in Rwanda 1994", "s": "National Security Archive", "u": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB53/"},
+{"t": "Text of Clinton's Rwanda Speech", "s": "CBS News, 1998", "u": "https://www.cbsnews.com/news/text-of-clintons-rwanda-speech/"}],
+"rel":[
+"zuschauer",
+"veto"],
+"place":{"n": "Kigali", "lat": -1.95, "lon": 30.06},
+"year":1994,
+"aussprache":{"Roméo Dallaire": "Romeo Dallähr", "Dallaire": "Dallähr", "Mbaye Diagne": "Mbai Djanje", "Jean-Paul Akayesu": "Schon Pol Akajesu", "Gacaca": "Gatschatscha", "Bill Clinton": "Bill Klinten", "New York": "Nju Jork", "Tutsi": "Tutsi", "UNO": "Uno", "US-Präsident": "U Es Präsident"},
+"talk":"Wann sollte die Welt in einem fremden Land eingreifen, und wer soll das entscheiden?",
+"quiz":[
+{"q": "Wie reagierte die UNO-Zentrale, als sie Anfang 1994 vor einem Massenmord in Ruanda gewarnt wurde?", "a": ["Sie schickte sofort Verstärkung", "Sie liess den Kommandanten nicht handeln", "Sie machte die Warnung öffentlich"], "r": 1, "e": "Roméo Dallaire wollte Waffenlager ausheben, die Zentrale lehnte ab."},
+{"q": "Warum mieden Beamte der USA 1994 das Wort Völkermord?", "a": ["Die Lage in Ruanda war völlig unbekannt", "Ruanda hatte sie darum gebeten", "Es hätte sie zum Handeln verpflichten können"], "r": 2, "e": "Das steht so in einem internen Papier vom Mai 1994."},
+{"q": "Wer schrieb in Ruanda die Zugehörigkeit zu Hutu oder Tutsi in die Ausweise?", "a": ["Die Kolonialmacht Belgien", "Die UNO", "Die Rebellen nach ihrem Sieg"], "r": 0, "e": "So wurde aus einer Zugehörigkeit über Jahrzehnte eine feste Grenze."}]},
+
 {"id":"bienen",
 "date":"2026-12-27",
 "topic":"natur",
@@ -375,7 +426,8 @@
 {"q": "Was machte die Mona Lisa weltberühmt?", "a": ["Ihr hoher Verkaufspreis", "Ein Film über Leonardo", "Der Diebstahl von 1911"], "r": 2, "e": "Zwei Jahre lang berichteten die Zeitungen, und das Bild tauchte auf Postkarten und in Karikaturen auf."},
 {"q": "Wo war die Mona Lisa nach dem Diebstahl zwei Jahre lang?", "a": ["Unter einem Bett in Paris", "In einem Keller in Rom", "Auf einem Schiff nach Amerika"], "r": 0, "e": "Der Dieb Vincenzo Peruggia bewahrte sie in seiner Wohnung auf."},
 {"q": "Wie kam die Mona Lisa ursprünglich nach Frankreich?", "a": ["Napoleon raubte sie", "Ein französischer König kaufte sie", "Italien schenkte sie her"], "r": 1, "e": "Darum war die Ausrede des Diebs falsch, er bringe gestohlene Kunst nach Italien zurück."}],
-"audio":{"src": "audio/monalisa.m4a", "dur": 142.8, "t": [0.25, 3.56, 9.52, 20.2, 21.9, 47.52, 49.63, 75.29, 76.89, 114.04, 115.74, 135.37]}},
+"audio":{"src": "audio/monalisa.m4a", "dur": 142.8, "t": [0.25, 3.56, 9.52, 20.2, 21.9, 47.52, 49.63, 75.29, 76.89, 114.04, 115.74, 135.37]},
+"video":{"src": "video/monalisa.mp4", "poster": "video/monalisa.webp", "dur": 148.3}},
 
 {"id":"regenwahrscheinlichkeit",
 "date":"2026-12-19",
@@ -417,7 +469,8 @@
 "quiz":[
 {"q": "Was heissen 30 Prozent Regenwahrscheinlichkeit?", "a": ["In drei von zehn ähnlichen Fällen regnet es", "Es regnet während 30 Prozent des Tages", "Es regnet in 30 Prozent der Stadt"], "r": 0, "e": "Die Zahl sagt nur, wie wahrscheinlich Regen ist, nicht wie lange oder wie stark."},
 {"q": "Der Tag hat 80 Prozent Regenrisiko, eine einzelne Stunde nur 25. Was gilt?", "a": ["Eine der beiden Zahlen ist falsch", "Beides kann gleichzeitig stimmen", "Es regnet genau eine Stunde lang"], "r": 1, "e": "Je länger der Zeitraum, desto eher regnet es irgendwann."},
-{"q": "Wie wahrscheinlich ist eine Sechs beim Würfeln?", "a": ["Rund 6 Prozent", "Rund 30 Prozent", "Rund 17 Prozent"], "r": 2, "e": "Eine von sechs Seiten sind knapp 17 Prozent. So oft trifft auch eine Regenprognose von 17 Prozent ein."}]},
+{"q": "Wie wahrscheinlich ist eine Sechs beim Würfeln?", "a": ["Rund 6 Prozent", "Rund 30 Prozent", "Rund 17 Prozent"], "r": 2, "e": "Eine von sechs Seiten sind knapp 17 Prozent. So oft trifft auch eine Regenprognose von 17 Prozent ein."}],
+"audio":{"src": "audio/regenwahrscheinlichkeit.m4a", "dur": 141.1, "t": [0.25, 3.94, 10.26, 23.03, 24.56, 40.54, 42.97, 69.97, 71.97, 93.87, 95.67, 132.25]}},
 
 {"id":"halluzination",
 "date":"2026-12-18",
@@ -692,7 +745,8 @@
 "quiz":[
 {"q": "Was zeigten 23 Versuche zu Zucker und dem Verhalten von Kindern?", "a": ["Zucker macht Kinder müde", "Zucker macht sie zappelig", "Zucker verändert das Verhalten nicht"], "r": 2, "e": "Weder Kinder noch Eltern wussten jeweils, ob es Zucker oder Süssstoff war."},
 {"q": "Was geschah, als Mütter glaubten, ihr Kind habe Zucker gegessen?", "a": ["Sie fanden es zappeliger", "Sie bemerkten keinen Unterschied", "Sie fanden es ruhiger"], "r": 0, "e": "In Wahrheit hatte das Kind gar keinen Zucker bekommen. Die Erwartung veränderte den Blick."},
-{"q": "Wie viel Zucker isst man in der Schweiz durchschnittlich pro Tag?", "a": ["Rund 30 Gramm", "Rund 90 Gramm", "Rund 200 Gramm"], "r": 1, "e": "Empfohlen sind höchstens etwa 50 Gramm."}]},
+{"q": "Wie viel Zucker isst man in der Schweiz durchschnittlich pro Tag?", "a": ["Rund 30 Gramm", "Rund 90 Gramm", "Rund 200 Gramm"], "r": 1, "e": "Empfohlen sind höchstens etwa 50 Gramm."}],
+"audio":{"src": "audio/zucker.m4a", "dur": 151.2, "t": [0.25, 3.81, 9.29, 21.5, 22.95, 62.97, 64.77, 96.52, 98.26, 122.07, 123.77, 143.85]}},
 
 {"id":"ostern",
 "date":"2026-12-12",
@@ -737,7 +791,8 @@
 "quiz":[
 {"q": "Wann ist Ostern?", "a": ["Am letzten Sonntag im März", "Am Sonntag nach dem ersten Vollmond im Frühling", "Genau 100 Tage nach Weihnachten"], "r": 1, "e": "Darum wandert das Fest zwischen dem 22. März und dem 25. April."},
 {"q": "Warum richtet sich Ostern nach dem Mond?", "a": ["Wegen des jüdischen Passahfests", "Wegen der Fasnacht", "Wegen der römischen Kaiser"], "r": 0, "e": "Passah beginnt beim ersten Vollmond im Frühling, und Jesus starb nach der Überlieferung um diese Zeit."},
-{"q": "Warum feiern orthodoxe Kirchen Ostern meist später?", "a": ["Sie zählen ab Pfingsten", "Sie warten zwei Vollmonde ab", "Sie rechnen mit dem alten julianischen Kalender"], "r": 2, "e": "Manchmal fallen beide Termine trotzdem zusammen, zum Beispiel 2025."}]},
+{"q": "Warum feiern orthodoxe Kirchen Ostern meist später?", "a": ["Sie zählen ab Pfingsten", "Sie warten zwei Vollmonde ab", "Sie rechnen mit dem alten julianischen Kalender"], "r": 2, "e": "Manchmal fallen beide Termine trotzdem zusammen, zum Beispiel 2025."}],
+"audio":{"src": "audio/ostern.m4a", "dur": 160.1, "t": [0.25, 3.65, 10.1, 21.55, 23.46, 59.18, 60.83, 86.64, 89.28, 124.43, 126.39, 152.45]}},
 
 {"id":"geburtstagslied",
 "date":"2026-12-11",
@@ -781,7 +836,8 @@
 "quiz":[
 {"q": "Wofür war die Melodie von Happy Birthday ursprünglich gedacht?", "a": ["Als Gruss für Kindergartenkinder", "Als Werbung für eine Bäckerei", "Als Hymne einer Schule"], "r": 0, "e": "1893 hiess das Lied Good Morning to All, also guten Morgen allerseits."},
 {"q": "Warum durfte der Verlag für Happy Birthday kein Geld verlangen?", "a": ["Das Lied war zu kurz", "Er hatte zu spät geklagt", "Er besass kein Recht am Text"], "r": 2, "e": "Geschützt war nur eine Fassung mit Klavierbegleitung von 1935."},
-{"q": "Wann wird ein Lied in der EU frei?", "a": ["10 Jahre nach der ersten Aufnahme", "70 Jahre nach dem Tod der Urheber", "Sobald es alle kennen"], "r": 1, "e": "Bei Happy Birthday war das Ende 2016 so weit."}]},
+{"q": "Wann wird ein Lied in der EU frei?", "a": ["10 Jahre nach der ersten Aufnahme", "70 Jahre nach dem Tod der Urheber", "Sobald es alle kennen"], "r": 1, "e": "Bei Happy Birthday war das Ende 2016 so weit."}],
+"audio":{"src": "audio/geburtstagslied.m4a", "dur": 151.1, "t": [0.25, 4.16, 10.01, 19.61, 21.77, 45.95, 47.96, 74.52, 76.54, 116.45, 118.04, 142.03]}},
 
 {"id":"eis",
 "date":"2026-12-10",
