@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="koerper">
+<ellipse cx="500" cy="716" rx="370" ry="20" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><rect x="330" y="84" width="340" height="250" rx="16" fill="#fffdf8"/></g>
+<rect x="350" y="104" width="300" height="210" rx="6" fill="#24384d"/>
+<g fill="#fffdf8"><circle cx="392" cy="140" r="3"/><circle cx="440" cy="182" r="2.4"/><circle cx="410" cy="244" r="3"/><circle cx="476" cy="134" r="2.4"/><circle cx="470" cy="268" r="2.4"/><circle cx="622" cy="136" r="2.6"/><circle cx="620" cy="262" r="3"/><circle cx="540" cy="284" r="2.4"/></g>
+<circle cx="572" cy="196" r="62" fill="#eadfca" opacity=".16"/>
+<path d="M590,152 A46,46 0 1 0 612,218 A38,38 0 1 1 590,152Z" fill="#eadfca"/>
+<path d="M500,104 V314" stroke="#fffdf8" stroke-width="10"/>
+<g filter="url(#gross)"><rect x="150" y="392" width="34" height="322" rx="14" fill="#95745a"/><rect x="816" y="500" width="34" height="214" rx="14" fill="#95745a"/><rect x="166" y="612" width="668" height="52" rx="12" fill="#95745a"/></g>
+<g filter="url(#gross)"><rect x="184" y="556" width="632" height="66" rx="24" fill="#fffdf8"/></g>
+<g filter="url(#gross)"><path d="M196,512 Q190,476 232,478 L372,488 Q408,492 404,530 Q402,562 368,562 L228,562 Q198,560 196,512Z" fill="#fffdf8"/></g>
+<g filter="url(#klein)"><path d="M252,484 Q244,424 304,412 Q352,406 366,440 L352,486 L300,512 Q262,516 252,484Z" fill="#5f4837"/><path d="M318,446 Q352,424 380,446 Q388,454 388,466 Q398,474 390,482 Q392,508 368,514 Q340,520 322,504 Q306,474 318,446Z" fill="#e2c3a5"/><ellipse cx="318" cy="484" rx="11" ry="15" fill="#e2c3a5"/></g>
+<path d="M296,424 Q330,402 372,436 Q338,436 314,462 Q300,452 296,424Z" fill="#5f4837"/>
+<g filter="url(#gross)"><path d="M352,566 Q352,506 400,480 Q440,452 500,462 Q566,474 622,450 Q664,436 706,470 Q740,500 786,506 Q822,512 822,556 L822,612 Q822,634 800,634 L372,634 Q352,632 352,606Z" fill="#28527a"/><path d="M356,560 Q356,508 400,482 Q428,464 452,462 Q428,514 434,634 L372,634 Q352,632 352,606Z" fill="#a5c3d1"/></g>
+<g stroke="#5b879b" stroke-width="7" opacity=".75" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M524,480 Q506,540 520,604"/><path d="M640,470 Q612,520 622,600"/><path d="M722,506 Q704,550 712,606"/></g>
+</svg>

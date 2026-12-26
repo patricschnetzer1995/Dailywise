@@ -6,7 +6,9 @@
 "title":"Warum brauchen wir Schlaf?",
 "short":"Weil das Gehirn nachts Platz für Neues schafft und Erinnerungen festigt und weil die Abwehr ohne Schlaf schwächer wird. Ganz geklärt ist die Frage bis heute nicht.",
 "images":[
-{"src": "art/thema-koerper.webp", "alt": "Zeichnung zum Thema Gesundheit", "cap": "Mehr Bilder folgen in Kürze."}],
+{"src": "art/schlafen-1.webp", "alt": "Ein Mensch schläft unter einer blauen Decke, durch das Fenster scheint der Mond", "cap": "Von aussen sieht man fast nichts. Im Gehirn herrscht nachts trotzdem Betrieb."},
+{"src": "art/schlafen-2.webp", "alt": "Memory-Karten auf einem Tisch, zwei zeigen den gleichen Schmetterling, daneben liegt eine Rose", "cap": "Memory mit Rosenduft: Mit diesem Versuch zeigten Forscher in Lübeck, wie der Tiefschlaf Erinnerungen festigt."},
+{"src": "art/schlafen-3.webp", "alt": "Eine Schachtel mit Taschentüchern neben einem Fläschchen mit Nasentropfen", "cap": "Im Versuch kamen die Schnupfenviren als Nasentropfen. Wer wenig geschlafen hatte, wurde eher krank."}],
 "body":[
 {"p": "Am 8. Januar 1964 darf Randy Gardner endlich ins Bett. Der 17-Jährige aus San Diego ist seit 264 Stunden wach, elf Tage lang, für einen Wettbewerb junger Forscher.[1] Kurz vor dem Ende sollte er von 100 immer wieder sieben abziehen. Bei 65 hörte er auf. Er hatte vergessen, was er gerade tat.[2]"},
 {"h": "Elf Tage ohne Nacht"},
@@ -14,17 +16,28 @@
 {"p": "Wie gefährlich, zeigte ein Versuch mit zehn Ratten. Die Forscher hielten sie dauernd wach. Nach 11 bis 32 Tagen waren alle tot oder so schwach, dass man sie tötete. Sie hatten mehr gefressen und trotzdem abgenommen. Eine eindeutige Todesursache fand niemand.[3]"},
 {"h": "Das Gehirn schafft Platz"},
 {"p": "Einen Teil der Antwort suchen Chiara Cirelli und Giulio Tononi an der Universität von Wisconsin im Kopf. Bei Mäusen wurden dort 6920 Synapsen vermessen, die Kontaktstellen zwischen den Nervenzellen. Nach einigen Stunden Schlaf waren sie im Schnitt 18 Prozent kleiner. Die Erklärung der beiden: Am Tag werden die Kontakte durch neue Eindrücke stärker. Nachts schrumpfen sie, damit am nächsten Tag wieder Platz zum Lernen ist.[4]"},
+{"fig": 1},
 {"p": "Zugleich festigt der Schlaf, was bleiben soll. In Lübeck spielten 18 Freiwillige abends eine Art Memory und rochen dabei Rosenduft. Wer den Duft im Tiefschlaf nochmals in die Nase bekam, fand am Morgen deutlich mehr Paare.[5]"},
 {"h": "Streit um die Müllabfuhr"},
 {"p": "Oft heisst es, der Schlaf spüle auch Giftstoffe aus dem Gehirn. Die These stützt sich auf eine Studie an Mäusen von 2013. Elf Jahre später massen Forscher in London das Gegenteil: Ein Farbstoff verschwand bei schlafenden Mäusen langsamer als bei wachen. Maiken Nedergaard, von der die These stammt, nennt die neue Studie irreführend.[6]"},
 {"h": "Schnupfen auf Bestellung"},
 {"p": "Klarer ist, was kurze Nächte mit der Abwehr machen. In den USA bekamen 164 Freiwillige Schnupfenviren in die Nase. Wer in der Woche davor weniger als sechs Stunden pro Nacht geschlafen hatte, erkältete sich gut viermal so leicht wie jemand mit mehr als sieben Stunden.[7]"},
+{"fig": 2},
 {"p": "Mindestens sieben Stunden empfehlen Fachleute den Erwachsenen.[8] Vielen gelingt das schlecht: In der Schweiz berichtete 2022 rund ein Drittel der Bevölkerung von Schlafstörungen.[9] Auch Randy Gardner traf es. Jahrzehnte nach seinem Rekord lag er nachts fünf, sechs Stunden wach und schlief dann eine Viertelstunde.[1]"}],
 "tell":"1964 blieb ein 17-Jähriger elf Tage wach. Am Schluss konnte er nicht mehr von 100 in Siebnerschritten rückwärts zählen, weil er vergass, was er gerade tat.",
 "merk":[
 "Im Schlaf schafft das Gehirn Platz zum Lernen und festigt Erinnerungen, und die Abwehr bleibt stark.",
 "Wer weniger als sechs Stunden schläft, erkältet sich gut viermal so leicht wie jemand mit über sieben Stunden.",
 "Fachleute empfehlen Erwachsenen mindestens sieben Stunden Schlaf pro Nacht."],
+"deep":{"body": [{"h": "Schlafen ohne Gehirn"}, {"p": "Die Qualle Cassiopea liegt mit dem Schirm nach unten am Meeresboden und pumpt vor sich hin. Ein Gehirn hat sie nicht, nur ein loses Netz aus Nervenzellen. Trotzdem schläft sie. Das berichteten Forscher vom Caltech in Kalifornien 2017."}, {"p": "Nachts pumpt das Tier rund ein Drittel seltener als am Tag. Hebt man es vom Boden weg, reagiert es verzögert, als müsste es zuerst wach werden. Und wenn ein Wasserstrahl es die halbe Nacht stört, ist es am nächsten Tag träge. Das sind die gleichen Zeichen, an denen man Schlaf auch bei anderen Tieren erkennt."}, {"p": "Quallen und Menschen trennen rund 600 Millionen Jahre Entwicklung. Der Schlaf könnte also älter sein als das Gehirn."}, {"h": "Eine Hälfte bleibt wach"}, {"p": "Wer schläft, ist leichte Beute. Delfine, Robben und manche Vögel haben dafür eine Lösung: Bei ihnen kann eine Hälfte des Gehirns tief schlafen, während die andere aufpasst. Manche halten dabei ein Auge offen. Dem Neurowissenschaftler John Lilly fiel das bei Delfinen schon in den 1960er-Jahren auf."}, {"h": "42 Minuten am Tag"}, {"p": "Wie wenig Schlaf zur Not genügt, zeigt der Fregattvogel. Er bleibt bis zu zehn Tage am Stück über dem Meer. Ein Team um Niels Rattenborg vom Max-Planck-Institut setzte Weibchen auf den Galapagosinseln kleine Messgeräte auf. In der Luft schliefen sie im Schnitt nur 42 Minuten am Tag, nie länger als sechs Minuten am Stück."}, {"p": "Zurück an Land holten sie es nach, mit mehr als zwölf Stunden am Tag. Ganz auf den Schlaf verzichten konnten auch sie nicht."}], "sources": [{"t": "The Jellyfish Cassiopea Exhibits a Sleep-like State", "s": "Current Biology, 2017", "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5653286"}, {"t": "Einige Tiere können mit nur einer Hirnhälfte schlafen", "s": "Spektrum der Wissenschaft", "u": "https://www.spektrum.de/magazin/einige-tiere-koennen-mit-nur-einer-hirnhaelfte-schlafen/1667072"}, {"t": "Vögel schlafen beim Fliegen", "s": "Max-Planck-Gesellschaft, 2016", "u": "https://www.mpg.de/10673379/fregattvogel-schlaf"}]},
+"kurz":{"p": "Im Schlaf werden die Kontakte zwischen den Nervenzellen kleiner, damit am nächsten Tag wieder Platz zum Lernen ist. Im Tiefschlaf festigen sich ausserdem Erinnerungen. Auch die Abwehr braucht die Nacht: Wer weniger als sechs Stunden schläft, erkältet sich gut viermal so leicht. Ob der Schlaf auch Giftstoffe aus dem Gehirn spült, ist umstritten. Fachleute empfehlen Erwachsenen mindestens sieben Stunden."},
+"words":[
+{"w": "Halluzinationen", "e": "Man sieht, hört oder spürt etwas, das nicht da ist."},
+{"w": "Synapsen", "e": "Kontaktstellen, an denen eine Nervenzelle Signale an die nächste weitergibt."},
+{"w": "Tiefschlaf", "e": "Die Schlafphase, aus der man am schwersten aufwacht. Das Gehirn arbeitet dann in langsamen, grossen Wellen."}],
+"rel":[
+"antibiotika",
+"zuschauer"],
 "more":{"t": "Warum schlafen wir?", "s": "Spektrum der Wissenschaft, 2019", "u": "https://www.spektrum.de/frage/warum-schlafen-wir/1676272"},
 "sources":[
 {"t": "Lessons from sleeplessness: The 60th anniversary of Randy Gardner's world record", "s": "NPR, 2024", "u": "https://www.npr.org/transcripts/1227217274"},
@@ -41,8 +54,7 @@
 "quiz":[
 {"q": "Was passiert laut der Studie aus Wisconsin im Schlaf mit den Kontakten zwischen den Nervenzellen?", "a": ["Sie werden grösser", "Sie bleiben gleich", "Sie werden kleiner"], "r": 2, "e": "Sie schrumpften bei Mäusen im Schnitt um 18 Prozent, so entsteht wieder Platz zum Lernen."},
 {"q": "Wie viel leichter erkältet man sich mit weniger als sechs Stunden Schlaf statt mehr als sieben?", "a": ["Gut viermal so leicht", "Etwa gleich leicht", "Gut zehnmal so leicht"], "r": 0, "e": "Das zeigte ein Versuch mit 164 Freiwilligen, die Schnupfenviren in die Nase bekamen."},
-{"q": "Wie viel Schlaf empfehlen Fachleute den Erwachsenen?", "a": ["Mindestens fünf Stunden", "Mindestens sieben Stunden", "Mindestens zehn Stunden"], "r": 1, "e": "Sechs Stunden oder weniger reichen laut den Fachleuten nicht, um gesund zu bleiben."}],
-"entwurf":true},
+{"q": "Wie viel Schlaf empfehlen Fachleute den Erwachsenen?", "a": ["Mindestens fünf Stunden", "Mindestens sieben Stunden", "Mindestens zehn Stunden"], "r": 1, "e": "Sechs Stunden oder weniger reichen laut den Fachleuten nicht, um gesund zu bleiben."}]},
 
 {"id":"japan-arbeit",
 "date":"2026-12-26",
