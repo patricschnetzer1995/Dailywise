@@ -15,9 +15,9 @@ for a in A:
     f = lambda t: F.append(f"{a.get('id')}: {t}")
     entwurf = "wunsch" in a and a.get("entwurf")  # erster Stand eines Sofort-Artikels: Bilder, Vertiefung und Begriffe folgen
     if entwurf: H.append(f"{a['id']}: noch ein Entwurf"); a = {"deep": {"body": [{"p": "x " * 200}], "sources": [{"u": "https://"}]}, "words": [], "rel": [], "kurz": {"p": "x " * 60, "audio": 1}, **a}
-    if fehlt := [k for k in ("id", "date", "topic", "title", "short", "images", "body", "tell", "more", "sources", "talk", "quiz", "deep", "words", "rel", "kurz") if not a.get(k) and not (entwurf and k in ("words", "rel", "kurz"))]:
+    if fehlt := [k for k in ("id", "date", "topic", "title", "short", "images", "body", "tell", "merk", "more", "sources", "talk", "quiz", "deep", "words", "rel", "kurz") if not a.get(k) and not (entwurf and k in ("words", "rel", "kurz"))]:
         f(f"Felder fehlen: {fehlt}"); continue
-    if not re.fullmatch(r"[a-z0-9-]+", a["id"]) or a["id"] in ("heute", "archiv", "themen", "mehr", "woche", "merk", "karte", "zeit", "wissen", "duell", "wunsch", "warum", "quiz") or re.match(r"(t-|d-|q\d+$)", a["id"]): f("id ungültig")
+    if not re.fullmatch(r"[a-z0-9-]+", a["id"]) or a["id"] in ("heute", "archiv", "themen", "mehr", "woche", "merk", "karte", "zeit", "wissen", "duell", "wunsch", "warum", "quiz", "merkzettel") or re.match(r"(t-|d-|q\d+$)", a["id"]): f("id ungültig")
     date.fromisoformat(a["date"])
     if a["topic"] not in THEMEN: f("Thema unbekannt")
     text = " ".join([a["title"], a["short"], a["tell"]] + [b.get("p", b.get("h", "")) for b in a["body"]] + [i["alt"] + i["cap"] for i in a["images"]] + [a["talk"]] + [x for q in a["quiz"] for x in (q["q"], q["e"], *q["a"])])
@@ -31,6 +31,8 @@ for a in A:
     for s in a["sources"] + [a["more"]]:
         if not s["u"].startswith("https://"): f(f"Link ohne https: {s['u']}")
     if not a["title"].startswith("Warum ") or not a["title"].endswith("?"): f("der Titel muss mit Warum beginnen und mit einem Fragezeichen enden")
+    if not a["short"].startswith("Weil "): f("short muss mit Weil beginnen")
+    if len(a["merk"]) != 3 or any(not 5 <= len(x.split()) <= 22 or x[-1] != "." or re.search(r"[ß„“”«»]|\[\d+\]", x) for x in a["merk"]): f("merk braucht genau 3 Sätze mit 5 bis 22 Wörtern, ohne Quellennummern")
     haupt = " ".join(b.get("p", "") for b in a["body"])
     for w in a["words"]:
         if not w.get("e") or not re.search(r"(?<!\w)" + re.escape(w["w"]) + r"(?!\w)", haupt): f(f"Begriff steht nicht genau so im Haupttext: {w['w']}")
@@ -55,7 +57,7 @@ for a in A:
         if not any(r["id"] == t["id"] and 1 <= t["n"] <= len(r["plan"]) for r in REIHEN): f("reihe steht nicht in reihen.json")
         if any(x is not a and x.get("reihe") == t for x in A): f("dieser Teil der Reihe ist doppelt")
     if t := a.get("audio"):
-        soll = 3 + sum("p" in b or "h" in b for b in a["body"])
+        soll = 2 + sum("p" in b or "h" in b for b in a["body"])
         if not (R / t["src"]).is_file(): f("Aufnahme fehlt")
         if len(t["t"]) != soll: f(f"Aufnahme hat {len(t['t'])} Abschnitte statt {soll}, bitte mit --neu neu aufnehmen")
     else: H.append(f"{a['id']}: noch ohne Aufnahme")
@@ -67,6 +69,7 @@ for k, x in json.loads((R / "tage.json").read_text()).items():
 if len(set(FRAGEN)) != len(FRAGEN) or any(not x.startswith("Warum ") or not x.endswith("?") for x in FRAGEN): F.append("fragen.json: doppelte Frage oder kein Warum …?")
 if (n := len(set(FRAGEN) - {a["title"] for a in A})) < 30: H.append(f"fragen.json: nur noch {n} offene Fragen, bitte auf 50 auffüllen")
 if any(not r.get("title") or not 3 <= len(r["plan"]) <= 5 for r in REIHEN): F.append("reihen.json: eine Reihe braucht einen Titel und 3 bis 5 Teile")
+if (n := sum(not any(a.get("reihe", {}).get("id") == r["id"] for a in A) for r in REIHEN)) < 5: H.append(f"reihen.json: nur noch {n} neue Reihen geplant, bitte auf 8 auffüllen")
 if len(THEMEN) != 20: F.append("tools/thema.py: es müssen 20 Themen sein")
 print("\n".join(["Hinweis: " + x for x in H] + ["FEHLER: " + x for x in F]) or "Alles in Ordnung.")
 sys.exit(bool(F))

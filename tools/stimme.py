@@ -52,12 +52,11 @@ def sprechtext(t, aussprache):
 
 
 def abschnitte(a):
-    """Gleiche Reihenfolge wie die markierten Absätze in der App: (Text, Pause danach)."""
+    """Gleiche Reihenfolge wie die markierten Absätze in der App: (Text, Pause danach). Vorgelesen wird nur der Artikel, nichts danach."""
     r = [(a["title"], .7), (a["short"], 1.0)]
     for b in a["body"]:
         if "h" in b: r.append((b["h"], .5))
         elif "p" in b: r.append((b["p"], .65))
-    r.append((a["tell"], .4))
     return r
 
 
@@ -67,8 +66,8 @@ def vertiefung(a):
 
 
 def kurzfassung(a):
-    """Titel und die 30 Sekunden."""
-    return [(a["title"], .7), (a["kurz"]["p"], .4)]
+    """Titel, Antwort und die 30 Sekunden."""
+    return [(a["title"], .7), (a["short"], .8), (a["kurz"]["p"], .4)]
 
 
 def saetze(s):
