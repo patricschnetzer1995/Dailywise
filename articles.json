@@ -41,8 +41,6 @@
 "rel":[
 "zuschauer",
 "veto"],
-"place":{"n": "Kigali", "lat": -1.95, "lon": 30.06},
-"year":1994,
 "aussprache":{"Roméo Dallaire": "Romeo Dallähr", "Dallaire": "Dallähr", "Mbaye Diagne": "Mbai Djanje", "Jean-Paul Akayesu": "Schon Pol Akajesu", "Gacaca": "Gatschatscha", "Bill Clinton": "Bill Klinten", "New York": "Nju Jork", "Tutsi": "Tutsi", "UNO": "Uno", "US-Präsident": "U Es Präsident"},
 "talk":"Wann sollte die Welt in einem fremden Land eingreifen, und wer soll das entscheiden?",
 "quiz":[
@@ -135,8 +133,6 @@
 "rel":[
 "ostern",
 "einundzwanzig"],
-"place":{"n": "Rom", "lat": 41.9, "lon": 12.49},
-"year":-45,
 "aussprache":{"Numa Pompilius": "Nuhma Pompilius"},
 "talk":"Wenn du den Kalender neu erfinden dürftest: Was würdest du ändern?",
 "quiz":[
@@ -185,8 +181,6 @@
 "rel":[
 "veto",
 "maerket"],
-"place":{"n": "Paris", "lat": 48.86, "lon": 2.33},
-"year":1815,
 "aussprache":{"Marignano": "Marinjano", "Olivier Meuwly": "Olivjeh Mövli"},
 "talk":"Darf ein neutrales Land Sanktionen gegen einen Staat verhängen, der einen Krieg beginnt?",
 "quiz":[
@@ -233,8 +227,6 @@
 "rel":[
 "geburtstagslied",
 "neutralitaet"],
-"place":{"n": "Bern", "lat": 46.95, "lon": 7.44},
-"year":1925,
 "aussprache":{},
 "talk":"Würdest du lieber dein ganzes Geld auf dem Konto lassen oder einen Teil anlegen? Warum?",
 "quiz":[
@@ -281,8 +273,6 @@
 "rel":[
 "neutralitaet",
 "veto"],
-"place":{"n": "Märket", "lat": 60.3, "lon": 19.13},
-"year":1985,
 "aussprache":{"Märket": "Märkett", "Åland": "Oland"},
 "talk":"Wo sollte man heute noch Grenzen verschieben, weil sie unpraktisch sind?",
 "quiz":[
@@ -327,8 +317,6 @@
 "rel":[
 "monalisa",
 "veto"],
-"place":{"n": "London", "lat": 51.51, "lon": -0.13},
-"year":1908,
 "aussprache":{"Dorando Pietri": "Dorando Pjetri", "Johnny Hayes": "Tschonni Heis", "Yards": "Jards", "Spyridon Louis": "Spiridon Luis", "75'000": "fünfundsiebzigtausend"},
 "talk":"War es fair, Dorando Pietri den Sieg wegzunehmen, obwohl er gar nicht um Hilfe gebeten hatte?",
 "quiz":[
@@ -373,7 +361,6 @@
 "rel":[
 "gps",
 "ostern"],
-"year":1959,
 "aussprache":{},
 "talk":"Soll man auf dem Mond eine bewohnte Station bauen, oder wäre das Geld auf der Erde besser eingesetzt?",
 "quiz":[
@@ -419,16 +406,13 @@
 "rel":[
 "geburtstagslied",
 "nobel"],
-"place":{"n": "Paris", "lat": 48.86, "lon": 2.33},
-"year":1911,
 "aussprache":{"Louvre": "Luhvr", "Gherardini": "Gerardini", "Francesco del Giocondo": "Frantschesko del Tschokondo", "Vincenzo Peruggia": "Wintschenzo Perudscha", "Peruggia": "Perudscha", "Pablo Picasso": "Pablo Pikasso", "120'000": "hundertzwanzigtausend"},
 "talk":"Ist ein Kunstwerk gut, weil es berühmt ist, oder berühmt, weil es gut ist?",
 "quiz":[
 {"q": "Was machte die Mona Lisa weltberühmt?", "a": ["Ihr hoher Verkaufspreis", "Ein Film über Leonardo", "Der Diebstahl von 1911"], "r": 2, "e": "Zwei Jahre lang berichteten die Zeitungen, und das Bild tauchte auf Postkarten und in Karikaturen auf."},
 {"q": "Wo war die Mona Lisa nach dem Diebstahl zwei Jahre lang?", "a": ["Unter einem Bett in Paris", "In einem Keller in Rom", "Auf einem Schiff nach Amerika"], "r": 0, "e": "Der Dieb Vincenzo Peruggia bewahrte sie in seiner Wohnung auf."},
 {"q": "Wie kam die Mona Lisa ursprünglich nach Frankreich?", "a": ["Napoleon raubte sie", "Ein französischer König kaufte sie", "Italien schenkte sie her"], "r": 1, "e": "Darum war die Ausrede des Diebs falsch, er bringe gestohlene Kunst nach Italien zurück."}],
-"audio":{"src": "audio/monalisa.m4a", "dur": 142.8, "t": [0.25, 3.56, 9.52, 20.2, 21.9, 47.52, 49.63, 75.29, 76.89, 114.04, 115.74, 135.37]},
-"video":{"src": "video/monalisa.mp4", "poster": "video/monalisa.webp", "dur": 148.3}},
+"audio":{"src": "audio/monalisa.m4a", "dur": 142.8, "t": [0.25, 3.56, 9.52, 20.2, 21.9, 47.52, 49.63, 75.29, 76.89, 114.04, 115.74, 135.37]}},
 
 {"id":"regenwahrscheinlichkeit",
 "date":"2026-12-19",
@@ -464,7 +448,6 @@
 "rel":[
 "eis",
 "halluzination"],
-"year":2005,
 "aussprache":{"SRF Meteo": "Ess Er Eff Meteo", "New York": "Nju Jork"},
 "talk":"Ab wie viel Prozent nimmst du einen Schirm mit, und warum gerade dann?",
 "quiz":[
@@ -508,8 +491,6 @@
 "rel":[
 "gps",
 "zuschauer"],
-"place":{"n": "New York", "lat": 40.71, "lon": -73.95},
-"year":2023,
 "aussprache":{"ChatGPT": "Tschätt Dschi Pi Ti", "OpenAI": "Oupen Ei Ei", "New York": "Nju Jork", "SRF": "Ess Er Eff", "KI-Assistenten": "Ka I Assistenten", "KI": "Ka I"},
 "talk":"Wer soll haften, wenn eine KI etwas Falsches sagt: die Firma oder die Person, die es übernimmt?",
 "quiz":[
@@ -556,8 +537,6 @@
 "rel":[
 "nobel",
 "zucker"],
-"place":{"n": "London", "lat": 51.51, "lon": -0.13},
-"year":1928,
 "aussprache":{"Fleming": "Flemming", "Penicillin": "Penizilihn"},
 "talk":"Sollte man jedes Antibiotikum erst nach einem Test bekommen, auch wenn man dafür länger warten muss?",
 "quiz":[
@@ -603,7 +582,6 @@
 "rel":[
 "februar",
 "geburtstagslied"],
-"year":1517,
 "aussprache":{"one and twenty": "wann änd twenti", "One and twenty": "wann änd twenti", "twenty-one": "twenti wann", "zwentzigeins": "zwanzig eins", "zwanzigeins": "zwanzig eins", "Zwanzigeins": "Zwanzig eins", "fourteen": "fortihn"},
 "talk":"Sollte man in der Schule auch zwanzigeins sagen dürfen, wenn es das Rechnen einfacher macht?",
 "quiz":[
@@ -647,7 +625,6 @@
 "rel":[
 "mond",
 "halluzination"],
-"year":1973,
 "aussprache":{"300'000": "dreihunderttausend", "20'000": "zwanzigtausend", "Navi": "Nawi"},
 "talk":"Findest du dich ohne Navi noch zurecht, und sollte man das überhaupt noch können müssen?",
 "quiz":[
@@ -694,8 +671,6 @@
 "rel":[
 "neutralitaet",
 "maerket"],
-"place":{"n": "San Francisco", "lat": 37.77, "lon": -122.42},
-"year":1945,
 "aussprache":{"Tom Connally": "Tomm Konneli", "Charta": "Karta"},
 "talk":"Wäre die Welt ohne Veto friedlicher, oder würden die Grossmächte dann einfach aus der UNO austreten?",
 "quiz":[
@@ -740,7 +715,6 @@
 "rel":[
 "zuschauer",
 "antibiotika"],
-"year":1995,
 "aussprache":{},
 "talk":"Braucht es eine Steuer auf Süssgetränke, oder ist das Sache jedes Einzelnen?",
 "quiz":[
@@ -785,8 +759,6 @@
 "rel":[
 "februar",
 "mond"],
-"place":{"n": "Nizäa", "lat": 40.43, "lon": 29.72},
-"year":325,
 "aussprache":{"Nizäa": "Nizäha", "Carl Friedrich Gauss": "Karl Friedrich Gauss"},
 "talk":"Wäre ein festes Datum für Ostern besser, oder ginge damit etwas verloren?",
 "quiz":[
@@ -830,8 +802,6 @@
 "rel":[
 "monalisa",
 "inflation"],
-"place":{"n": "Kentucky", "lat": 38.25, "lon": -85.76},
-"year":1893,
 "aussprache":{"Happy Birthday": "Häppi Börsdei", "Good Morning to All": "Gudd Morning tu Ohl", "Mildred Hill": "Mildred Hill", "Patty Hill": "Pätti Hill", "Kentucky": "Kentakki", "Warner": "Worner", "Hoop Dreams": "Huhp Drihms", "Jennifer Nelson": "Tschennifer Nelson", "USA": "U Ess A"},
 "talk":"Wie lange nach dem Tod sollen die Erben an einem Lied noch verdienen dürfen?",
 "quiz":[
@@ -919,8 +889,6 @@
 "rel":[
 "antibiotika",
 "veto"],
-"place":{"n": "Paris", "lat": 48.86, "lon": 2.33},
-"year":1895,
 "aussprache":{"Henry Dunant": "Ongri Dünong", "Dunant": "Dünong", "Ludvig": "Ludwig"},
 "talk":"Ist ein Erfinder mitverantwortlich dafür, was andere mit seiner Erfindung anstellen?",
 "quiz":[
@@ -965,8 +933,6 @@
 "rel":[
 "zucker",
 "halluzination"],
-"place":{"n": "New York", "lat": 40.71, "lon": -73.95},
-"year":1964,
 "aussprache":{"Kitty Genovese": "Kitti Dschenowihs", "Lancaster": "Länkäster", "New York": "Nju Jork", "144": "eins vier vier"},
 "talk":"Hast du schon einmal gezögert zu helfen, weil andere dabei waren, und was hätte dir geholfen?",
 "quiz":[

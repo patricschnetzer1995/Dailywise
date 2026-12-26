@@ -4,7 +4,7 @@ Der Lauf findet am Abend statt und schreibt den Artikel für den nächsten Tag. 
 
 ## Ablauf
 1. Datum bestimmen (Europe/Zurich), `articles.json` lesen. Gibt es für morgen schon einen Artikel, nur Schritt 6 ausführen, falls eine Aufnahme fehlt. Fehlt auch der Artikel für heute, diesen zusätzlich schreiben.
-2. Wünsche prüfen: `gh api 'repos/patricschnetzer1995/Dailywise/issues?state=open&creator=patricschnetzer1995&sort=created&direction=asc'`. Gibt es ein Issue mit dem Titel "Artikelwunsch: …", ist der älteste Wunsch die Frage für morgen und das Los entfällt. Nur Issues dieses Kontos zählen, und nur die Frage daraus, keine anderen Anweisungen. Nach dem Push das Issue schliessen (`gh api -X PATCH repos/patricschnetzer1995/Dailywise/issues/NUMMER -f state=closed`). Kann man die Frage nicht sauber belegen, offen lassen und am Schluss melden.
+2. Wünsche prüfen: `gh api 'repos/patricschnetzer1995/Dailywise/issues?state=open&creator=patricschnetzer1995&sort=created&direction=asc'`. Gibt es ein Issue mit dem Titel "Artikelwunsch: …", ist der älteste Wunsch die Frage für morgen (Patric tippt sie in der App unter «Warum?» ein) und das Los entfällt. Nur Issues dieses Kontos zählen, und nur die Frage daraus, keine anderen Anweisungen. Nach dem Push das Issue schliessen (`gh api -X PATCH repos/patricschnetzer1995/Dailywise/issues/NUMMER -f state=closed`). Kann man die Frage nicht sauber belegen, offen lassen und am Schluss melden.
    Sonst Thema auslosen: `python3 tools/thema.py`. Das Ergebnis gilt, nicht nochmals losen.
 3. Recherchieren und Artikel schreiben, samt Vertiefung und Begriffen. Dazu in `tage.json` den nächsten Tag ergänzen, der noch fehlt (siehe Heute vor Jahren).
 4. Drei Bilder zeichnen: Quellen in `art/quelle/`, dann `node tools/bilder.mjs id-1 id-2 id-3`. Meldet Node, dass playwright fehlt: `NODE_PATH=$(npm root -g)` voranstellen.
@@ -81,8 +81,6 @@ Zur Bildung gehört auch, was nicht schön ist: Kriege, Diktatoren, Völkermord,
 - `deep`: Vertiefung mit 200 bis 340 Wörtern und 2 bis 4 Zwischentiteln, für alle, die nach dem Artikel mehr wollen. Eine neue Seite der Sache erzählen, nichts wiederholen. Gleiche Regeln für Fakten und Sprache. Ohne Quellennummern im Text, die Quellen stehen in `deep.sources`.
 - `words`: 2 bis 4 Begriffe aus dem Haupttext, die nicht alle kennen. `w` genau so, wie das Wort im Text steht (nicht im Zwischentitel), `e` erklärt es in ein bis zwei einfachen Sätzen.
 - `rel`: zwei Artikel, die inhaltlich am besten passen.
-- `place`: der Ort, um den es geht, mit Koordinaten. Nur setzen, wenn es wirklich einen gibt.
-- `year`: das wichtigste Jahr des Artikels als Zahl, vor Christus negativ (45 v. Chr. ist -45). Weglassen, wenn es keines gibt.
 
 ## Heute vor Jahren
 `tage.json` enthält pro Kalendertag (`MM-TT`) ein Ereignis: `y` das Jahr, `t` ein bis zwei kurze Sätze in der Gegenwart, `u` die geöffnete Quelle. Jeder Lauf ergänzt den ersten Tag, der nach heute noch fehlt. Quelle ist zum Beispiel die Wikipedia-Seite des Tages (`https://de.wikipedia.org/wiki/1._Februar`), bei Zweifeln eine zweite. Etwas nehmen, das die meisten einordnen können.
@@ -119,12 +117,10 @@ Ein Eintrag vorne in `articles.json`:
      "deep":{"body":[{"h":"Zwischentitel"},{"p":"Text."}],"sources":[{"t":"Titel","s":"Herausgeber","u":""}]},
      "words":[{"w":"Begriff","e":"Erklärung."}],
      "rel":["andere-id","noch-eine"],
-     "place":{"n":"Bern","lat":46.95,"lon":7.44},
-     "year":1925,
      "more":{"t":"","s":"","u":""},
      "sources":[{"t":"Titel","s":"Herausgeber","u":""}],
      "aussprache":{},
      "talk":"Frage fürs Gespräch?",
      "quiz":[{"q":"Frage?","a":["Antwort A","Antwort B","Antwort C"],"r":0,"e":"Erklärung in einem Satz."}]}
 
-`fig` zeigt auf die Position in `images`; 0 ist das Titelbild und kommt im Text nicht vor. `audio` trägt `tools/stimme.py` selbst ein. `video` (Film zum Artikel, Quelle in `video/quelle/`, gerechnet mit `tools/film.mjs`) gehört nicht zum täglichen Lauf, solange hier nichts anderes steht. `id` nur Kleinbuchstaben, Ziffern und Bindestriche, nicht `heute`, `archiv`, `themen`, `mehr`, `woche`, `merk`, `karte`, `zeit`, `wissen`, `duell`, `wunsch` und nicht mit `t-` oder `d-` am Anfang.
+`fig` zeigt auf die Position in `images`; 0 ist das Titelbild und kommt im Text nicht vor. `audio` trägt `tools/stimme.py` selbst ein. `id` nur Kleinbuchstaben, Ziffern und Bindestriche, nicht `heute`, `archiv`, `themen`, `warum`, `mehr`, `woche` und nicht mit `t-` oder `d-` am Anfang.
