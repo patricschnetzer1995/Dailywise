@@ -427,7 +427,7 @@
 {"q": "Wie viel der Mondoberfläche sieht man von der Erde aus mit der Zeit?", "a": ["Genau 50 Prozent", "Rund 75 Prozent", "Rund 59 Prozent"], "r": 2, "e": "Der Mond scheint leicht zu schaukeln, deshalb sieht man etwas mehr als die Hälfte."},
 {"q": "Wodurch unterscheidet sich die Rückseite des Mondes?", "a": ["Sie hat kaum dunkle Ebenen", "Sie bekommt nie Sonnenlicht", "Sie ist ganz von Eis bedeckt"], "r": 0, "e": "Auf der Vorderseite bedecken die Ebenen fast einen Drittel, hinten nur etwa 2 Prozent."}],
 "audio":{"src": "audio/mond.m4a", "dur": 140.3, "t": [0.25, 3.59, 10.42, 20.85, 22.54, 43.05, 45.46, 77.22, 79.24, 94.01, 95.95, 133.49]},
-"kurz":{"p": "Der Mond dreht sich sehr wohl. Für eine Drehung um sich selbst braucht er aber genau gleich lang wie für eine Runde um die Erde. Darum zeigt er uns immer dasselbe Gesicht. Früher drehte er sich schneller, bis ihn die Anziehungskraft der Erde abbremste. Dunkel ist die Rückseite übrigens nicht. Sie bekommt genauso viel Sonne wie die Vorderseite, bei Neumond ist sie sogar voll beleuchtet."}},
+"kurz":{"p": "Der Mond dreht sich sehr wohl. Für eine Drehung um sich selbst braucht er aber genau gleich lang wie für eine Runde um die Erde. Darum zeigt er uns immer dasselbe Gesicht. Früher drehte er sich schneller, bis ihn die Anziehungskraft der Erde abbremste. Dunkel ist die Rückseite übrigens nicht. Sie bekommt genauso viel Sonne wie die Vorderseite, bei Neumond ist sie sogar voll beleuchtet.", "audio": {"src": "audio/mond-kurz.m4a", "dur": 27.4, "t": [0.25, 3.77]}}},
 
 {"id":"monalisa",
 "date":"2026-12-20",
@@ -473,7 +473,7 @@
 {"q": "Wo war die Mona Lisa nach dem Diebstahl zwei Jahre lang?", "a": ["Unter einem Bett in Paris", "In einem Keller in Rom", "Auf einem Schiff nach Amerika"], "r": 0, "e": "Der Dieb Vincenzo Peruggia bewahrte sie in seiner Wohnung auf."},
 {"q": "Wie kam die Mona Lisa ursprünglich nach Frankreich?", "a": ["Napoleon raubte sie", "Ein französischer König kaufte sie", "Italien schenkte sie her"], "r": 1, "e": "Darum war die Ausrede des Diebs falsch, er bringe gestohlene Kunst nach Italien zurück."}],
 "audio":{"src": "audio/monalisa.m4a", "dur": 147.7, "t": [0.25, 3.52, 9.74, 20.98, 23.64, 49.19, 51.65, 76.85, 78.88, 117.88, 120.03, 140.04]},
-"kurz":{"p": "Weltberühmt wurde die Mona Lisa durch einen Diebstahl. 1911 trug ein Handwerker sie unter seinem Kittel aus dem Louvre. Zwei Jahre lang schrieben alle Zeitungen darüber, sogar Pablo Picasso wurde verdächtigt. Die Leute drängten in den Saal, in dem das Bild nicht mehr hing. Der Dieb hatte es unter seinem Bett in Paris und flog auf, als er es in Florenz verkaufen wollte. Seither ist das Bild ein Star."}},
+"kurz":{"p": "Weltberühmt wurde die Mona Lisa durch einen Diebstahl. 1911 trug ein Handwerker sie unter seinem Kittel aus dem Louvre. Zwei Jahre lang schrieben alle Zeitungen darüber, sogar Pablo Picasso wurde verdächtigt. Die Leute drängten in den Saal, in dem das Bild nicht mehr hing. Der Dieb hatte es unter seinem Bett in Paris und flog auf, als er es in Florenz verkaufen wollte. Seither ist das Bild ein Star.", "audio": {"src": "audio/monalisa-kurz.m4a", "dur": 28.1, "t": [0.25, 4.01]}}},
 
 {"id":"regenwahrscheinlichkeit",
 "date":"2026-12-19",
@@ -516,7 +516,7 @@
 {"q": "Der Tag hat 80 Prozent Regenrisiko, eine einzelne Stunde nur 25. Was gilt?", "a": ["Eine der beiden Zahlen ist falsch", "Beides kann gleichzeitig stimmen", "Es regnet genau eine Stunde lang"], "r": 1, "e": "Je länger der Zeitraum, desto eher regnet es irgendwann."},
 {"q": "Wie wahrscheinlich ist eine Sechs beim Würfeln?", "a": ["Rund 6 Prozent", "Rund 30 Prozent", "Rund 17 Prozent"], "r": 2, "e": "Eine von sechs Seiten sind knapp 17 Prozent. So oft trifft auch eine Regenprognose von 17 Prozent ein."}],
 "audio":{"src": "audio/regenwahrscheinlichkeit.m4a", "dur": 141.1, "t": [0.25, 3.94, 10.26, 23.03, 24.56, 40.54, 42.97, 69.97, 71.97, 93.87, 95.67, 132.25]},
-"kurz":{"p": "30 Prozent Regen heisst nicht, dass es während 30 Prozent des Tages regnet, und auch nicht in 30 Prozent der Stadt. Gemeint ist: Bei zehn vergleichbaren Wetterlagen wird es an deinem Ort in etwa drei Fällen nass. Wie lange und wie stark es regnet, sagt die Zahl nicht. Schau darum auf die Stunden, in denen du draussen bist, und dann auf die Regenmenge."}},
+"kurz":{"p": "30 Prozent Regen heisst nicht, dass es während 30 Prozent des Tages regnet, und auch nicht in 30 Prozent der Stadt. Gemeint ist: Bei zehn vergleichbaren Wetterlagen wird es an deinem Ort in etwa drei Fällen nass. Wie lange und wie stark es regnet, sagt die Zahl nicht. Schau darum auf die Stunden, in denen du draussen bist, und dann auf die Regenmenge.", "audio": {"src": "audio/regenwahrscheinlichkeit-kurz.m4a", "dur": 27.9, "t": [0.25, 4.55]}}},
 
 {"id":"halluzination",
 "date":"2026-12-18",
@@ -560,7 +560,7 @@
 {"q": "Warum rät eine KI oft, statt Nichtwissen zuzugeben?", "a": ["Viele Tests belohnen das Raten", "Sie will die Leute täuschen", "Das Gesetz schreibt es vor"], "r": 0, "e": "Wie bei einer Prüfung mit Ankreuzen: Wer rät, kann punkten, wer passt, bekommt nichts."},
 {"q": "Was fand die Medienstudie von 2025 über KI-Antworten zu Nachrichten heraus?", "a": ["Fast alle waren fehlerfrei", "Jede hundertste war falsch", "45 Prozent hatten einen erheblichen Mangel"], "r": 2, "e": "22 Medienhäuser prüften über 3000 Antworten. Oft lag das Problem bei den Quellen."}],
 "audio":{"src": "audio/halluzination.m4a", "dur": 146.0, "t": [0.25, 3.45, 10.26, 23.52, 25.61, 49.94, 51.41, 86.13, 88.11, 112.06, 113.58, 138.68]},
-"kurz":{"p": "Ein Sprachmodell schlägt nicht in einem Lexikon nach. Es hat gelernt, welches Wort als nächstes passt, und nicht, ob ein Satz wahr ist. Dazu kommt: In vielen Tests zählen nur richtige Antworten. Wer rät, hat eine Chance auf den Punkt, wer zugibt, etwas nicht zu wissen, bekommt keinen. Falsches klingt darum genauso sicher wie Richtiges. Bei Namen, Zahlen, Zitaten und Gesundheit öffnest du die Quelle besser selbst."}},
+"kurz":{"p": "Ein Sprachmodell schlägt nicht in einem Lexikon nach. Es hat gelernt, welches Wort als nächstes passt, und nicht, ob ein Satz wahr ist. Dazu kommt: In vielen Tests zählen nur richtige Antworten. Wer rät, hat eine Chance auf den Punkt, wer zugibt, etwas nicht zu wissen, bekommt keinen. Falsches klingt darum genauso sicher wie Richtiges. Bei Namen, Zahlen, Zitaten und Gesundheit öffnest du die Quelle besser selbst.", "audio": {"src": "audio/halluzination-kurz.m4a", "dur": 32.1, "t": [0.25, 4.54]}}},
 
 {"id":"antibiotika",
 "date":"2026-12-17",
@@ -607,7 +607,7 @@
 {"q": "Wer wird resistent, wenn man oft Antibiotika nimmt?", "a": ["Der Mensch", "Das Bakterium", "Das Virus"], "r": 1, "e": "80 Prozent der Leute in der Schweiz glauben fälschlicherweise, es sei der Mensch."},
 {"q": "Wie wurde das Penicillin entdeckt?", "a": ["Durch Schimmel auf vergessenen Schalen", "Durch eine gezielte Suche im Urwald", "Durch Versuche mit Grippeviren"], "r": 0, "e": "Alexander Fleming bemerkte 1928 nach den Ferien, dass um den Pilz keine Bakterien wuchsen."}],
 "audio":{"src": "audio/antibiotika.m4a", "dur": 151.3, "t": [0.25, 3.63, 9.73, 19.67, 21.82, 57.8, 59.46, 85.55, 87.8, 120.26, 121.66, 143.28]},
-"kurz":{"p": "Antibiotika zerstören die Zellwand von Bakterien oder verhindern, dass sie sich vermehren. Grippe und Erkältungen kommen aber von Viren. Die haben weder Zellwand noch Stoffwechsel, das Mittel findet also nichts zum Angreifen. Schaden kann es trotzdem: Es trifft nützliche Bakterien im Darm und fördert Bakterien, die widerstandsfähig werden. Darum gilt: so viel wie nötig, so wenig wie möglich."}},
+"kurz":{"p": "Antibiotika zerstören die Zellwand von Bakterien oder verhindern, dass sie sich vermehren. Grippe und Erkältungen kommen aber von Viren. Die haben weder Zellwand noch Stoffwechsel, das Mittel findet also nichts zum Angreifen. Schaden kann es trotzdem: Es trifft nützliche Bakterien im Darm und fördert Bakterien, die widerstandsfähig werden. Darum gilt: so viel wie nötig, so wenig wie möglich.", "audio": {"src": "audio/antibiotika-kurz.m4a", "dur": 29.3, "t": [0.25, 4.19]}}},
 
 {"id":"einundzwanzig",
 "date":"2026-12-16",
@@ -653,7 +653,7 @@
 {"q": "Welches Land stellte die Zahlwörter 1951 per Beschluss um?", "a": ["Dänemark", "Die Niederlande", "Norwegen"], "r": 2, "e": "Das Parlament entschied, und ab dem Schuljahr 1951 galt die neue Form im Unterricht."},
 {"q": "Wie sagte man in England früher zu 21?", "a": ["One and twenty", "Twenty and one", "Two and one"], "r": 0, "e": "Der Wechsel zu twenty-one dauerte rund sieben Jahrhunderte."}],
 "audio":{"src": "audio/einundzwanzig.m4a", "dur": 142.8, "t": [0.25, 3.74, 9.85, 24.87, 26.52, 50.61, 52.32, 91.75, 93.58, 109.69, 111.8, 134.87]},
-"kurz":{"p": "Zuerst die Eins, dann die Zwanzig: Diese Reihenfolge soll rund 4000 Jahre alt sein. Lange störte sie niemanden, denn man rechnete mit römischen Zahlen. Erst im 15. Jahrhundert setzten sich die arabischen Ziffern durch, bei denen die Zehner vorne stehen. Die Schrift änderte sich, das Sprechen nicht. Die Engländer stellten im Lauf von Jahrhunderten um. In Norwegen beschloss es sogar das Parlament."}},
+"kurz":{"p": "Zuerst die Eins, dann die Zwanzig: Diese Reihenfolge soll rund 4000 Jahre alt sein. Lange störte sie niemanden, denn man rechnete mit römischen Zahlen. Erst im 15. Jahrhundert setzten sich die arabischen Ziffern durch, bei denen die Zehner vorne stehen. Die Schrift änderte sich, das Sprechen nicht. Die Engländer stellten im Lauf von Jahrhunderten um. In Norwegen beschloss es sogar das Parlament.", "audio": {"src": "audio/einundzwanzig-kurz.m4a", "dur": 30.4, "t": [0.25, 4.62]}}},
 
 {"id":"gps",
 "date":"2026-12-15",
@@ -697,7 +697,7 @@
 {"q": "Wie viele Satelliten braucht es für einen eindeutigen Standort?", "a": ["Einen", "Zwei", "Vier"], "r": 2, "e": "Mit jedem Satelliten bleiben weniger mögliche Orte übrig, bei vier nur noch einer."},
 {"q": "Warum braucht die Satellitennavigation Einsteins Theorie?", "a": ["Damit die Satelliten nicht abstürzen", "Weil Uhren im All schneller gehen", "Weil Licht im All langsamer ist"], "r": 1, "e": "Pro Tag sind es 38 Millionstelsekunden. Ohne Korrektur wüchse der Fehler um rund 10 Kilometer pro Tag."}],
 "audio":{"src": "audio/gps.m4a", "dur": 145.0, "t": [0.25, 3.05, 8.79, 20.15, 21.86, 46.73, 48.42, 77.95, 81.32, 94.75, 97.03, 138.99]},
-"kurz":{"p": "Dein Handy schickt den Satelliten nichts, es hört nur zu. Jeder Satellit sendet pausenlos, wo er ist und wie spät es bei ihm ist. Aus der winzigen Verspätung des Signals berechnet das Handy den Abstand. Mit vier Satelliten bleibt nur noch ein Ort übrig. Dafür braucht es Atomuhren und sogar Albert Einstein. Ohne Korrektur für die Zeit im All wäre die Position jeden Tag um rund 10 Kilometer falscher."}},
+"kurz":{"p": "Dein Handy schickt den Satelliten nichts, es hört nur zu. Jeder Satellit sendet pausenlos, wo er ist und wie spät es bei ihm ist. Aus der winzigen Verspätung des Signals berechnet das Handy den Abstand. Mit vier Satelliten bleibt nur noch ein Ort übrig. Dafür braucht es Atomuhren und sogar Albert Einstein. Ohne Korrektur für die Zeit im All wäre die Position jeden Tag um rund 10 Kilometer falscher.", "audio": {"src": "audio/gps-kurz.m4a", "dur": 29.5, "t": [0.25, 3.08]}}},
 
 {"id":"veto",
 "date":"2026-12-14",
@@ -744,7 +744,7 @@
 {"q": "Warum lässt sich das Veto in der UNO kaum abschaffen?", "a": ["Es steht in keinem Vertrag", "Die Schweiz ist dagegen", "Die fünf müssten selbst zustimmen"], "r": 2, "e": "Eine Reform braucht die Zustimmung aller fünf ständigen Mitglieder."},
 {"q": "Was passiert seit 2022 nach jedem Veto im Sicherheitsrat?", "a": ["Das Land verliert seinen Sitz", "Das Land muss sich vor der UNO erklären", "Die Abstimmung wird wiederholt"], "r": 1, "e": "Die Generalversammlung trifft sich innerhalb von zehn Tagen. Die Idee kam aus Liechtenstein."}],
 "audio":{"src": "audio/veto.m4a", "dur": 152.8, "t": [0.25, 3.95, 8.92, 22.85, 24.87, 48.39, 50.19, 77.77, 79.7, 111.57, 113.23, 144.47]},
-"kurz":{"p": "Im Sicherheitsrat der UNO reicht ein Nein aus den USA, Russland, China, Grossbritannien oder Frankreich, und ein Beschluss ist gestoppt. Die fünf galten 1945 als Sieger des Zweiten Weltkriegs und machten das Veto zur Bedingung. Ohne Veto keine UNO, das war die Wahl. Abschaffen lässt es sich kaum, denn dazu müssten die fünf selbst Ja sagen. Seit 2022 muss sich ein Land nach einem Veto aber vor allen erklären."}},
+"kurz":{"p": "Im Sicherheitsrat der UNO reicht ein Nein aus den USA, Russland, China, Grossbritannien oder Frankreich, und ein Beschluss ist gestoppt. Die fünf galten 1945 als Sieger des Zweiten Weltkriegs und machten das Veto zur Bedingung. Ohne Veto keine UNO, das war die Wahl. Abschaffen lässt es sich kaum, denn dazu müssten die fünf selbst Ja sagen. Seit 2022 muss sich ein Land nach einem Veto aber vor allen erklären.", "audio": {"src": "audio/veto-kurz.m4a", "dur": 32.2, "t": [0.25, 3.76]}}},
 
 {"id":"zucker",
 "date":"2026-12-13",
@@ -789,7 +789,7 @@
 {"q": "Was geschah, als Mütter glaubten, ihr Kind habe Zucker gegessen?", "a": ["Sie fanden es zappeliger", "Sie bemerkten keinen Unterschied", "Sie fanden es ruhiger"], "r": 0, "e": "In Wahrheit hatte das Kind gar keinen Zucker bekommen. Die Erwartung veränderte den Blick."},
 {"q": "Wie viel Zucker isst man in der Schweiz durchschnittlich pro Tag?", "a": ["Rund 30 Gramm", "Rund 90 Gramm", "Rund 200 Gramm"], "r": 1, "e": "Empfohlen sind höchstens etwa 50 Gramm."}],
 "audio":{"src": "audio/zucker.m4a", "dur": 151.2, "t": [0.25, 3.81, 9.29, 21.5, 22.95, 62.97, 64.77, 96.52, 98.26, 122.07, 123.77, 143.85]},
-"kurz":{"p": "In 23 Versuchen bekamen Kinder entweder Zucker oder einen Süssstoff, und niemand wusste, was im Glas war. Ihr Verhalten war gleich. In einem anderen Experiment sagte man Müttern, ihr Sohn habe viel Zucker gehabt, obwohl das nicht stimmte. Sie fanden ihn trotzdem zappeliger. Wir sehen also, was wir erwarten. Dazu kommt, dass es Süsses oft an Festen gibt, und dort sind Kinder ohnehin aufgeregt. Gesund ist viel Zucker trotzdem nicht."}},
+"kurz":{"p": "In 23 Versuchen bekamen Kinder entweder Zucker oder einen Süssstoff, und niemand wusste, was im Glas war. Ihr Verhalten war gleich. In einem anderen Experiment sagte man Müttern, ihr Sohn habe viel Zucker gehabt, obwohl das nicht stimmte. Sie fanden ihn trotzdem zappeliger. Wir sehen also, was wir erwarten. Dazu kommt, dass es Süsses oft an Festen gibt, und dort sind Kinder ohnehin aufgeregt. Gesund ist viel Zucker trotzdem nicht.", "audio": {"src": "audio/zucker-kurz.m4a", "dur": 31.6, "t": [0.25, 4.09]}}},
 
 {"id":"ostern",
 "date":"2026-12-12",
@@ -834,7 +834,7 @@
 {"q": "Warum richtet sich Ostern nach dem Mond?", "a": ["Wegen des jüdischen Passahfests", "Wegen der Fasnacht", "Wegen der römischen Kaiser"], "r": 0, "e": "Passah beginnt beim ersten Vollmond im Frühling, und Jesus starb nach der Überlieferung um diese Zeit."},
 {"q": "Warum feiern orthodoxe Kirchen Ostern meist später?", "a": ["Sie zählen ab Pfingsten", "Sie warten zwei Vollmonde ab", "Sie rechnen mit dem alten julianischen Kalender"], "r": 2, "e": "Manchmal fallen beide Termine trotzdem zusammen, zum Beispiel 2025."}],
 "audio":{"src": "audio/ostern.m4a", "dur": 160.1, "t": [0.25, 3.65, 10.1, 21.55, 23.46, 59.18, 60.83, 86.64, 89.28, 124.43, 126.39, 152.45]},
-"kurz":{"p": "Ostern richtet sich nach dem Mond. Gefeiert wird am ersten Sonntag nach dem ersten Vollmond im Frühling. Der Grund ist das jüdische Passahfest, denn rund um dieses Fest starb Jesus nach christlicher Überlieferung. Die Regel gilt seit dem Jahr 325. Darum liegt Ostern immer zwischen dem 22. März und dem 25. April. Auffahrt und Pfingsten wandern mit."}},
+"kurz":{"p": "Ostern richtet sich nach dem Mond. Gefeiert wird am ersten Sonntag nach dem ersten Vollmond im Frühling. Der Grund ist das jüdische Passahfest, denn rund um dieses Fest starb Jesus nach christlicher Überlieferung. Die Regel gilt seit dem Jahr 325. Darum liegt Ostern immer zwischen dem 22. März und dem 25. April. Auffahrt und Pfingsten wandern mit.", "audio": {"src": "audio/ostern-kurz.m4a", "dur": 28.9, "t": [0.25, 3.9]}}},
 
 {"id":"geburtstagslied",
 "date":"2026-12-11",
@@ -878,7 +878,7 @@
 {"q": "Warum durfte der Verlag für Happy Birthday kein Geld verlangen?", "a": ["Das Lied war zu kurz", "Er hatte zu spät geklagt", "Er besass kein Recht am Text"], "r": 2, "e": "Geschützt war nur eine Fassung mit Klavierbegleitung von 1935."},
 {"q": "Wann wird ein Lied in der EU frei?", "a": ["10 Jahre nach der ersten Aufnahme", "70 Jahre nach dem Tod der Urheber", "Sobald es alle kennen"], "r": 1, "e": "Bei Happy Birthday war das Ende 2016 so weit."}],
 "audio":{"src": "audio/geburtstagslied.m4a", "dur": 151.1, "t": [0.25, 4.16, 10.01, 19.61, 21.77, 45.95, 47.96, 74.52, 76.54, 116.45, 118.04, 142.03]},
-"kurz":{"p": "Die Melodie stammt nach gängiger Darstellung von zwei Schwestern aus Kentucky. 1935 liess ein Verlag eine Fassung für Klavier schützen und behauptete, das ganze Lied gehöre ihm. Später brachte das bis zu 2 Millionen Dollar pro Jahr ein. Viele Filme liessen das Lied darum weg. 2015 entschied ein Richter: Der Text war nie geschützt. Der Verlag willigte ein, bis zu 14 Millionen Dollar zurückzuzahlen."}},
+"kurz":{"p": "Die Melodie stammt nach gängiger Darstellung von zwei Schwestern aus Kentucky. 1935 liess ein Verlag eine Fassung für Klavier schützen und behauptete, das ganze Lied gehöre ihm. Später brachte das bis zu 2 Millionen Dollar pro Jahr ein. Viele Filme liessen das Lied darum weg. 2015 entschied ein Richter: Der Text war nie geschützt. Der Verlag willigte ein, bis zu 14 Millionen Dollar zurückzuzahlen.", "audio": {"src": "audio/geburtstagslied-kurz.m4a", "dur": 32.8, "t": [0.25, 4.73]}}},
 
 {"id":"eis",
 "date":"2026-12-10",
@@ -923,7 +923,7 @@
 {"q": "Wie warm ist es am Grund eines zugefrorenen Sees?", "a": ["Rund 4 Grad", "Genau 0 Grad", "Rund minus 4 Grad"], "r": 0, "e": "Bei etwa 4 Grad ist Wasser am schwersten und sinkt nach unten."},
 {"q": "Was ist für Fische unter dem Eis am gefährlichsten?", "a": ["Die Kälte", "Die Dunkelheit", "Zu wenig Sauerstoff"], "r": 2, "e": "Die Eisdecke lässt keinen Sauerstoff mehr ins Wasser. Kleine Teiche trifft es zuerst."}],
 "audio":{"src": "audio/eis.m4a", "dur": 125.6, "t": [0.25, 2.9, 7.64, 21.3, 22.93, 50.27, 52.22, 83.68, 85.36, 102.1, 104.05, 118.28]},
-"kurz":{"p": "Beim Gefrieren ordnen sich die Teilchen im Wasser zu einem Gitter aus Sechsecken und brauchen mehr Platz. Aus einem Liter Wasser wird knapp 1,1 Liter Eis. Eis ist darum leichter und schwimmt. Am schwersten ist Wasser bei etwa 4 Grad. Deshalb friert ein See von oben zu, und am Grund bleibt es für die Fische mild. Wäre es umgekehrt, würde er vom Boden her zufrieren."}},
+"kurz":{"p": "Beim Gefrieren ordnen sich die Teilchen im Wasser zu einem Gitter aus Sechsecken und brauchen mehr Platz. Aus einem Liter Wasser wird knapp 1,1 Liter Eis. Eis ist darum leichter und schwimmt. Am schwersten ist Wasser bei etwa 4 Grad. Deshalb friert ein See von oben zu, und am Grund bleibt es für die Fische mild. Wäre es umgekehrt, würde er vom Boden her zufrieren.", "audio": {"src": "audio/eis-kurz.m4a", "dur": 26.7, "t": [0.25, 3.42]}}},
 
 {"id":"nobel",
 "date":"2026-12-09",
@@ -967,7 +967,7 @@
 {"q": "Was weiss man über den falschen Nachruf auf Alfred Nobel?", "a": ["Er hängt heute in Stockholm", "Nobel schrieb ihn selbst", "Das Original wurde nie gefunden"], "r": 2, "e": "Die Geschichte ist berühmt, aber nicht belegt. Nobel erklärte seine Gründe nie öffentlich."},
 {"q": "Welcher Schweizer erhielt 1901 den ersten Friedensnobelpreis mit?", "a": ["Alfred Escher", "Henry Dunant", "Albert Einstein"], "r": 1, "e": "Dunant war Mitgründer des Roten Kreuzes."}],
 "audio":{"src": "audio/nobel.m4a", "dur": 146.2, "t": [0.25, 4.31, 10.24, 22.72, 24.44, 54.25, 55.65, 78.52, 80.38, 108.04, 109.81, 138.39]},
-"kurz":{"p": "Alfred Nobel erfand das Dynamit und wurde reich mit Sprengstoff und Munition. Oft heisst es, er habe aus Versehen seinen eigenen Nachruf gelesen und sich darin als Händler des Todes wiedergefunden. Diese Zeitung hat aber nie jemand gefunden. Gut belegt ist seine Freundschaft mit der Friedenskämpferin Bertha von Suttner. Warum er den Preis wirklich stiftete, hat er nie öffentlich erklärt."}},
+"kurz":{"p": "Alfred Nobel erfand das Dynamit und wurde reich mit Sprengstoff und Munition. Oft heisst es, er habe aus Versehen seinen eigenen Nachruf gelesen und sich darin als Händler des Todes wiedergefunden. Diese Zeitung hat aber nie jemand gefunden. Gut belegt ist seine Freundschaft mit der Friedenskämpferin Bertha von Suttner. Warum er den Preis wirklich stiftete, hat er nie öffentlich erklärt.", "audio": {"src": "audio/nobel-kurz.m4a", "dur": 29.1, "t": [0.25, 4.5]}}},
 
 {"id":"zuschauer",
 "date":"2026-12-08",
@@ -1012,5 +1012,5 @@
 {"q": "Was zeigten Überwachungsvideos von Streit auf der Strasse?", "a": ["Fast nie griff jemand ein", "In neun von zehn Fällen griff jemand ein", "Nur die Polizei griff ein"], "r": 1, "e": "Ausgewertet wurden 219 Videos aus drei Städten."},
 {"q": "Wie holst du in einer Menschenmenge am besten Hilfe?", "a": ["Eine Person direkt ansprechen", "Laut in die Runde rufen", "Warten, bis jemand kommt"], "r": 0, "e": "Mit einem klaren Auftrag weiss die Person, dass sie gemeint ist."}],
 "audio":{"src": "audio/zuschauer.m4a", "dur": 137.1, "t": [0.25, 3.19, 9.23, 21.11, 23.19, 43.94, 45.85, 83.5, 85.07, 113.24, 114.92, 131.87]},
-"kurz":{"p": "In einem Versuch halfen 85 Prozent, wenn sie sich für den einzigen Zeugen hielten. Mit vier weiteren Zeugen half nur noch knapp jeder Dritte. Je mehr Leute da sind, desto weniger fühlt sich der Einzelne zuständig. Auf der Strasse sieht es besser aus: In neun von zehn gefilmten Fällen griff mindestens jemand ein. Brauchst du Hilfe, schau eine Person direkt an und gib ihr einen klaren Auftrag."}}
+"kurz":{"p": "In einem Versuch halfen 85 Prozent, wenn sie sich für den einzigen Zeugen hielten. Mit vier weiteren Zeugen half nur noch knapp jeder Dritte. Je mehr Leute da sind, desto weniger fühlt sich der Einzelne zuständig. Auf der Strasse sieht es besser aus: In neun von zehn gefilmten Fällen griff mindestens jemand ein. Brauchst du Hilfe, schau eine Person direkt an und gib ihr einen klaren Auftrag.", "audio": {"src": "audio/zuschauer-kurz.m4a", "dur": 28.4, "t": [0.25, 4.06]}}}
 ]
