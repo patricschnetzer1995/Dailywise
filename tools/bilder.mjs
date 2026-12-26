@@ -16,7 +16,8 @@ const vol=(id,r,dx,dy,hell,dunkel,sr,sy,so)=>`<filter id="${id}" filterUnits="us
 <feOffset in="b" dx="${dx}" dy="${dy}" result="o2"/><feComposite in="SourceAlpha" in2="o2" operator="out" result="i2"/><feFlood flood-color="#ffffff" flood-opacity="${hell}"/><feComposite in2="i2" operator="in" result="h"/>
 <feGaussianBlur in="SourceAlpha" stdDeviation="${sr}"/><feOffset dy="${sy}" result="s"/><feFlood flood-color="#3a2c22" flood-opacity="${so}"/><feComposite in2="s" operator="in" result="dr"/>
 <feMerge><feMergeNode in="dr"/><feMergeNode in="SourceGraphic"/><feMergeNode in="d"/><feMergeNode in="h"/></feMerge></filter>`;
-const DEFS=`<defs>${vol("gross",22,15,17,.42,.3,16,14,.15)}${vol("klein",8,5,6,.4,.26,7,6,.14)}
+const schrift=(n,d)=>`@font-face{font-family:${n};src:url(data:font/woff2;base64,${readFileSync(join(root,"fonts",d)).toString("base64")});font-weight:100 900}`;
+const DEFS=`<defs><style>${schrift("Inter","inter.woff2")}${schrift("Lesen","serif.woff2")}text{font-family:Inter;font-weight:600}.serif{font-family:Lesen}</style>${vol("gross",22,15,17,.42,.3,16,14,.15)}${vol("klein",8,5,6,.4,.26,7,6,.14)}
 <filter id="weich" filterUnits="userSpaceOnUse" x="-60" y="-60" width="1120" height="920"><feGaussianBlur stdDeviation="16"/></filter>
 <radialGradient id="licht" cx=".42" cy=".34" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
 
@@ -26,7 +27,7 @@ export function pruefe(name,s){
   if(!/viewBox="0 0 1000 800"/.test(s))f.push('viewBox muss "0 0 1000 800" sein');
   const t=(s.match(/data-thema="(\w+)"/)||[])[1];if(!GRUND[t])f.push("data-thema fehlt oder ist unbekannt");
   const w=[...new Set((s.match(/#[0-9a-fA-F]{3,8}\b(?=["; ])/g)||[]).filter(c=>!erlaubt.has(c.toLowerCase())))];if(w.length)f.push("Farben ausserhalb der Palette: "+w.join(", "));
-  if(/<text|<image|<script|<foreignObject/.test(s))f.push("text, image, script und foreignObject sind nicht erlaubt");
+  if(/<image|<script|<foreignObject/.test(s))f.push("image, script und foreignObject sind nicht erlaubt");
   if(!/filter="url\(#gross\)"/.test(s))f.push('das Hauptmotiv braucht filter="url(#gross)"');
   return {thema:t,fehler:f};
 }
