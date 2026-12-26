@@ -127,4 +127,4 @@ Ein Eintrag vorne in `articles.json`:
      "talk":"Frage fürs Gespräch?",
      "quiz":[{"q":"Frage?","a":["Antwort A","Antwort B","Antwort C"],"r":0,"e":"Erklärung in einem Satz."}]}
 
-`fig` zeigt auf die Position in `images`; 0 ist das Titelbild und kommt im Text nicht vor. `audio` trägt `tools/stimme.py` selbst ein. `id` nur Kleinbuchstaben, Ziffern und Bindestriche, nicht `heute`, `archiv`, `themen`, `mehr`, `woche`, `merk`, `karte`, `zeit`, `wissen`, `duell`, `wunsch` und nicht mit `t-` oder `d-` am Anfang.
+`fig` zeigt auf die Position in `images`; 0 ist das Titelbild und kommt im Text nicht vor. `audio` trägt `tools/stimme.py` selbst ein. `video` (Film zum Artikel, Quelle in `video/quelle/`, gerechnet mit `tools/film.mjs`) gehört nicht zum täglichen Lauf, solange hier nichts anderes steht. `id` nur Kleinbuchstaben, Ziffern und Bindestriche, nicht `heute`, `archiv`, `themen`, `mehr`, `woche`, `merk`, `karte`, `zeit`, `wissen`, `duell`, `wunsch` und nicht mit `t-` oder `d-` am Anfang.

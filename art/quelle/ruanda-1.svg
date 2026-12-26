@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="geschichte">
+<path d="M-60,430 Q90,330 250,400 Q400,310 560,390 Q730,300 880,380 Q980,340 1060,370 V860 H-60Z" fill="#afbea2"/>
+<path d="M-60,540 Q120,430 330,510 Q520,430 700,510 Q880,430 1060,500 V860 H-60Z" fill="#7f9775"/>
+<path d="M-60,650 Q200,560 500,620 Q800,560 1060,640 V860 H-60Z" fill="#506752"/>
+<circle cx="500" cy="300" r="250" fill="#fffdf8" opacity=".5" filter="url(#weich)"/>
+<ellipse cx="500" cy="716" rx="230" ry="24" fill="#5f4837" opacity=".3" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M380,700 L410,560 H590 L620,700 Q500,724 380,700Z" fill="#bcb6aa"/></g>
+<g filter="url(#gross)"><path d="M502,110 Q606,226 596,336 Q590,452 500,458 Q408,452 404,346 Q404,276 452,222 Q458,276 480,284 Q470,190 502,110Z" fill="#c78468"/></g>
+<g filter="url(#klein)"><path d="M506,216 Q564,300 556,368 Q548,440 500,444 Q450,440 448,376 Q450,334 476,304 Q484,340 498,342 Q492,276 506,216Z" fill="#cfa863"/><path d="M502,328 Q532,372 526,404 Q520,436 500,438 Q478,434 476,406 Q478,372 502,328Z" fill="#fffdf8"/></g>
+<g filter="url(#gross)"><path d="M290,440 Q500,484 710,440 Q700,566 580,590 H420 Q300,566 290,440Z" fill="#d9c7a5"/></g>
+<path d="M322,476 Q500,512 678,476" fill="none" stroke="#95745a" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+</svg>

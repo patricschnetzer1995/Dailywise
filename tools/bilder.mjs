@@ -10,7 +10,7 @@ const root=join(dirname(fileURLToPath(import.meta.url)),".."),Q=join(root,"art/q
 export const FARBEN={weiss:"#fffdf8",papier:"#f6f1e7",creme:"#eadfca",sand:"#d9c7a5",ocker:"#cfa863",terra:"#c78468",rost:"#a3604a",rose:"#dfb6a7",salbei:"#afbea2",moos:"#7f9775",wald:"#506752",nebel:"#cddce2",himmel:"#a5c3d1",petrol:"#5b879b",blau:"#28527a",nacht:"#24384d",flieder:"#cbbfd3",pflaume:"#8d7796",stein:"#bcb6aa",grau:"#777a7d",tinte:"#2f3133",holz:"#95745a",dunkelholz:"#5f4837",haut:"#e2c3a5",hautdunkel:"#b08263"};
 export const GRUND={geschichte:"#ece2d3",schweiz:"#efdfd8",geografie:"#dce7ea",persoenlichkeiten:"#eadfdc",natur:"#e1e8d9",koerper:"#f1e0da",psychologie:"#e6e0eb",technik:"#dee5ea",weltall:"#dcdfeb",wirtschaft:"#e7e5d5",politik:"#e2e4ea",klima:"#dbe7ec",ki:"#e2e1ee",wissenschaft:"#dfeae6",musik:"#f0e2dc",religion:"#efe4d4",sport:"#dfe9dc",kunst:"#eee1d2",essen:"#f2e8d2",sprache:"#ebe1e5"};
 
-const vol=(id,r,dx,dy,hell,dunkel,sr,sy,so)=>`<filter id="${id}" filterUnits="userSpaceOnUse" x="-60" y="-60" width="1120" height="920" color-interpolation-filters="sRGB">
+const vol=(id,r,dx,dy,hell,dunkel,sr,sy,so,feld='x="-60" y="-60" width="1120" height="920"')=>`<filter id="${id}" filterUnits="userSpaceOnUse" ${feld} color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceAlpha" stdDeviation="${r}" result="b"/>
 <feOffset in="b" dx="${-dx}" dy="${-dy}" result="o1"/><feComposite in="SourceAlpha" in2="o1" operator="out" result="i1"/><feFlood flood-color="#3a2c22" flood-opacity="${dunkel}"/><feComposite in2="i1" operator="in" result="d"/>
 <feOffset in="b" dx="${dx}" dy="${dy}" result="o2"/><feComposite in="SourceAlpha" in2="o2" operator="out" result="i2"/><feFlood flood-color="#ffffff" flood-opacity="${hell}"/><feComposite in2="i2" operator="in" result="h"/>
@@ -20,6 +20,9 @@ const schrift=(n,d)=>`@font-face{font-family:${n};src:url(data:font/woff2;base64
 const DEFS=`<defs><style>${schrift("Inter","inter.woff2")}${schrift("Lesen","serif.woff2")}text{font-family:Inter;font-weight:600}.serif{font-family:Lesen}</style>${vol("gross",22,15,17,.42,.3,16,14,.15)}${vol("klein",8,5,6,.4,.26,7,6,.14)}
 <filter id="weich" filterUnits="userSpaceOnUse" x="-60" y="-60" width="1120" height="920"><feGaussianBlur stdDeviation="16"/></filter>
 <radialGradient id="licht" cx=".42" cy=".34" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>`;
+
+// Gleiche Plastik für die Figuren im Film (tools/film.mjs), dort ist die Zeichenfläche grösser
+export const FILTER=laden=>{const f='x="-420" y="-420" width="2400" height="2400"';return `<defs><style>${["Inter:inter.woff2","Lesen:serif.woff2"].map(x=>{const[n,d]=x.split(":");return `@font-face{font-family:${n};src:url(data:font/woff2;base64,${laden(d)});font-weight:100 900}`}).join("")}text{font-family:Inter}.serif{font-family:Lesen}</style>${vol("gross",18,12,14,.4,.3,14,12,.2,f)}${vol("klein",7,5,6,.36,.26,7,6,.16,f)}</defs>`};
 
 const erlaubt=new Set(Object.values(FARBEN));
 export function pruefe(name,s){

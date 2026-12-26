@@ -51,6 +51,8 @@ for a in A:
         if not (R / t["src"]).is_file(): f("Aufnahme fehlt")
         if len(t["t"]) != soll: f(f"Aufnahme hat {len(t['t'])} Abschnitte statt {soll}, bitte mit --neu neu aufnehmen")
     else: H.append(f"{a['id']}: noch ohne Aufnahme")
+    if v := a.get("video"):
+        if not all((R / v[k]).is_file() for k in ("src", "poster")) or not 120 <= v["dur"] <= 300: f("Film oder Titelbild fehlt, oder die Länge liegt nicht zwischen 2 und 5 Minuten")
     if not (t := a["deep"].get("audio")): H.append(f"{a['id']}: Vertiefung noch ohne Aufnahme")
     elif not (R / t["src"]).is_file() or len(t["t"]) != len(a["deep"]["body"]): f("Aufnahme der Vertiefung fehlt oder passt nicht, bitte mit --neu --nur-tiefer neu aufnehmen")
 for k, x in json.loads((R / "tage.json").read_text()).items():
