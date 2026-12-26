@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="essen">
+<ellipse cx="330" cy="606" rx="130" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<ellipse cx="670" cy="606" rx="130" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M230,200 H430 L408,600 H252Z" fill="#cddce2"/></g><path d="M242,300 H418 L400,588 H260Z" fill="#c78468" opacity=".85"/><ellipse cx="330" cy="300" rx="88" ry="16" fill="#dfb6a7"/><g filter="url(#klein)"><path d="M350,120 h16 l-30,440 h-16Z" fill="#fffdf8"/></g>
+<g filter="url(#gross)"><path d="M570,200 H770 L748,600 H592Z" fill="#cddce2"/></g><path d="M582,300 H758 L740,588 H600Z" fill="#c78468" opacity=".85"/><ellipse cx="670" cy="300" rx="88" ry="16" fill="#dfb6a7"/><g filter="url(#klein)"><path d="M690,120 h16 l-30,440 h-16Z" fill="#fffdf8"/></g>
+<g filter="url(#klein)"><rect x="270" y="410" width="120" height="80" rx="14" fill="#fffdf8"/></g><text x="330" y="468" text-anchor="middle" font-size="54" fill="#a3604a">A</text>
+<g filter="url(#klein)"><rect x="610" y="410" width="120" height="80" rx="14" fill="#fffdf8"/></g><text x="670" y="468" text-anchor="middle" font-size="54" fill="#a3604a">B</text>
+<text x="500" y="460" text-anchor="middle" font-size="150" fill="#cfa863">?</text>
+<text x="500" y="700" text-anchor="middle" font-size="36" fill="#2f3133">Welches Glas enthält Zucker?</text>
+</svg>

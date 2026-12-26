@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="psychologie">
+<g filter="url(#gross)"><rect x="150" y="600" width="700" height="16" rx="8" fill="#95745a"/></g>
+<g filter="url(#gross)"><rect x="175" y="209.00000000000006" width="150" height="390.99999999999994" rx="14" fill="#7f9775"/></g><text x="250" y="189.00000000000006" text-anchor="middle" font-size="50" fill="#2f3133">85 %</text><text x="250" y="660" text-anchor="middle" font-size="32" fill="#2f3133">allein</text><text x="250" y="698" text-anchor="middle" font-size="28" fill="#777a7d">kein Zeuge sonst</text>
+<g filter="url(#gross)"><rect x="425" y="314.8" width="150" height="285.2" rx="14" fill="#cfa863"/></g><text x="500" y="294.8" text-anchor="middle" font-size="50" fill="#2f3133">62 %</text><text x="500" y="660" text-anchor="middle" font-size="32" fill="#2f3133">zu zweit</text><text x="500" y="698" text-anchor="middle" font-size="28" fill="#777a7d">ein weiterer</text>
+<g filter="url(#gross)"><rect x="675" y="457.4" width="150" height="142.6" rx="14" fill="#c78468"/></g><text x="750" y="437.4" text-anchor="middle" font-size="50" fill="#2f3133">31 %</text><text x="750" y="660" text-anchor="middle" font-size="32" fill="#2f3133">zu fünft</text><text x="750" y="698" text-anchor="middle" font-size="28" fill="#777a7d">vier weitere</text>
+</svg>

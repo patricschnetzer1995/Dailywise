@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="kunst">
+<ellipse cx="500" cy="690" rx="350" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><rect x="150" y="220" width="40" height="470" rx="14" fill="#95745a"/><rect x="810" y="330" width="40" height="360" rx="14" fill="#95745a"/><rect x="160" y="250" width="60" height="250" rx="10" fill="#95745a"/></g>
+<g filter="url(#gross)"><rect x="170" y="460" width="660" height="60" rx="10" fill="#5f4837"/></g>
+<g filter="url(#gross)"><rect x="186" y="380" width="640" height="96" rx="30" fill="#f6f1e7"/></g>
+<g filter="url(#gross)"><path d="M340,376 Q350,356 400,356 H800 Q834,360 830,400 V500 Q834,530 800,528 Q770,510 740,528 Q700,512 660,528 Q620,512 580,528 Q540,512 500,528 Q460,512 420,528 Q360,524 344,500Z" fill="#5b879b"/></g>
+<g filter="url(#gross)"><rect x="196" y="330" width="150" height="70" rx="30" fill="#fffdf8"/></g>
+<g transform="translate(330,556) skewX(-24)"><g filter="url(#gross)"><rect x="60" y="0" width="330" height="112" rx="4" fill="#cfa863"/></g><rect x="76" y="12" width="298" height="88" rx="0" fill="#5f4837"/><path d="M190,100 Q190,46 236,46 Q290,48 290,100Z" fill="#2f3133"/><ellipse cx="236" cy="46" rx="19" ry="25" fill="#e2c3a5"/><path d="M214,54 Q210,16 236,16 Q262,16 258,54 Q250,30 236,30 Q222,30 214,54Z" fill="#95745a"/></g>
+</svg>

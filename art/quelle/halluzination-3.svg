@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="ki">
+<ellipse cx="500" cy="680" rx="330" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g transform="rotate(0 340 636)"><g filter="url(#klein)"><rect x="190" y="636" width="300" height="34" rx="6" fill="#fffdf8"/></g></g>
+<g transform="rotate(-2 340 600)"><g filter="url(#klein)"><rect x="190" y="600" width="300" height="34" rx="6" fill="#eadfca"/></g></g>
+<g transform="rotate(2 340 564)"><g filter="url(#klein)"><rect x="190" y="564" width="300" height="34" rx="6" fill="#fffdf8"/></g></g>
+<g transform="rotate(-1 340 528)"><g filter="url(#klein)"><rect x="190" y="528" width="300" height="34" rx="6" fill="#f6f1e7"/></g></g>
+<g transform="rotate(-4 340 380)"><g filter="url(#gross)"><rect x="210" y="250" width="260" height="276" rx="10" fill="#fffdf8"/></g><text x="340" y="340" text-anchor="middle" font-size="80" fill="#a3604a" class="serif">§</text><path d="M246,384 H434" fill="none" stroke="#bcb6aa" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M246,416 H434" fill="none" stroke="#bcb6aa" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M246,448 H434" fill="none" stroke="#bcb6aa" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M246,480 H434" fill="none" stroke="#bcb6aa" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#gross)"><ellipse cx="690" cy="650" rx="140" ry="30" fill="#5f4837"/><ellipse cx="690" cy="628" rx="120" ry="26" fill="#95745a"/></g>
+<g transform="rotate(-32 690 440)"><g filter="url(#gross)"><rect x="674" y="440" width="32" height="280" rx="14" fill="#95745a"/></g><g filter="url(#gross)"><rect x="590" y="340" width="200" height="120" rx="16" fill="#5f4837"/><rect x="574" y="330" width="34" height="140" rx="12" fill="#95745a"/><rect x="772" y="330" width="34" height="140" rx="12" fill="#95745a"/></g><rect x="612" y="340" width="14" height="120" rx="0" fill="#cfa863"/><rect x="754" y="340" width="14" height="120" rx="0" fill="#cfa863"/></g>
+</svg>

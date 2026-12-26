@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="sprache">
+<ellipse cx="500" cy="690" rx="320" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><rect x="200" y="130" width="600" height="540" rx="20" fill="#c78468"/></g>
+<g filter="url(#klein)"><rect x="222" y="120" width="566" height="534" rx="10" fill="#fffdf8"/></g>
+<path d="M250,210 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,264 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,318 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,372 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,426 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,480 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,534 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,588 H760" fill="none" stroke="#a5c3d1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330,130 V644" fill="none" stroke="#dfb6a7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="246" cy="180" r="9" fill="#bcb6aa"/>
+<circle cx="246" cy="270" r="9" fill="#bcb6aa"/>
+<circle cx="246" cy="360" r="9" fill="#bcb6aa"/>
+<circle cx="246" cy="450" r="9" fill="#bcb6aa"/>
+<circle cx="246" cy="540" r="9" fill="#bcb6aa"/>
+<circle cx="246" cy="630" r="9" fill="#bcb6aa"/>
+<text x="360" y="305" text-anchor="start" font-size="56" fill="#bcb6aa" class="serif">einundzwanzig</text>
+<path d="M350,288 H716" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="413" text-anchor="start" font-size="60" fill="#28527a" class="serif">zwanzigeins</text>
+<g transform="translate(690,470) rotate(-142)"><g transform="translate(-500,-400)"><g filter="url(#gross)"><g transform="translate(500,400)"><path d="M0,0 L-18,-54 H18Z" fill="#d9c7a5"/><rect x="-18" y="-230" width="36" height="178" rx="0" fill="#cfa863"/><rect x="-18" y="-262" width="36" height="40" rx="10" fill="#a3604a"/></g></g></g><path d="M0,0 L-7,-20 H7Z" fill="#2f3133"/></g>
+</svg>

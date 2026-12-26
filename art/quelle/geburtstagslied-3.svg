@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="musik">
+<ellipse cx="440" cy="690" rx="240" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M430,640 H810 q30,0 30,26 v14 H430Z" fill="#24384d"/></g>
+<rect x="560" y="650" width="18" height="14" rx="3" fill="#fffdf8"/>
+<rect x="600" y="650" width="18" height="14" rx="3" fill="#fffdf8"/>
+<rect x="640" y="650" width="18" height="14" rx="3" fill="#fffdf8"/>
+<rect x="680" y="650" width="18" height="14" rx="3" fill="#fffdf8"/>
+<rect x="720" y="650" width="18" height="14" rx="3" fill="#fffdf8"/>
+<rect x="760" y="650" width="18" height="14" rx="3" fill="#fffdf8"/>
+<rect x="800" y="650" width="18" height="14" rx="3" fill="#fffdf8"/>
+<g filter="url(#gross)"><path fill="#bcb6aa" fill-rule="evenodd" d="M430,140 a250,250 0 1 0 .1,0Z M430,192 a58,58 0 1 0 .1,0Z M563,289 a58,58 0 1 0 .1,0Z M512,445 a58,58 0 1 0 .1,0Z M348,445 a58,58 0 1 0 .1,0Z M297,289 a58,58 0 1 0 .1,0Z"/></g>
+<g filter="url(#klein)"><circle cx="430" cy="390" r="34" fill="#24384d"/></g>
+<circle cx="430" cy="390" r="12" fill="#bcb6aa"/>
+<g filter="url(#gross)"><g transform="rotate(12 720 300)"><path d="M600,230 H810 V370 H600 L556,300Z" fill="#cfa863"/></g></g>
+<g transform="rotate(12 720 300)"><circle cx="592" cy="300" r="11" fill="#f6f1e7"/><text x="706" y="318" text-anchor="middle" font-size="50" fill="#5f4837">1500 $</text></g>
+</svg>

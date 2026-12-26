@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="politik">
+<text x="190" y="140" text-anchor="start" font-size="40" fill="#2f3133">Eingelegte Vetos</text>
+<text x="400" y="230" text-anchor="end" font-size="32" fill="#2f3133">Russland *</text><g filter="url(#klein)"><rect x="420" y="190" width="360" height="56" rx="14" fill="#a3604a"/></g><text x="796" y="230" text-anchor="start" font-size="34" fill="#2f3133">120</text>
+<text x="400" y="320" text-anchor="end" font-size="32" fill="#2f3133">USA</text><g filter="url(#klein)"><rect x="420" y="280" width="246" height="56" rx="14" fill="#28527a"/></g><text x="682" y="320" text-anchor="start" font-size="34" fill="#2f3133">82</text>
+<text x="400" y="410" text-anchor="end" font-size="32" fill="#2f3133">Grossbritannien</text><g filter="url(#klein)"><rect x="420" y="370" width="87" height="56" rx="14" fill="#5b879b"/></g><text x="523" y="410" text-anchor="start" font-size="34" fill="#2f3133">29</text>
+<text x="400" y="500" text-anchor="end" font-size="32" fill="#2f3133">Frankreich</text><g filter="url(#klein)"><rect x="420" y="460" width="48" height="56" rx="14" fill="#5b879b"/></g><text x="484" y="500" text-anchor="start" font-size="34" fill="#2f3133">16</text>
+<text x="400" y="590" text-anchor="end" font-size="32" fill="#2f3133">China</text><g filter="url(#klein)"><rect x="420" y="550" width="48" height="56" rx="14" fill="#5b879b"/></g><text x="484" y="590" text-anchor="start" font-size="34" fill="#2f3133">16</text>
+<text x="190" y="680" text-anchor="start" font-size="28" fill="#777a7d">* bis 1991 Sowjetunion</text>
+<g filter="url(#gross)" opacity="0"><rect x="0" y="0" width="1" height="1" rx="0" fill="#fffdf8"/></g>
+</svg>

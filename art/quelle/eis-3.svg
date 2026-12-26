@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="wissenschaft">
+<g filter="url(#gross)"><circle cx="271" cy="381" r="24" fill="#5b879b"/><circle cx="247" cy="339" r="24" fill="#5b879b"/><circle cx="296" cy="339" r="24" fill="#5b879b"/><circle cx="242" cy="423" r="24" fill="#5b879b"/><circle cx="298" cy="424" r="24" fill="#5b879b"/><circle cx="222" cy="378" r="24" fill="#5b879b"/><circle cx="320" cy="378" r="24" fill="#5b879b"/><circle cx="270" cy="294" r="24" fill="#5b879b"/><circle cx="267" cy="465" r="24" fill="#5b879b"/><circle cx="194" cy="339" r="24" fill="#5b879b"/><circle cx="347" cy="335" r="24" fill="#5b879b"/><circle cx="197" cy="421" r="24" fill="#5b879b"/><circle cx="346" cy="421" r="24" fill="#5b879b"/><circle cx="217" cy="296" r="24" fill="#5b879b"/><circle cx="318" cy="292" r="24" fill="#5b879b"/><circle cx="223" cy="469" r="24" fill="#5b879b"/><circle cx="319" cy="469" r="24" fill="#5b879b"/><circle cx="170" cy="381" r="24" fill="#5b879b"/><circle cx="368" cy="383" r="24" fill="#5b879b"/><circle cx="246" cy="253" r="24" fill="#5b879b"/><circle cx="297" cy="249" r="24" fill="#5b879b"/><circle cx="244" cy="508" r="24" fill="#5b879b"/><circle cx="293" cy="507" r="24" fill="#5b879b"/><circle cx="169" cy="294" r="24" fill="#5b879b"/></g>
+<path d="M529,349 L529,411" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529,349 L583,318" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M529,411 L583,442" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583,256 L583,318" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583,256 L636,225" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583,318 L636,349" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583,442 L583,504" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583,442 L636,411" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583,504 L636,535" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636,225 L690,256" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636,349 L636,411" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636,349 L690,318" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636,411 L690,442" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M636,535 L690,504" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,256 L690,318" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,256 L744,225" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,318 L744,349" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,442 L690,504" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,442 L744,411" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M690,504 L744,535" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744,225 L797,256" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744,349 L744,411" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744,349 L797,318" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744,411 L797,442" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M744,535 L797,504" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M797,256 L797,318" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M797,318 L851,349" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M797,442 L797,504" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M797,442 L851,411" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M851,349 L851,411" fill="none" stroke="#bcb6aa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#gross)"><circle cx="529" cy="349" r="24" fill="#a5c3d1"/><circle cx="529" cy="411" r="24" fill="#a5c3d1"/><circle cx="583" cy="256" r="24" fill="#a5c3d1"/><circle cx="583" cy="318" r="24" fill="#a5c3d1"/><circle cx="583" cy="442" r="24" fill="#a5c3d1"/><circle cx="583" cy="504" r="24" fill="#a5c3d1"/><circle cx="636" cy="225" r="24" fill="#a5c3d1"/><circle cx="636" cy="349" r="24" fill="#a5c3d1"/><circle cx="636" cy="411" r="24" fill="#a5c3d1"/><circle cx="636" cy="535" r="24" fill="#a5c3d1"/><circle cx="690" cy="256" r="24" fill="#a5c3d1"/><circle cx="690" cy="318" r="24" fill="#a5c3d1"/><circle cx="690" cy="442" r="24" fill="#a5c3d1"/><circle cx="690" cy="504" r="24" fill="#a5c3d1"/><circle cx="744" cy="225" r="24" fill="#a5c3d1"/><circle cx="744" cy="349" r="24" fill="#a5c3d1"/><circle cx="744" cy="411" r="24" fill="#a5c3d1"/><circle cx="744" cy="535" r="24" fill="#a5c3d1"/><circle cx="797" cy="256" r="24" fill="#a5c3d1"/><circle cx="797" cy="318" r="24" fill="#a5c3d1"/><circle cx="797" cy="442" r="24" fill="#a5c3d1"/><circle cx="797" cy="504" r="24" fill="#a5c3d1"/><circle cx="851" cy="349" r="24" fill="#a5c3d1"/><circle cx="851" cy="411" r="24" fill="#a5c3d1"/></g>
+<text x="270" y="660" text-anchor="middle" font-size="44" fill="#2f3133">Wasser</text>
+<text x="690" y="660" text-anchor="middle" font-size="44" fill="#2f3133">Eis</text>
+<text x="480" y="730" text-anchor="middle" font-size="30" fill="#777a7d">gleich viele Teilchen, mehr Platz</text>
+</svg>

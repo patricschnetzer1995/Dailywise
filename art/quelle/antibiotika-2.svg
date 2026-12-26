@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="koerper">
+<path d="M190,330 q-46,-30 -40,-70 M182,400 q-60,6 -70,-20 M200,470 q-40,40 -76,20" fill="none" stroke="#506752" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#gross)"><rect x="170" y="270" width="420" height="260" rx="130" fill="#506752"/></g>
+<g filter="url(#klein)"><rect x="192" y="292" width="376" height="216" rx="108" fill="#afbea2"/></g>
+<path d="M300,360 q40,-44 70,4 q30,46 66,-4 q34,-30 56,14 q10,50 -50,46 q-60,-14 -90,14 q-46,16 -54,-30 q-10,-24 2,-44Z" fill="none" stroke="#5b879b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="415" cy="358" r="7" fill="#7f9775"/>
+<circle cx="452" cy="332" r="7" fill="#7f9775"/>
+<circle cx="287" cy="457" r="7" fill="#7f9775"/>
+<circle cx="298" cy="413" r="7" fill="#7f9775"/>
+<circle cx="279" cy="449" r="7" fill="#7f9775"/>
+<circle cx="359" cy="329" r="7" fill="#7f9775"/>
+<circle cx="294" cy="431" r="7" fill="#7f9775"/>
+<circle cx="464" cy="337" r="7" fill="#7f9775"/>
+<circle cx="373" cy="343" r="7" fill="#7f9775"/>
+<circle cx="467" cy="335" r="7" fill="#7f9775"/>
+<circle cx="313" cy="377" r="7" fill="#7f9775"/>
+<circle cx="281" cy="467" r="7" fill="#7f9775"/>
+<circle cx="453" cy="332" r="7" fill="#7f9775"/>
+<circle cx="363" cy="331" r="7" fill="#7f9775"/>
+<circle cx="318" cy="394" r="7" fill="#7f9775"/>
+<circle cx="464" cy="356" r="7" fill="#7f9775"/>
+<g filter="url(#klein)"><g transform="translate(745,400) rotate(0)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(30)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(60)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(90)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(120)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(150)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(180)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(210)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(240)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(270)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(300)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g><g transform="translate(745,400) rotate(330)"><path d="M0,-66 V-98" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="-104" r="12" fill="#a3604a"/></g></g>
+<g filter="url(#gross)"><circle cx="745" cy="400" r="68" fill="#c78468"/></g>
+<circle cx="745" cy="400" r="40" fill="#a3604a" opacity=".5"/>
+<path d="M722,396 q12,-20 24,0 t24,4" fill="none" stroke="#eadfca" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="620" text-anchor="middle" font-size="40" fill="#2f3133">Bakterium</text>
+<text x="380" y="662" text-anchor="middle" font-size="30" fill="#777a7d">mit Zellwand</text>
+<text x="745" y="620" text-anchor="middle" font-size="40" fill="#2f3133">Virus</text>
+<text x="745" y="662" text-anchor="middle" font-size="30" fill="#777a7d">ohne Zellwand</text>
+</svg>
