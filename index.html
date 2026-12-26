@@ -117,7 +117,7 @@ sup{font:550 .62em/0 Inter,-apple-system,sans-serif}sup a{color:var(--acc);text-
 figure{margin:28px 0 12px}figure .im{aspect-ratio:5/4;border-radius:24px}
 figcaption{font:400 13.5px/1.45 Inter,-apple-system,sans-serif;color:var(--muted);margin:10px 2px 0;hyphens:none}
 /* Nach dem Artikel: Schlusszeichen, dann ein eigener Bereich mit klaren Titeln */
-.ende{display:flex;align-items:center;gap:14px;margin:34px 0 30px;color:var(--muted);font-size:13px;font-weight:550}.ende::before,.ende::after{content:"";flex:1;height:1px;background:var(--line)}
+.ende{height:38px}
 .nach{--nb:#eae6de;margin:0 -22px;padding:2px 22px 30px;background:var(--nb);border-radius:30px 30px 0 0}
 html.dark .nach{--nb:#1d1d1b;--card:#2a2926;--soft:#383632;--line:#3a3834}
 .nach>.sec{font-size:22px;letter-spacing:-.02em;margin:36px 2px 12px}.nach>.sec:first-child{margin-top:28px}.nach .sec+.card{margin-top:0}
@@ -129,7 +129,7 @@ html.dark .nach{--nb:#1d1d1b;--card:#2a2926;--soft:#383632;--line:#3a3834}
 .mzk{display:block;width:100%;margin-top:14px}.mzk .kopf{display:flex;align-items:center;gap:14px;padding:12px 0 14px;border-bottom:1px solid var(--line)}.mzk .kopf .im{flex:0 0 56px;height:56px;border-radius:16px}.mzk h3{font-size:16.5px;line-height:1.3;font-weight:650;letter-spacing:-.012em;margin-top:2px;text-wrap:pretty}.mzk .kopf>svg{flex:none;width:20px;height:20px;color:var(--muted);transform:rotate(180deg)}
 .mzk li{font-size:15.5px;padding:11px 0}.mzk li::before{width:22px;height:22px;font-size:12px}
 .more{display:flex;align-items:center;justify-content:space-between;gap:14px;color:inherit;background:var(--card);border-radius:26px;padding:18px 20px;margin-top:12px;text-decoration:none;box-shadow:var(--sh)}
-.more span{display:block;font-size:13.5px;color:var(--acc);font-weight:600}.more b{display:block;font-size:16.5px;font-weight:600;margin-top:3px;line-height:1.3}.more em{font-style:normal;font-size:13.5px;color:var(--muted)}
+.more span{display:block;font-size:13.5px;color:var(--acc);font-weight:600}.more b{display:block;font-size:17px;font-weight:600;letter-spacing:-.01em;line-height:1.3}.more em{font-style:normal;font-size:13.5px;color:var(--muted)}
 .more svg{width:22px;height:22px;flex:none;color:var(--muted)}
 .src ol{list-style:none;counter-reset:n}
 .src li{counter-increment:n;display:grid;grid-template-columns:28px minmax(0,1fr);font-size:14px;line-height:1.45;border-radius:10px;transition:background .3s}
@@ -155,7 +155,7 @@ html.dark .nach{--nb:#1d1d1b;--card:#2a2926;--soft:#383632;--line:#3a3834}
 .wt{padding:16px 0;border-top:1px solid var(--line);width:100%;display:flex;gap:14px}.wt:first-of-type{border-top:0}.wt .im{flex:0 0 64px;height:64px;border-radius:17px}.wt p{font-size:15.5px;line-height:1.45;margin-top:3px}
 /* Begriffe, Vertiefung, eigene Frage */
 .gl{display:inline;font:inherit;color:inherit;user-select:text;-webkit-user-select:text;text-decoration:underline dotted color-mix(in srgb,var(--acc) 75%,transparent) 1.5px;text-underline-offset:4px;hyphens:auto}
-.deep>.hd{display:flex;align-items:center;gap:14px;width:100%}.deep>.hd>span:first-child{flex:1}.deep>.hd b{display:block;font-size:13.5px;color:var(--acc);font-weight:600}.deep>.hd em{display:block;font-style:normal;font-size:17px;font-weight:600;letter-spacing:-.01em;margin-top:2px}.deep>.hd svg{width:22px;height:22px;color:var(--muted);transition:transform .25s;transform:rotate(-90deg)}.deep.a>.hd svg{transform:rotate(90deg)}
+.deep>.hd{display:flex;align-items:center;gap:14px;width:100%}.deep>.hd>span:first-child{flex:1}.deep>.hd b{display:block;font-size:13.5px;color:var(--acc);font-weight:600}.deep>.hd em{display:block;font-style:normal;font-size:17px;font-weight:600;letter-spacing:-.01em}.deep>.hd svg{width:22px;height:22px;color:var(--muted);transition:transform .25s;transform:rotate(-90deg)}.deep.a>.hd svg{transform:rotate(90deg)}
 .deep .txt{margin-top:16px;padding-top:0}.deep .txt h2{margin-top:26px}.deep .txt h2+p{margin-top:12px}.deep .btn{margin-top:16px;background:var(--soft);color:var(--ink)}
 .deep .qu{font-size:13px;color:var(--muted);line-height:1.6;margin-top:18px}.qu a{color:inherit}
 .jt b{font-size:13.5px;color:var(--acc);font-weight:600}.jt p{font-size:16.5px;line-height:1.45;font-weight:500;margin-top:5px}.jt{display:block;color:inherit;text-decoration:none}
@@ -286,9 +286,9 @@ const QZ={};
 const quizNew=(key,L,t)=>QZ[key]={key,L,t,n:0,sel:-1,res:[]};
 function quizHtml(z){
  const N=z.L.length,solo=z.key==="frisch";
- if(z.n>=N){const g=z.res.filter(Boolean).length;return `<div class="qh"><b>${z.t}</b></div><h3>${solo?(g===N?"Sitzt!":"Gut aufgefrischt."):g===N?"Alles richtig!":g?`${g} von ${N} richtig.`:"Diesmal keine richtig."}</h3>${N>1?`<div class="pts">${z.res.map(x=>`<i class="${x?"g":"b"}"></i>`).join("")}</div>`:""}<p class="why">${solo?"Die nächste Frage kommt an einem anderen Tag.":z.L[0]&&z.L[0].startsWith("b|")?"In jeder Runde kommen andere Bilder.":"Einzelne Fragen tauchen später unter Heute wieder auf, damit es hängen bleibt."}</p>${z.key==="runde"?nochmals(z):""}`}
+ if(z.n>=N){const g=z.res.filter(Boolean).length;return `${z.t?`<div class="qh"><b>${z.t}</b></div>`:""}<h3>${solo?(g===N?"Sitzt!":"Gut aufgefrischt."):g===N?"Alles richtig!":g?`${g} von ${N} richtig.`:"Diesmal keine richtig."}</h3>${N>1?`<div class="pts">${z.res.map(x=>`<i class="${x?"g":"b"}"></i>`).join("")}</div>`:""}${z.key==="runde"?nochmals(z):""}`}
  const{a,q}=ask(z.L[z.n]),done=z.sel>=0;
- return `<div class="qh"><b>${z.t}</b><span>${N>1?`Frage ${z.n+1} von ${N}`:esc(when(a.date))}</span></div><h3>${esc(q.q)}</h3>${q.im?`<div class="im qi">${pic({...q.im,alt:""},0)}</div>`:""}${q.a.map((x,i)=>`<button class="ans press${done?(i===q.r?" ok":i===z.sel?" no":""):""}" data-ans="${i}"${done?" disabled":""}><span>${esc(x)}</span>${done&&i===q.r?IC.ok:done&&i===z.sel?IC.x:""}</button>`).join("")}${done?`<p class="why"><b>${z.sel===q.r?"Richtig.":"Nicht ganz."}</b> ${esc(q.e)}</p><button class="btn press" data-qn>${z.n+1<N?"Nächste Frage":"Fertig"}</button>`:""}`;
+ return `<div class="qh"><b>${z.t}</b><span>${N>1?`${z.n+1} von ${N}`:""}</span></div><h3>${esc(q.q)}</h3>${q.im?`<div class="im qi">${pic({...q.im,alt:""},0)}</div>`:""}${q.a.map((x,i)=>`<button class="ans press${done?(i===q.r?" ok":i===z.sel?" no":""):""}" data-ans="${i}"${done?" disabled":""}><span>${esc(x)}</span>${done&&i===q.r?IC.ok:done&&i===z.sel?IC.x:""}</button>`).join("")}${done?`<p class="why"><b>${z.sel===q.r?"Richtig.":"Nicht ganz."}</b> ${esc(q.e)}</p><button class="btn press" data-qn>${z.n+1<N?"Nächste Frage":"Fertig"}</button>`:""}`;
 }
 /* Reiter Quiz: zehn Fragen, gemischt, zu einem Thema oder zu Bildern. Falsche kommen zuerst wieder, dann neue, dann jene, die am längsten her sind. */
 const quizArt=()=>{const L=list();return ["gelesen","alle","bilder"].includes(S.qm)||L.some(a=>a.quiz&&a.topic===S.qm)?S.qm:L.filter(isRead).length>3?"gelesen":"alle"};
@@ -297,12 +297,12 @@ function runde(){
  const m=quizArt(),A=list(),alt=QZ.runde?QZ.runde.L:[];
  if(m==="bilder"){
   const B=A.filter(a=>!a.images[0].src.startsWith("art/thema-")),vor=new Set(alt.map(qid)),L=[...misch(B.filter(a=>!vor.has(a.id))),...misch(B.filter(a=>vor.has(a.id)))].slice(0,10);
-  return quizNew("runde",B.length<3?[]:L.map(a=>{const u=misch(B.filter(x=>x!==a&&x.topic!==a.topic)),F=(u.length>1?u:misch(B.filter(x=>x!==a))).slice(0,2);return `b|${a.id}|${Math.floor(Math.random()*a.images.length)}|${misch([a,...F]).map(x=>x.id)}`}),"Bilderquiz");
+  return quizNew("runde",B.length<3?[]:L.map(a=>{const u=misch(B.filter(x=>x!==a&&x.topic!==a.topic)),F=(u.length>1?u:misch(B.filter(x=>x!==a))).slice(0,2);return `b|${a.id}|${Math.floor(Math.random()*a.images.length)}|${misch([a,...F]).map(x=>x.id)}`}),"");
  }
  const W=x=>{const l=S.lk[x];return (alt.includes(x)?4:0)+(l&&l.k===0?0:!l||l.k===undefined?1:2)+Math.random()*1.5};
  const F=A.filter(a=>a.quiz&&(m==="alle"||(m==="gelesen"?isRead(a):a.topic===m))).flatMap(a=>a.quiz.map((_,k)=>a.id+"#"+k)).map(x=>[W(x),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
  const L=[],n={};for(const g of [1,2,3])for(const x of F)if(L.length<10&&!L.includes(x)&&(n[qid(x)]||0)<g){n[qid(x)]=(n[qid(x)]||0)+1;L.push(x)}
- return quizNew("runde",L,["gelesen","alle"].includes(m)?"Gemischte Runde":topic(m));
+ return quizNew("runde",L,"");
 }
 const nochmals=z=>{const I=[...new Set(z.L.filter((_,i)=>!z.res[i]).map(qid))];return `<button class="btn press" data-qr>Neue Runde</button>${I.length?`<h2 class="sec">Zum Nachlesen</h2>${I.map(i=>row(ALL.find(a=>a.id===i))).join("")}`:""}`};
 const quizBox=(key,L,t)=>{const z=QZ[key]&&QZ[key].L.join()===L.join()?QZ[key]:quizNew(key,L,t);return L.length?`<section class="card quiz" data-quiz="${esc(key)}" aria-live="polite">${quizHtml(z)}</section>`:""};
@@ -322,24 +322,23 @@ const markBtn=(a,c)=>`<button class="${c}${marked(a)?" on":""}" data-mark="${esc
 const shareBtn=(a,c)=>`<button class="${c}" data-share="${esc(a.id)}" aria-label="Teilen">${IC.share}</button>`;
 const sayBtn=a=>a.audio?`<button class="btn press" data-say="${esc(a.id)}">${IC.play}<span>${sayText(a.id)}</span><small>${clock(a.audio.dur-(S.po[a.id]||0))}</small></button>`:"";
 const sayText=id=>S.po[id]?"Weiterhören":"Anhören";
-const empty=(t,p)=>`<div class="empty"><b>${t}</b>${p}</div>`;
+const empty=t=>`<div class="empty"><b>${t}</b></div>`;
 const byMonth=(L,solo)=>{let m="";return L.map(a=>{const k=a.date.slice(0,7),h=k===m?"":`<h2 class="mon">${fmt(a.date,{month:"long",year:"numeric"})}</h2>`;m=k;return h+row(a,1,solo)}).join("")};
 const found=()=>{
  const q=st.q.trim().toLowerCase();
  if(st.f==="reihen"&&!q){const da=x=>list().some(a=>a.reihe&&a.reihe.id===x.id),neu=REIHEN.filter(x=>!da(x));return REIHEN.filter(da).reverse().map(x=>reiheBox(x)).join("")+(neu.length?`<h2 class="sec">Demnächst</h2>${neu.map(x=>reiheBox(x)).join("")}`:"")}
  const L=list().filter(a=>(st.f==="neu"?!isRead(a):st.f==="gemerkt"?marked(a):true)&&(!q||[a.title,a.short,topic(a.topic),...a.body.map(b=>b.p||b.h||"")].join(" ").toLowerCase().includes(q)));
- return L.length?byMonth(L):q?empty("Nichts gefunden","Versuch es mit einem anderen Begriff."):st.f==="gemerkt"?empty("Noch nichts gemerkt","Tippe bei einem Artikel auf das Lesezeichen."):empty("Alles gelesen","Der nächste Artikel kommt bald.");
+ return L.length?byMonth(L):q?empty("Nichts gefunden"):st.f==="gemerkt"?empty("Noch nichts gemerkt"):empty("Alles gelesen");
 };
 const V={
  heute(){
   const L=list(),a=L.find(x=>!x.wunsch),now=new Date();
-  if(!a)return heuteKopf()+empty("Noch kein Artikel","Schau etwas später wieder vorbei.");
-  const t=iso(now),wait=hm()<slot(now)&&a.date<t,d=new Date(now);if(!wait)d.setDate(d.getDate()+1);
+  if(!a)return heuteKopf()+empty("Noch kein Artikel");
+  const t=iso(now);
   const mein=L.filter(x=>x.wunsch&&x.date===t),neu=L.filter(x=>x!==a&&!mein.includes(x)&&!isRead(x)).slice(0,4);
   return heuteKopf(fmt(now,{weekday:"long",day:"numeric",month:"long"}))
    +(L.length>1?`<div class="rail" aria-label="Letzte Tage">${L.slice(0,14).map(x=>`<button class="day press${isRead(x)?"":" new"}" data-open="${esc(x.id)}" aria-label="${esc(when(x.date)+": "+x.title)}"><i>${pic({...x.images[0],alt:""})}</i>${when(x.date,{day:"numeric",month:"short"})}</button>`).join("")}</div>`:"")
-   +`<section class="hero"><button class="open" data-open="${esc(a.id)}"><div class="im">${pic(a.images[0],0)}</div><div class="tx"><div class="kick"><b>${esc(topic(a.topic))}</b>${a.date===t?"":when(a.date)+" · "}${mins(a)} Lesezeit</div><h2>${esc(a.title)}</h2><p>${esc(a.short)}</p></div></button><div class="acts">${sayBtn(a)||`<button class="btn press" data-open="${esc(a.id)}">${IC.heute}<span>Lesen</span></button>`}<span class="sp"></span>${markBtn(a,"ib")}${shareBtn(a,"ib")}</div></section>
-   <p class="next">Nächster Artikel ${wait?"heute":"morgen"} um ${slot(d)} Uhr</p>`
+   +`<section class="hero"><button class="open" data-open="${esc(a.id)}"><div class="im">${pic(a.images[0],0)}</div><div class="tx"><div class="kick"><b>${esc(topic(a.topic))}</b>${a.date===t?"":when(a.date)+" · "}${mins(a)}</div><h2>${esc(a.title)}</h2><p>${esc(a.short)}</p></div></button><div class="acts">${sayBtn(a)||`<button class="btn press" data-open="${esc(a.id)}">${IC.heute}<span>Lesen</span></button>`}<span class="sp"></span>${markBtn(a,"ib")}${shareBtn(a,"ib")}</div></section>`
    +(mein.length?`<h2 class="sec">${mein.length>1?"Deine Fragen":"Deine Frage"}</h2>${mein.map(x=>row(x)).join("")}`:"")+jahrestag(t)+wkCard()+fresh()
    +(neu.length?`<h2 class="sec">Noch nicht gelesen${neu.length>1&&neu.some(x=>x.audio)?`<button class="all press" data-all="${neu.filter(x=>x.audio).map(x=>x.id).join()}">${IC.play}Alle anhören</button>`:""}</h2>${neu.map(x=>row(x)).join("")}`:"");
  },
@@ -360,12 +359,12 @@ const V={
  quiz(){
   const m=quizArt(),c=(v,l)=>`<button class="chip" data-qm="${v}" aria-pressed="${m===v}">${l}</button>`,z=QZ.runde||runde(),L=list();
   return head("Quiz")+`<div class="chips" style="margin-top:4px">${c("gelesen","Gelesene")}${c("alle","Alle")}${c("bilder","Bilder")}${TOP.filter(([id])=>L.some(a=>a.quiz&&a.topic===id)).map(([id,n])=>c(id,n)).join("")}</div>`
-   +(z.L.length?`<section class="card quiz" data-quiz="runde" aria-live="polite">${quizHtml(z)}</section>`:empty("Noch nichts gelesen","Lies zuerst einen Artikel oder wähle «Alle»."));
+   +(z.L.length?`<section class="card quiz" data-quiz="runde" aria-live="polite">${quizHtml(z)}</section>`:empty("Noch nichts gelesen"));
  },
  merkzettel(){
   const L=list().filter(a=>a.merk),T=TOP.filter(([id])=>L.some(a=>a.topic===id)),f=T.some(([id])=>id===st.m)?st.m:"alle",c=(v,l)=>`<button class="chip" data-mz="${v}" aria-pressed="${f===v}">${l}</button>`;
   return head("Merkzettel")+`<div class="chips" style="margin-top:4px">${c("alle","Alle")}${T.map(([id,n])=>c(id,n)).join("")}</div>`
-   +(L.length?L.filter(a=>f==="alle"||a.topic===f).map(a=>`<button class="mz mzk press" data-open="${esc(a.id)}"><div class="kopf"><div class="im">${pic({...a.images[0],alt:""})}</div><div style="flex:1"><div class="kick"><b>${esc(topic(a.topic))}</b>${when(a.date)}</div><h3>${esc(a.title)}</h3></div>${IC.back}</div>${merkL(a)}</button>`).join(""):empty("Noch leer","Nach jedem Artikel stehen hier drei Sätze."));
+   +(L.length?L.filter(a=>f==="alle"||a.topic===f).map(a=>`<button class="mz mzk press" data-open="${esc(a.id)}"><div class="kopf"><div class="im">${pic({...a.images[0],alt:""})}</div><div style="flex:1"><div class="kick"><b>${esc(topic(a.topic))}</b>${when(a.date)}</div><h3>${esc(a.title)}</h3></div>${IC.back}</div>${merkL(a)}</button>`).join(""):empty("Noch leer"));
  },
  mehr(){
   const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button data-set="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${l}</button>`).join("")}</div>`;
@@ -388,8 +387,8 @@ function glossar(a){
 }
 function blatt(t,p){const d=$("#sh");d.className="w";d.innerHTML=`<h3>${esc(t)}</h3><p>${esc(p)}</p><button class="btn s press" id="shX"><span>Schliessen</span></button>`;d.showModal()}
 function deepBox(a){
- const d=a.deep;if(!d)return "";const n=Math.max(1,Math.round(d.body.map(b=>b.p||b.h).join(" ").split(/\s+/).length/150));
- return `<section class="card deep"><button class="hd" data-deep aria-expanded="false"><span><b>Tiefer gehen</b><em>Noch ${n===1?"eine Minute":n===2?"zwei Minuten":n+" Minuten"} mehr dazu</em></span>${IC.back}</button><div class="in" hidden>${sayBtn({id:a.id+"+",audio:d.audio})}<div class="txt">${d.body.map(b=>b.h?`<h2>${esc(b.h)}</h2>`:`<p>${esc(b.p)}</p>`).join("")}</div><p class="qu">Quellen: ${d.sources.map(s=>`<a href="${link(s.u)}" target="_blank" rel="noopener">${esc(s.t)}, ${esc(s.s)}</a>`).join(" · ")}</p></div></section>`;
+ const d=a.deep;if(!d)return "";const T=d.body[0].h;
+ return `<section class="card deep"><button class="hd" data-deep aria-expanded="false"><span><em>${esc(T||a.title)}</em></span>${IC.back}</button><div class="in" hidden>${sayBtn({id:a.id+"+",audio:d.audio})}<div class="txt">${d.body.slice(T?1:0).map(b=>b.h?`<h2>${esc(b.h)}</h2>`:`<p>${esc(b.p)}</p>`).join("")}</div><p class="qu">${d.sources.map(s=>`<a href="${link(s.u)}" target="_blank" rel="noopener">${esc(s.t)}, ${esc(s.s)}</a>`).join(" · ")}</p></div></section>`;
 }
 /* Passende Artikel: zuerst die gewählten, dann jene, die auf diesen verweisen, dann das gleiche Thema */
 const passt=a=>{const L=list().filter(x=>x!==a),r=a.rel||[];return [...new Set([...r.map(i=>L.find(x=>x.id===i)),...L.filter(x=>(x.rel||[]).includes(a.id)),...L.filter(x=>x.topic===a.topic)])].filter(Boolean).slice(0,2)};
@@ -399,7 +398,7 @@ const warte=w=>`<section class="card wq"><i aria-hidden="true"></i><div><b>${esc
 function vorschlaege(){
  const n=Math.floor(day(iso(new Date()))/864e5+.5),weg=new Set([...ALL,...S.wq].map(x=>x.title||x.t)),N=FRAGEN.length,L=[];
  for(let i=0;i<N&&L.length<3;i++){const f=FRAGEN[(n*3+i)%N];if(!weg.has(f))L.push(f)}
- return L.length?`<h2 class="sec">Keine Idee? Tipp eine an</h2>${L.map(f=>`<button class="vor press" data-vor="${esc(f)}"><span>${esc(f)}</span>${IC.plus}</button>`).join("")}`:"";
+ return L.length?`<h2 class="sec">Vorschläge</h2>${L.map(f=>`<button class="vor press" data-vor="${esc(f)}"><span>${esc(f)}</span>${IC.plus}</button>`).join("")}`:"";
 }
 /* Reihen: mehrere Artikel zu einer Geschichte, geplant in reihen.json */
 const teil=a=>{const x=a.reihe&&REIHEN.find(r=>r.id===a.reihe.id);return x?{x,n:a.reihe.n,N:x.plan.length}:null};
@@ -420,7 +419,7 @@ async function melden(title,body,fertig){
 }
 const putz=t=>t.trim().replace(/\s+/g," ").replace(/[?.!\s]+$/,"");
 /* zu: Kennung des Artikels, zu dem nachgefragt wird */
-const frage=(t,zu,leeren)=>melden("Artikelwunsch: "+t,zu?"Nachfrage zu: "+zu:"",n=>{S.wq.unshift({t,n,d:Date.now(),zu});leeren&&leeren();save();if(zu?st.a===zu:st.v==="warum"&&!st.a)render(1);if(zu)toast("Dein Artikel wird geschrieben")});
+const frage=(t,zu,leeren)=>melden("Artikelwunsch: "+t,zu?"Nachfrage zu: "+zu:"",n=>{S.wq.unshift({t,n,d:Date.now(),zu});leeren&&leeren();save();if(zu?st.a===zu:st.v==="warum"&&!st.a)render(1);if(zu)toast("Artikel wird geschrieben")});
 function wunsch(){
  const k=putz(S.wu??"").replace(/^warum\b\s*/i,"");
  if(k.length<6)return $("#wf")?.focus(),toast("Schreib deine Frage fertig");
@@ -471,25 +470,24 @@ function fresh(){
  const t=iso(new Date());let x=S.fr&&S.fr.t===t&&ask(S.fr.x)?S.fr.x:null;
  if(!x){x=due()[0];if(!x)return "";S.fr={t,x};save()}
  else if(!QZ.frisch&&S.lk[x]&&S.lk[x].d>t)return "";
- return quizBox("frisch",[x],"Weisst du es noch?");
+ return quizBox("frisch",[x],"Quiz");
 }
 /* Wochenrückblick: am Sonntag und Montag unter Heute */
 function week(){
  const n=new Date(),e=new Date(n);e.setDate(n.getDate()-(n.getDay()===0?0:n.getDay()));const b=new Date(e);b.setDate(e.getDate()-6);
  const L=list().filter(a=>a.date>=iso(b)&&a.date<=iso(e));return L.length?L:list().slice(0,7);
 }
-const wkCard=()=>{const d=new Date().getDay(),L=week();return d>1||L.length<3?"":`<button class="wk press" data-tab="woche"><div class="im">${L.slice(0,3).map(a=>pic({...a.images[0],alt:""})).join("")}</div><div><b>Deine Woche</b><span>Das Wichtigste in einer Minute</span></div></button>`};
+const wkCard=()=>{const d=new Date().getDay(),L=week();return d>1||L.length<3?"":`<button class="wk press" data-tab="woche"><div class="im">${L.slice(0,3).map(a=>pic({...a.images[0],alt:""})).join("")}</div><div><span>Deine Woche</span></div></button>`};
 function weekPage(){
  const L=week(),Q=L.filter(a=>a.quiz).slice(0,5).map((a,i)=>a.id+"#"+(i%a.quiz.length)),H=L.filter(a=>a.audio);
  return `${headZu("Deine Woche")}
- <p class="meta">Zu jedem Artikel der eine Satz, den du behalten solltest.</p>
  <div class="card" style="padding:4px 18px">${L.map(a=>`<button class="wt" data-open="${esc(a.id)}"><div class="im">${pic({...a.images[0],alt:""})}</div><div><div class="kick"><b>${esc(topic(a.topic))}</b></div><p>${esc(a.tell)}</p></div></button>`).join("")}</div>
- ${H.length>1?`<button class="btn press" style="width:100%;margin-top:14px" data-all="${H.map(a=>a.id).join()}">${IC.play}<span>Alle Artikel anhören</span></button>`:""}${quizBox("woche",Q,"Quiz der Woche")}`;
+ ${H.length>1?`<button class="btn press" style="width:100%;margin-top:14px" data-all="${H.map(a=>a.id).join()}">${IC.play}<span>Alle Artikel anhören</span></button>`:""}${quizBox("woche",Q,"Quiz")}`;
 }
 function topicPage(id){
  const L=list().filter(a=>a.topic===id);
  return `<div class="nav"><div><button class="fb press" data-back aria-label="Zurück">${IC.back}</button></div></div><div class="thead"><div class="im" style="view-transition-name:bild">${tpic(id)}</div></div>
- <div class="sheet" style="padding-top:26px"><h1 style="font-size:30px;line-height:1.15;font-weight:650;letter-spacing:-.026em">${esc(topic(id))}</h1><p class="meta" style="margin-top:4px">${L.length} Artikel</p>${L.length?byMonth(L,1):empty("Noch kein Artikel","Zu diesem Thema kommt bestimmt bald einer.")}</div>`;
+ <div class="sheet" style="padding-top:26px"><h1 style="font-size:30px;line-height:1.15;font-weight:650;letter-spacing:-.026em">${esc(topic(id))}</h1><p class="meta" style="margin-top:4px">${L.length} Artikel</p>${L.length?byMonth(L,1):empty("Noch kein Artikel")}</div>`;
 }
 const ref=t=>esc(t).replace(/\s?((?:\[\d+\])+)/g,(m,g)=>`<sup>${g.replace(/\[(\d+)\]/g,(x,n)=>`<a href="#q${n}" data-q="${n}" aria-label="Quelle ${n}">${n}</a>`)}</sup>`);
 function article(a){
@@ -507,15 +505,15 @@ function article(a){
  <h1><span data-t>${esc(a.title)}</span></h1>
  <p class="lead"${kurz?"":" data-t"}>${esc(a.short)}</p>${a.kurz?`<div class="seg v">${[["g","Ganzer Artikel"],["k","Kurzfassung"]].map(([v,l])=>`<button data-kz="${v}" aria-pressed="${kurz===(v==="k")}">${l}</button>`).join("")}</div>`:""}${kurz?sayBtn({id:a.id+"~",audio:a.kurz.audio}):sayBtn(a)}
  <div class="txt">${kurz?`<p>${esc(a.kurz.p)}</p>`:body}</div>
- <div class="ende" aria-hidden="true">Ende des Artikels</div>
+ <div class="ende"></div>
  <div class="nach">
  ${a.merk?`<h2 class="sec">Merkzettel</h2><section class="mz">${merkL(a)}</section>`:""}
- ${a.quiz?`<h2 class="sec">Quiz</h2>${quizBox("a-"+a.id,a.quiz.map((_,k)=>a.id+"#"+k),"Hast du es behalten?")}`:""}
+ ${a.quiz?`<h2 class="sec">Quiz</h2>${quizBox("a-"+a.id,a.quiz.map((_,k)=>a.id+"#"+k),"")}`:""}
  ${a.talk?`<h2 class="sec">Diskussion</h2><section class="card"><p style="margin:0">${esc(a.talk)}</p></section>`:""}
- <h2 class="sec">Tiefer ins Thema</h2>${R?reiheBox(R.x,a):""}${deepBox(a)}
- <a class="more press" href="${link(a.more.u)}" target="_blank" rel="noopener"><div><span>Zum Weiterlesen</span><b>${esc(a.more.t)}</b><em>${esc(a.more.s)}</em></div>${IC.out}</a>
- <section class="card wf"><label><b>Was willst du noch wissen?</b><textarea id="nf" rows="2" maxlength="180" placeholder="Deine Nachfrage" aria-label="Deine Nachfrage" enterkeyhint="done"></textarea></label><button class="btn press" data-nf>Artikel erstellen</button></section>${S.wq.filter(w=>w.zu===a.id).map(warte).join("")}
- ${pass.length?`<h2 class="sec">Passt dazu</h2>${pass.map(x=>row(x)).join("")}`:""}${next.length?`<h2 class="sec">Noch nicht gelesen</h2>${next.map(x=>row(x)).join("")}`:""}
+ <h2 class="sec">Vertiefung</h2>${R?reiheBox(R.x,a):""}${deepBox(a)}
+ <a class="more press" href="${link(a.more.u)}" target="_blank" rel="noopener"><div><b>${esc(a.more.t)}</b><em>${esc(a.more.s)}</em></div>${IC.out}</a>
+ <section class="card wf"><label><textarea id="nf" rows="2" maxlength="180" placeholder="Was willst du noch wissen?" aria-label="Deine Nachfrage" enterkeyhint="done"></textarea></label><button class="btn press" data-nf>Artikel erstellen</button></section>${S.wq.filter(w=>w.zu===a.id).map(warte).join("")}
+ ${pass.length+next.length?`<h2 class="sec">Weitere Artikel</h2>${[...pass,...next].slice(0,3).map(x=>row(x)).join("")}`:""}
  <section class="src"><h2 class="sec">Quellen</h2><ol>${a.sources.map((s,k)=>`<li id="q${k+1}"><a href="${link(s.u)}" target="_blank" rel="noopener">${esc(s.t)}<span>${esc(s.s)}</span></a></li>`).join("")}</ol></section>
  <button class="fm" data-fm>Fehler melden</button></div></div></article>`;
 }

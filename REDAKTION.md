@@ -114,7 +114,7 @@ Patric will, dass sich ein Artikel liest wie guter Journalismus in einer Zeitung
 - `more`: genau ein Link zum Vertiefen, möglichst auf Deutsch.
 
 ## Tiefer gehen, Begriffe, Verbindungen
-- `deep`: Vertiefung mit 200 bis 340 Wörtern und 2 bis 4 Zwischentiteln, für alle, die nach dem Artikel mehr wollen. Eine neue Seite der Sache erzählen, nichts wiederholen. Gleiche Regeln für Fakten und Sprache. Ohne Quellennummern im Text, die Quellen stehen in `deep.sources`.
+- `deep`: Vertiefung mit 200 bis 340 Wörtern und 2 bis 4 Zwischentiteln, für alle, die nach dem Artikel mehr wollen. Beginnt mit einem Zwischentitel, er ist in der App der Titel der Vertiefung. Eine neue Seite der Sache erzählen, nichts wiederholen. Gleiche Regeln für Fakten und Sprache. Ohne Quellennummern im Text, die Quellen stehen in `deep.sources`.
 - `kurz`: `{"p":"…"}`, die 30 Sekunden zum Lesen und Hören, 50 bis 80 Wörter in einem Absatz. Beantwortet die Titelfrage ganz und nennt das Wichtigste. Nur was im Artikel steht, ohne Quellennummern.
 - `merk`: der Merkzettel, genau drei Sätze, die man sich merken soll. Zuerst die Antwort auf die Titelfrage, dann die zwei wichtigsten Tatsachen. Höchstens 22 Wörter pro Satz, jeder für sich verständlich (Namen statt "er" oder "sie"), ohne Quellennummern. Die App sammelt sie im Reiter Merkzettel.
 - `words`: 2 bis 4 Begriffe aus dem Haupttext, die nicht alle kennen. `w` genau so, wie das Wort im Text steht (nicht im Zwischentitel), `e` erklärt es in ein bis zwei einfachen Sätzen.
