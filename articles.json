@@ -100,7 +100,7 @@
 {"q": "Warum mieden Beamte der USA 1994 das Wort Völkermord?", "a": ["Die Lage in Ruanda war völlig unbekannt", "Ruanda hatte sie darum gebeten", "Es hätte sie zum Handeln verpflichten können"], "r": 2, "e": "Das steht so in einem internen Papier vom Mai 1994."},
 {"q": "Wer schrieb in Ruanda die Zugehörigkeit zu Hutu oder Tutsi in die Ausweise?", "a": ["Die Kolonialmacht Belgien", "Die UNO", "Die Rebellen nach ihrem Sieg"], "r": 0, "e": "So wurde aus einer Zugehörigkeit über Jahrzehnte eine feste Grenze."}],
 "audio":{"src": "audio/ruanda.m4a", "dur": 175.0, "t": [0.25, 3.72, 12.93, 33.29, 35.31, 62.92, 64.53, 90.1, 107.29, 108.9, 127.87, 137.2, 138.5, 168.03]},
-"kurz":{"p": "1994 wurden in Ruanda in rund 100 Tagen über 800'000 Menschen getötet, vor allem Tutsi. Soldaten der UNO waren die ganze Zeit im Land. Drei Monate vorher hatte ihr Kommandant gewarnt und wollte Waffenlager ausheben. Die Zentrale lehnte ab. Nach einem gescheiterten Einsatz in Somalia scheute man das Risiko und verkleinerte die Truppe sogar. Später hielt ein Bericht fest: 2500 gut eingesetzte Soldaten hätten die Massaker stoppen oder wenigstens begrenzen können."}},
+"kurz":{"p": "1994 wurden in Ruanda in rund 100 Tagen über 800'000 Menschen getötet, vor allem Tutsi. Soldaten der UNO waren die ganze Zeit im Land. Drei Monate vorher hatte ihr Kommandant gewarnt und wollte Waffenlager ausheben. Die Zentrale lehnte ab. Nach einem gescheiterten Einsatz in Somalia scheute man das Risiko und verkleinerte die Truppe sogar. Später hielt ein Bericht fest: 2500 gut eingesetzte Soldaten hätten die Massaker stoppen oder wenigstens begrenzen können.", "audio": {"src": "audio/ruanda-kurz.m4a", "dur": 37.1, "t": [0.25, 4.2]}}},
 
 {"id":"bienen",
 "date":"2026-12-27",
@@ -149,7 +149,7 @@
 {"q": "Wer ist in der Schweiz wirklich gefährdet?", "a": ["Vor allem die Wildbienen", "Vor allem die Honigbiene", "Beide gleich stark"], "r": 0, "e": "Rund 45 Prozent der heimischen Wildbienenarten sind gefährdet. Honigbienen werden von Imkern gehalten."},
 {"q": "Was hilft Wildbienen am meisten?", "a": ["Ein eigener Bienenstock", "Zuckerwasser", "Blüten und Nistplätze"], "r": 2, "e": "Einheimische Blumen, offener Boden und hohle Stängel reichen schon."}],
 "audio":{"src": "audio/bienen.m4a", "dur": 155.0, "t": [0.25, 3.02, 9.24, 25.98, 27.76, 36.82, 53.27, 73.36, 75.71, 94.88, 96.85, 107.58, 126.89, 128.28, 146.48]},
-"kurz":{"p": "Weizen, Reis und Mais brauchen keine Bienen, sie werden vom Wind bestäubt. Brot und Pasta gäbe es also weiterhin. Rar würden Früchte, Nüsse und viele Gemüse, zum Beispiel gäbe es 90 Prozent weniger Mandeln. Der bekannte Satz von Einstein, dass der Mensch ohne Bienen nur vier Jahre überlebt, ist erfunden. Sorgen machen muss man sich nicht um die Honigbiene, sondern um die Wildbienen. Fast die Hälfte der Arten in der Schweiz ist gefährdet."}},
+"kurz":{"p": "Weizen, Reis und Mais brauchen keine Bienen, sie werden vom Wind bestäubt. Brot und Pasta gäbe es also weiterhin. Rar würden Früchte, Nüsse und viele Gemüse, zum Beispiel gäbe es 90 Prozent weniger Mandeln. Der bekannte Satz von Einstein, dass der Mensch ohne Bienen nur vier Jahre überlebt, ist erfunden. Sorgen machen muss man sich nicht um die Honigbiene, sondern um die Wildbienen. Fast die Hälfte der Arten in der Schweiz ist gefährdet.", "audio": {"src": "audio/bienen-kurz.m4a", "dur": 31.9, "t": [0.25, 3.32]}}},
 
 {"id":"februar",
 "date":"2026-12-26",
@@ -194,7 +194,7 @@
 {"q": "Warum bekam der Februar eine gerade Zahl an Tagen?", "a": ["Weil ein Monat gerade sein musste", "Weil gerade Zahlen Glück brachten", "Weil Kaiser Augustus es so wollte"], "r": 0, "e": "Gerade Zahlen galten als Unglück. Es ging aber nicht auf, und es traf den Monat der Toten."},
 {"q": "Wer führte das Jahr mit 365 Tagen und den Schalttag ein?", "a": ["König Numa", "Julius Cäsar", "Kaiser Augustus"], "r": 1, "e": "Cäsar stellte 45 vor Christus vom Mond auf die Sonne um."}],
 "audio":{"src": "audio/februar.m4a", "dur": 144.1, "t": [0.25, 3.26, 8.97, 18.48, 19.95, 42.72, 57.71, 59.5, 73.84, 84.53, 85.92, 120.94, 122.49, 135.11]},
-"kurz":{"p": "Schuld sind die Römer. Ihr Jahr begann im März, und der Februar war der letzte Monat. Weil gerade Zahlen als Unglück galten, bekamen alle anderen Monate 29 oder 31 Tage. Für den Februar blieben 28 übrig. Julius Cäsar verlängerte später das Jahr und verteilte die neuen Tage auf andere Monate. Der Februar bekam nur den Schalttag. Dass Kaiser Augustus ihm einen Tag gestohlen hat, ist erfunden."}},
+"kurz":{"p": "Schuld sind die Römer. Ihr Jahr begann im März, und der Februar war der letzte Monat. Weil gerade Zahlen als Unglück galten, bekamen alle anderen Monate 29 oder 31 Tage. Für den Februar blieben 28 übrig. Julius Cäsar verlängerte später das Jahr und verteilte die neuen Tage auf andere Monate. Der Februar bekam nur den Schalttag. Dass Kaiser Augustus ihm einen Tag gestohlen hat, ist erfunden.", "audio": {"src": "audio/februar-kurz.m4a", "dur": 31.5, "t": [0.25, 3.77]}}},
 
 {"id":"neutralitaet",
 "date":"2026-12-25",
@@ -243,7 +243,7 @@
 {"q": "Warum war ihnen eine neutrale Schweiz recht?", "a": ["Als Puffer zwischen Frankreich und Österreich", "Wegen der Schweizer Banken", "Wegen der Berge als Festung"], "r": 0, "e": "Zwischen den beiden Mächten lag so ein Land, das keiner Seite half."},
 {"q": "Was ist einem neutralen Staat verboten?", "a": ["Mitglied der UNO zu sein", "Eine Armee zu haben", "Kriegsparteien mit Truppen zu helfen"], "r": 2, "e": "Auch staatliche Waffen, Kredite und der Durchmarsch sind seit 1907 verboten."}],
 "audio":{"src": "audio/neutralitaet.m4a", "dur": 171.3, "t": [0.25, 3.03, 10.62, 19.98, 21.36, 45.97, 47.7, 57.58, 85.12, 87.21, 104.9, 117.54, 137.24, 138.99, 161.22]},
-"kurz":{"p": "Nach einer schweren Niederlage bei Marignano 1515 hörten die Eidgenossen auf, sich auszudehnen. Entscheidend war aber 1815. Nach dem Sieg über Napoleon wollten die Grossmächte einen ruhigen Puffer zwischen Frankreich und Österreich, und dort lag die Schweiz. In Paris anerkannten fünf Mächte ihre dauernde Neutralität. Neutral heisst seither: keine Truppen und keine staatlichen Waffen für eine Kriegspartei. Eine eigene Meinung darf die Schweiz trotzdem haben."}},
+"kurz":{"p": "Nach einer schweren Niederlage bei Marignano 1515 hörten die Eidgenossen auf, sich auszudehnen. Entscheidend war aber 1815. Nach dem Sieg über Napoleon wollten die Grossmächte einen ruhigen Puffer zwischen Frankreich und Österreich, und dort lag die Schweiz. In Paris anerkannten fünf Mächte ihre dauernde Neutralität. Neutral heisst seither: keine Truppen und keine staatlichen Waffen für eine Kriegspartei. Eine eigene Meinung darf die Schweiz trotzdem haben.", "audio": {"src": "audio/neutralitaet-kurz.m4a", "dur": 34.3, "t": [0.25, 3.19]}}},
 
 {"id":"inflation",
 "date":"2026-12-24",
@@ -290,7 +290,7 @@
 {"q": "Warum sind dauernd sinkende Preise schlecht?", "a": ["Weil Bargeld ungültig wird", "Weil die Löhne zu stark steigen", "Weil alle mit dem Kaufen warten"], "r": 2, "e": "Firmen verkaufen weniger, und die Wirtschaft kann in eine Krise rutschen."},
 {"q": "Was macht die Nationalbank, wenn die Preise zu stark steigen?", "a": ["Sie erhöht den Leitzins", "Sie senkt den Leitzins", "Sie legt die Preise fest"], "r": 0, "e": "Kredite werden teurer, die Leute geben weniger aus, und die Preise beruhigen sich."}],
 "audio":{"src": "audio/inflation.m4a", "dur": 144.2, "t": [0.25, 3.29, 8.55, 26.48, 28.5, 50.54, 67.57, 69.44, 91.12, 100.42, 101.94, 116.73, 135.34]},
-"kurz":{"p": "Die Preise steigen insgesamt fast jedes Jahr ein wenig, das nennt man Inflation. Gründe sind zum Beispiel eine grosse Nachfrage oder teure Energie. Schon bei zwei Prozent im Jahr ist das Geld nach 35 Jahren nur noch halb so viel wert. Trotzdem will die Nationalbank keine sinkenden Preise. Denn wenn alles bald billiger wird, warten die Leute mit dem Kaufen, und die Wirtschaft kann in eine Krise rutschen."}},
+"kurz":{"p": "Die Preise steigen insgesamt fast jedes Jahr ein wenig, das nennt man Inflation. Gründe sind zum Beispiel eine grosse Nachfrage oder teure Energie. Schon bei zwei Prozent im Jahr ist das Geld nach 35 Jahren nur noch halb so viel wert. Trotzdem will die Nationalbank keine sinkenden Preise. Denn wenn alles bald billiger wird, warten die Leute mit dem Kaufen, und die Wirtschaft kann in eine Krise rutschen.", "audio": {"src": "audio/inflation-kurz.m4a", "dur": 29.7, "t": [0.25, 3.67]}}},
 
 {"id":"maerket",
 "date":"2026-12-23",
@@ -337,7 +337,7 @@
 {"q": "Was war das Problem mit dem Leuchtturm?", "a": ["Er war zu niedrig", "Er stand auf der falschen Seite", "Er gehörte niemandem"], "r": 1, "e": "Er wurde für Finnland gebaut, stand aber in Schweden."},
 {"q": "Warum gibt es auf Märket kaum Grenzsteine?", "a": ["Weil der Fels zu hart ist", "Weil sie verboten sind", "Weil Treibeis sie abscheren würde"], "r": 2, "e": "Darum sind die meisten Grenzpunkte einfach Löcher im Fels."}],
 "audio":{"src": "audio/maerket.m4a", "dur": 127.7, "t": [0.25, 5.44, 13.46, 28.75, 30.4, 45.18, 47.37, 65.66, 72.91, 74.48, 91.55, 108.56, 117.72]},
-"kurz":{"p": "Der Felsen Märket gehört halb Schweden und halb Finnland. 1885 baute man darauf einen Leuchtturm, und zwar an der höchsten Stelle. Die lag aber auf der schwedischen Seite. Rund hundert Jahre stand der finnische Turm also auf fremdem Boden. In den Achtzigerjahren verbog man einfach die Grenze. Sie führt nun um den Turm herum und gibt Schweden auf der anderen Seite gleich viel Fels zurück."}},
+"kurz":{"p": "Der Felsen Märket gehört halb Schweden und halb Finnland. 1885 baute man darauf einen Leuchtturm, und zwar an der höchsten Stelle. Die lag aber auf der schwedischen Seite. Rund hundert Jahre stand der finnische Turm also auf fremdem Boden. In den Achtzigerjahren verbog man einfach die Grenze. Sie führt nun um den Turm herum und gibt Schweden auf der anderen Seite gleich viel Fels zurück.", "audio": {"src": "audio/maerket-kurz.m4a", "dur": 28.9, "t": [0.25, 5.43]}}},
 
 {"id":"marathon",
 "date":"2026-12-22",
@@ -382,7 +382,7 @@
 {"q": "Wie lang war der erste Marathon 1896 in Athen?", "a": ["Rund 40 Kilometer", "Rund 30 Kilometer", "Genau 42,195 Kilometer"], "r": 0, "e": "Die heutige Länge kam erst 1908 zustande und wurde 1921 festgelegt."},
 {"q": "Warum wurde der Läufer Dorando Pietri 1908 disqualifiziert?", "a": ["Er nahm eine Abkürzung", "Er startete zu früh", "Kampfrichter halfen ihm auf"], "r": 2, "e": "Er stürzte im Stadion fünfmal und wurde jedes Mal hochgehoben."}],
 "audio":{"src": "audio/marathon.m4a", "dur": 161.1, "t": [0.25, 5.55, 11.5, 21.17, 23.13, 55.81, 57.71, 90.04, 92.0, 119.33, 121.36, 151.45]},
-"kurz":{"p": "Die ersten olympischen Marathons waren ungefähr 40 Kilometer lang, eine feste Länge gab es nicht. 1908 startete der Lauf in London beim Schloss Windsor und endete im Stadion direkt vor der Loge der Königsfamilie. Das ergab genau 42,195 Kilometer. 1921 wurde diese Strecke zur offiziellen Länge. Ob sich die Königin das wirklich so gewünscht hat, ist nicht sicher belegt."}},
+"kurz":{"p": "Die ersten olympischen Marathons waren ungefähr 40 Kilometer lang, eine feste Länge gab es nicht. 1908 startete der Lauf in London beim Schloss Windsor und endete im Stadion direkt vor der Loge der Königsfamilie. Das ergab genau 42,195 Kilometer. 1921 wurde diese Strecke zur offiziellen Länge. Ob sich die Königin das wirklich so gewünscht hat, ist nicht sicher belegt.", "audio": {"src": "audio/marathon-kurz.m4a", "dur": 32.8, "t": [0.25, 6.57]}}},
 
 {"id":"mond",
 "date":"2026-12-21",
