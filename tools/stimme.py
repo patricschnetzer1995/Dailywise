@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Nimmt Artikel mit einer Frauenstimme auf und trägt die Aufnahme in articles.json ein.
 
-Vorbereitung:  python3 -m venv /tmp/stimme && /tmp/stimme/bin/pip -q install supertonic==1.3.1 num2words
+Vorbereitung:  python3 -m venv /tmp/stimme && /tmp/stimme/bin/pip -q install supertonic==1.3.1 num2words espeakng-loader phonemizer-fork
 Aufruf:        /tmp/stimme/bin/python tools/stimme.py [--neu] [id ...]
 Ohne id werden alle Artikel ohne Aufnahme vertont, mit --neu auch schon vertonte.
+
+Jeder Satz wird aufgenommen, abgehört und bei Aussprachefehlern bis zu fünfmal wiederholt. Die beste Fassung zählt.
+Was trotzdem auffällig bleibt, steht am Schluss in der Ausgabe.
 """
 import json, os, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -12,10 +15,12 @@ import numpy as np
 from num2words import num2words
 
 ROOT = Path(__file__).resolve().parent.parent
-STIMME, SCHRITTE, TEMPO = "F1", 16, 1.0
+STIMME, SCHRITTE, TEMPO, VERSUCHE = "F1", 16, 1.0, 5
 MONATE = "Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember"
 EINHEITEN = {"km/h": "Kilometer pro Stunde", "km": "Kilometer", "cm": "Zentimeter", "mm": "Millimeter", "kg": "Kilogramm", "°C": "Grad", "°": "Grad", "%": "Prozent", "CHF": "Franken", "Fr.": "Franken", "m": "Meter"}
 KUERZEL = {"z. B.": "zum Beispiel", "z.B.": "zum Beispiel", "d. h.": "das heisst", "u. a.": "unter anderem", "ca.": "ungefähr", "v. Chr.": "vor Christus", "n. Chr.": "nach Christus", "Mio.": "Millionen", "Mrd.": "Milliarden", "St. ": "Sankt "}
+# Wörter, die diese Stimme sonst immer falsch ausspricht. Links ein Suchmuster, rechts so geschrieben, dass sie es richtig sagt.
+LAUTSCHRIFT = {r"(?<=[a-zäöü])tage\b": "tahge", r"(?<=[a-zäöü])tagen\b": "tahgen", r"\bMond": "Mohnd", r"(?<=[a-zäöü])mond": "mohnd", r"\bJuli": "Yuli", r"\bCäsar": "Zäsar"}
 
 
 def zahl(m):
@@ -55,6 +60,35 @@ def abschnitte(a):
     return r
 
 
+def saetze(s):
+    return re.split(r"(?<=[.!?:])\s+(?=[A-ZÄÖÜ])", s)
+
+
+def dehnen(wort):
+    """Schreibweisen mit Dehnungs-h, falls ein langer Vokal zu kurz kommt: Mond, Mohnd."""
+    return [wort[:m.end()] + "h" + wort[m.end():] for m in re.finditer(r"(?i)(?<![aeiouäöü])[aeouäöü](?=[bdfgklmnprst](?:[aeiouäöü]|$))", wort)]
+
+
+def sprich(satz, ton, ohr, sr):
+    """Bester von mehreren Versuchen: (Tonspur, auffällige Wörter)."""
+    beste, immer = None, None
+    for v in range(VERSUCHE if ohr else 1):
+        text = satz
+        for w in immer or () if v >= 2 else ():
+            if d := dehnen(w): text = re.sub(rf"\b{w}\b", d[v % len(d)], text)
+        gesprochen = text
+        for a, b in LAUTSCHRIFT.items(): gesprochen = re.sub(a, b, gesprochen)
+        ergebnis = ton(gesprochen)
+        if not ohr: return ergebnis, []
+        mass = ohr.pruefe(satz, ergebnis, sr)
+        falsch = {w for w, m in mass if m >= 1 and m >= .2 * len(w)}
+        immer = falsch if immer is None else immer & falsch
+        note = sum(m for _, m in mass) + 2 * len(falsch)
+        if beste is None or note < beste[0]: beste = note, ergebnis, sorted(falsch)
+        if not falsch: break
+    return beste[1], beste[2]
+
+
 def main():
     arg = sys.argv[1:]
     neu, ids = "--neu" in arg, [x for x in arg if not x.startswith("--")]
@@ -65,10 +99,23 @@ def main():
     if not tun: return print("Alle Aufnahmen sind vorhanden.")
     from supertonic import TTS
     tts = TTS(auto_download=True)
+    try:
+        from gehoer import Gehoer
+        ohr = Gehoer()
+    except Exception as e:
+        ohr = None; print(f"Ohne Aussprachekontrolle: {e}", flush=True)
     stil, sr = tts.get_voice_style(voice_name=STIMME), tts.sample_rate
     (ROOT / "audio").mkdir(exist_ok=True)
+    def ton(text):
+        wav, _ = tts.synthesize(text, voice_style=stil, lang="de", total_steps=SCHRITTE, speed=TEMPO)
+        w = np.asarray(wav, np.float32).reshape(-1)
+        laut = np.flatnonzero(np.abs(w) > .008)  # Stille am Rand kürzen, damit die Pausen gleichmässig sind
+        if not len(laut): return np.zeros(sr // 10, np.float32)
+        w = w[max(0, laut[0] - int(.04 * sr)):laut[-1] + int(.09 * sr)].copy()
+        r = min(int(.012 * sr), len(w) // 2); w[:r] *= np.linspace(0, 1, r); w[-r:] *= np.linspace(1, 0, r)
+        return w
     for a in tun:
-        teile, zeiten, pos = [], [], 0
+        teile, zeiten, pos, auffaellig = [], [], 0, []
         def dazu(x):
             nonlocal pos
             teile.append(x); pos += len(x)
@@ -76,20 +123,19 @@ def main():
         for text, pause in abschnitte(a):
             s = sprechtext(text, a.get("aussprache", {}))
             if s[-1] not in ".!?": s += "."
-            wav, _ = tts.synthesize(s, voice_style=stil, lang="de", total_steps=SCHRITTE, speed=TEMPO)
-            w = np.asarray(wav, np.float32).reshape(-1)
-            laut = np.flatnonzero(np.abs(w) > .008)  # Stille am Rand kürzen, damit die Pausen gleichmässig sind
-            if not len(laut): sys.exit(f"{a['id']}: leere Aufnahme bei: {s[:60]}")
-            w = w[max(0, laut[0] - int(.04 * sr)):laut[-1] + int(.09 * sr)].copy()
-            r = min(int(.012 * sr), len(w) // 2); w[:r] *= np.linspace(0, 1, r); w[-r:] *= np.linspace(1, 0, r)
-            zeiten.append(round(pos / sr, 2)); dazu(w); dazu(np.zeros(int(pause * sr), np.float32))
-        ton = np.concatenate(teile)
+            zeiten.append(round(pos / sr, 2))
+            teil = saetze(s)
+            for n, satz in enumerate(teil):
+                w, falsch = sprich(satz, ton, ohr, sr)
+                if falsch: auffaellig.append(f"{', '.join(falsch)} in: {satz}")
+                dazu(w); dazu(np.zeros(int((pause if n == len(teil) - 1 else .34) * sr), np.float32))
+        spur = np.concatenate(teile)
         ziel = f"audio/{a['id']}.m4a"
         with tempfile.NamedTemporaryFile(suffix=".f32") as f:
-            ton.tofile(f.name)
+            spur.tofile(f.name)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", f.name, "-af", "loudnorm=I=-17:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "56k", "-movflags", "+faststart", str(ROOT / ziel)], check=True)
-        a["audio"] = {"src": ziel, "dur": round(len(ton) / sr, 1), "t": zeiten}
-        print(f"{ziel}: {a['audio']['dur']} s, {(ROOT / ziel).stat().st_size // 1024} KB", flush=True)
+        a["audio"] = {"src": ziel, "dur": round(len(spur) / sr, 1), "t": zeiten}
+        print(f"{ziel}: {a['audio']['dur']} s, {(ROOT / ziel).stat().st_size // 1024} KB", *("  auffällig: " + x for x in auffaellig), sep="\n", flush=True)
     pfad.write_text(schreiben(A))
 
 
