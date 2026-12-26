@@ -2,8 +2,8 @@
 {"id":"bienen",
 "date":"2026-12-27",
 "topic":"natur",
-"title":"Würden wir verhungern, wenn es keine Bienen mehr gäbe?",
-"short":"Nein, aber Kirschen, Mandeln und viele andere Lebensmittel würden rar.",
+"title":"Warum würden wir ohne Bienen nicht verhungern?",
+"short":"Weil Weizen, Reis und Mais vom Wind bestäubt werden. Kirschen und Mandeln würden aber rar.",
 "images":[
 {"src": "art/bienen-1.webp", "alt": "Honigbiene auf einer weissen Obstblüte", "cap": "Eine Honigbiene auf einer Obstblüte. Beim Sammeln trägt sie Blütenstaub von Blüte zu Blüte."},
 {"src": "art/bienen-2.webp", "alt": "Kirschen, Mandeln, ein Apfel und Erdbeeren", "cap": "Kirschen, Mandeln, Äpfel und Erdbeeren: Auf solchen Pflanzen sind Bestäuber besonders wichtig."},
@@ -24,6 +24,11 @@
 {"h": "Was ihnen hilft"},
 {"p": "Es fehlt ihnen vor allem an zwei Dingen: an Blüten und an Plätzen zum Nisten.[5] Beides kann man ihnen geben, sogar auf dem Balkon. Einheimische Blumen, etwas offener Boden, ein paar hohle Stängel oder ein Haufen aus Ästen und Steinen genügen.[4] Ein eigener Bienenstock ist dafür nicht nötig."}],
 "tell":"Einstein hat nie gesagt, dass wir ohne Bienen nur vier Jahre überleben. Brot gäbe es weiterhin, aber 90 Prozent weniger Mandeln.",
+"deep":{"body": [{"h": "Ein Leben in sechs Wochen"}, {"p": "Die meisten Wildbienen haben es eilig. Sie leben nur vier bis sechs Wochen als fertiges Insekt, und in dieser Zeit muss alles klappen: einen Platz finden, ein Nest bauen, Vorrat sammeln, Eier legen. Hilfe hat ein Weibchen dabei nicht. Es gibt keine Königin und keine Arbeiterinnen."}, {"h": "Schneckenhaus, Erdloch, Harz"}, {"p": "Wo sie wohnen, ist erstaunlich verschieden. Viele graben Gänge in den Boden. Andere nutzen hohle Pflanzenstängel oder Löcher in totem Holz. Manche ziehen in ein leeres Schneckenhaus ein, und einige bauen ihr Nest aus Mörtel oder Pflanzenharz an einen Stein."}, {"h": "Wählerische Esser"}, {"p": "Über ein Drittel der Schweizer Arten sammelt Pollen nur von ganz bestimmten Pflanzen. Die Knautien-Sandbiene zum Beispiel braucht die Acker-Witwenblume. Verschwindet die Blume, verschwindet die Biene. Darum hilft eine bunte Mischung einheimischer Pflanzen mehr als ein grosses Feld mit einer einzigen Sorte."}, {"h": "300 Meter sind die Welt"}, {"p": "Dazu kommt ein praktisches Problem. Die meisten Wildbienen fliegen höchstens 300 Meter weit, das aber bis zu 50 Mal am Tag. Nest und Blumen müssen also nahe beieinander liegen. Ein schöner Garten nützt wenig, wenn es ringsum keinen Platz zum Nisten gibt, und umgekehrt."}, {"p": "Genau darin steckt die gute Nachricht. Schon ein kleiner Fleck kann der fehlende Baustein sein. In naturnahen Gärten im Mittelland hat man über 100 Arten gezählt. Du musst also nicht die Welt retten. Ein Topf mit Wildblumen und eine Ecke, in der du nicht aufräumst, sind ein Anfang."}], "sources": [{"t": "Wildbienen", "s": "Bundesamt für Umwelt", "u": "https://www.bafu.admin.ch/de/wildbienen"}]},
+"words":[
+{"w": "bestäubt", "e": "Blütenstaub gelangt von einer Blüte zur anderen. Erst dann kann eine Frucht wachsen."},
+{"w": "Agroscope", "e": "Das Forschungszentrum des Bundes für die Landwirtschaft."},
+{"w": "Wildbienen", "e": "Alle Bienenarten ausser der Honigbiene. Auch die Hummeln gehören dazu."}],
 "more":{"t": "Wildbienen", "s": "Bundesamt für Umwelt", "u": "https://www.bafu.admin.ch/de/wildbienen"},
 "sources":[
 {"t": "Gerüchtekiller #11: Sterben Menschen unweigerlich aus, wenn Bienen aussterben?", "s": "Correctiv, 2026", "u": "https://correctiv.org/faktencheck/2026/05/22/geruechtekiller-sterben-menschen-unweigerlich-aus-wenn-bienen-aussterben/"},
@@ -31,13 +36,16 @@
 {"t": "Nachfrage, Angebot und Wert der Insektenbestäubung in der Schweizer Landwirtschaft (PDF)", "s": "Agroscope, 2017", "u": "https://www.sbv-usp.ch/fileadmin/sbvuspch/05_Themen/Biodiversitaet/2017_09_2324_Studie_Agroscope_d.pdf"},
 {"t": "Wildbienen", "s": "Bundesamt für Umwelt", "u": "https://www.bafu.admin.ch/de/wildbienen"},
 {"t": "Medienmitteilung zur Roten Liste der Bienen", "s": "Bundesamt für Umwelt, 2024", "u": "https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-101058.html"}],
+"rel":[
+"zucker",
+"regenwahrscheinlichkeit"],
 "aussprache":{"Agroscope": "Agroskop"},
 "talk":"Sollten Gärten und Balkone in der Schweiz mehr für Wildbienen tun müssen, oder soll das jeder selbst entscheiden?",
 "quiz":[
 {"q": "Welche Pflanze kommt ganz ohne Bienen aus?", "a": ["Mandelbaum", "Weizen", "Kirschbaum"], "r": 1, "e": "Weizen wird wie Reis und Mais vom Wind bestäubt."},
 {"q": "Wer ist in der Schweiz wirklich gefährdet?", "a": ["Vor allem die Wildbienen", "Vor allem die Honigbiene", "Beide gleich stark"], "r": 0, "e": "Rund 45 Prozent der heimischen Wildbienenarten sind gefährdet. Honigbienen werden von Imkern gehalten."},
 {"q": "Was hilft Wildbienen am meisten?", "a": ["Ein eigener Bienenstock", "Zuckerwasser", "Blüten und Nistplätze"], "r": 2, "e": "Einheimische Blumen, offener Boden und hohle Stängel reichen schon."}],
-"audio":{"src": "audio/bienen.m4a", "dur": 154.2, "t": [0.25, 3.6, 8.92, 25.71, 27.35, 36.45, 52.89, 73.25, 75.44, 94.32, 96.44, 107.43, 126.62, 128.03, 146.21]}},
+"audio":{"src": "audio/bienen.m4a", "dur": 155.0, "t": [0.25, 3.02, 9.24, 25.98, 27.76, 36.82, 53.27, 73.36, 75.71, 94.88, 96.85, 107.58, 126.89, 128.28, 146.48]}},
 
 {"id":"februar",
 "date":"2026-12-26",
@@ -63,11 +71,20 @@
 {"h": "Die falsche Geschichte"},
 {"p": "Oft hört man, Kaiser Augustus habe dem Februar einen Tag gestohlen, damit sein August so lang ist wie Cäsars Juli. Das klingt gut, ist aber erfunden.[2] Der Februar war schon Jahrhunderte vorher so kurz."}],
 "tell":"Der Februar ist so kurz, weil er bei den Römern der letzte Monat des Jahres war. Dass Kaiser Augustus ihm einen Tag gestohlen hat, stimmt nicht.",
+"deep":{"body": [{"h": "Der 30. Februar, den es wirklich gab"}, {"p": "Ein Land hat dem Februar tatsächlich einmal 30 Tage gegönnt. 1712 stand in Schweden der 30. Februar im Kalender, ganz offiziell. Schuld war ein missglückter Plan."}, {"h": "Schweden will es langsam machen"}, {"p": "Um 1700 rechnete halb Europa schon mit dem neuen gregorianischen Kalender, dem, den wir heute noch haben. Schweden wollte ebenfalls umstellen, aber sanft. Statt auf einen Schlag mehrere Tage zu streichen, sollten über Jahre hinweg einfach die Schalttage ausfallen. 1700 liess man den ersten weg."}, {"p": "Dann vergass man den Plan. 1704 und 1708 wurden trotzdem Schaltjahre. Nun hatte Schweden einen Kalender, der zu keinem anderen passte, weder zum alten noch zum neuen. Der König gab auf und wollte zurück zum alten Kalender. Dafür musste man den gestrichenen Tag wieder einfügen. 1712 war ohnehin ein Schaltjahr mit einem 29. Februar, und so kam noch ein Tag dazu: der 30."}, {"h": "Beim zweiten Mal richtig"}, {"p": "1753 stellte Schweden dann doch um, diesmal auf einen Schlag. Auf den 17. Februar folgte direkt der 1. März. Elf Tage gab es einfach nicht."}, {"h": "Zwei Legenden zum Schluss"}, {"p": "Man liest manchmal, auch die Sowjetunion habe um 1930 einen 30. Februar gehabt. Sie versuchte es tatsächlich mit einer Woche von fünf Tagen. Die Zeitungen von damals zeigen aber, dass der Februar bei 28 Tagen blieb. Und ein Gelehrter behauptete im 13. Jahrhundert, bei den Römern habe der Februar früher einmal 30 Tage gehabt. Auch das ist widerlegt."}], "sources": [{"t": "February 30 Was a Real Date", "s": "timeanddate.com", "u": "https://www.timeanddate.com/date/february-30.html"}]},
+"words":[
+{"w": "Schaltmonat", "e": "Ein ganzer Monat, den man zusätzlich in den Kalender schob, damit er wieder zur Sonne passte."},
+{"w": "Aberglaube", "e": "Der Glaube, dass bestimmte Dinge Glück oder Unglück bringen, obwohl es dafür keinen Grund gibt."}],
 "more":{"t": "Warum ist der Februar so kurz?", "s": "TÜV Nord", "u": "https://www.tuev-nord.de/de/wissen/explore/warum-ist-der-februar-so-kurz/"},
 "sources":[
 {"t": "Why Are There Only 28 Days in February?", "s": "Mental Floss", "u": "https://www.mentalfloss.com/article/55327/why-are-there-only-28-days-february"},
 {"t": "Why Are There 28 Days in February?", "s": "Slate, 2007", "u": "https://slate.com/news-and-politics/2007/02/why-are-there-28-days-in-february.html"},
 {"t": "Warum ist der Februar so kurz?", "s": "TÜV Nord", "u": "https://www.tuev-nord.de/de/wissen/explore/warum-ist-der-februar-so-kurz/"}],
+"rel":[
+"ostern",
+"einundzwanzig"],
+"place":{"n": "Rom", "lat": 41.9, "lon": 12.49},
+"year":-45,
 "aussprache":{"Numa Pompilius": "Nuhma Pompilius"},
 "talk":"Wenn du den Kalender neu erfinden dürftest: Was würdest du ändern?",
 "quiz":[
@@ -101,12 +118,23 @@
 {"p": "Wie streng soll man es nehmen? Eine Volksinitiative wollte die Neutralität enger fassen und Sanktionen gegen Krieg führende Staaten weitgehend verbieten. Am 27. September 2026 sagten 70,2 Prozent Nein.[4] Die Neutralität selbst stand dabei nicht zur Debatte. Umstritten ist, was sie im Ernstfall verlangt."},
 {"fig": 2}],
 "tell":"Die Schweizer Neutralität wurde 1815 von fünf Grossmächten garantiert, weil ihnen ein Puffer zwischen Frankreich und Österreich gelegen kam.",
+"deep":{"body": [{"h": "Ein Riss durchs Land"}, {"p": "Im Ersten Weltkrieg wurde die Neutralität auch im Innern zur Zerreissprobe. Viele Deutschschweizer hielten zu Deutschland, viele Westschweizer zu Frankreich. Neutral zu bleiben, half dem Land, nicht auseinanderzufallen. Sauber war die Sache trotzdem nicht immer: Hohe Offiziere gaben Nachrichten an Deutschland und Österreich-Ungarn weiter. Und Bundesrat Hoffmann versuchte sich als Friedensvermittler, was viele als Verstoss sahen."}, {"h": "Neutral mit Ausnahmen"}, {"p": "1920 trat die Schweiz dem Völkerbund bei, dem Vorläufer der UNO. Genf wurde sein Sitz. 56 Prozent der Stimmenden sagten Ja, bei den Kantonen war es denkbar knapp. Dafür fand man einen Kompromiss: Bei wirtschaftlichen Strafen machte die Schweiz mit, bei militärischen nicht. 1938, als der nächste Krieg schon in der Luft lag, kehrte sie zur strengen Neutralität zurück."}, {"h": "Der lange Weg in die UNO"}, {"p": "Nach 1945 wurde die Neutralität fast zu einem Glaubenssatz. Der UNO wollte man nicht angehören. Als 1986 abgestimmt wurde, sagten 75 Prozent und alle Kantone Nein. Erst 2002 kippte die Stimmung, mit 55 Prozent Ja und einem hauchdünnen Mehr von zwölf zu elf Kantonen."}, {"h": "Einer, der die Neutralität nutzte"}, {"p": "Dass man als neutrales Land auch handeln kann, zeigte der Schweizer Diplomat Carl Lutz. Er arbeitete im Zweiten Weltkrieg in Budapest und rettete dort über 62'000 Juden und andere Verfolgte. Insgesamt übernahm die Schweiz in jenem Krieg 319 Vertretungen für 35 Länder. Neutral sein hiess also nicht immer, nur zuzuschauen."}], "sources": [{"t": "Neutralität", "s": "Historisches Lexikon der Schweiz", "u": "https://hls-dhs-dss.ch/de/articles/016572/2010-11-09/"}]},
+"words":[
+{"w": "Marignano", "e": "Ein Ort bei Mailand, heute Melegnano. 1515 verloren die Eidgenossen dort gegen Frankreich."},
+{"w": "Abkommen", "e": "Ein Vertrag zwischen Staaten."},
+{"w": "Volksinitiative", "e": "In der Schweiz können 100'000 Stimmberechtigte mit ihrer Unterschrift eine Abstimmung über eine Änderung der Verfassung verlangen."},
+{"w": "Sanktionen", "e": "Strafmassnahmen gegen ein Land, zum Beispiel ein Verbot, mit ihm Handel zu treiben."}],
 "more":{"t": "Neutralität", "s": "Historisches Lexikon der Schweiz", "u": "https://hls-dhs-dss.ch/de/articles/016572/2010-11-09/"},
 "sources":[
 {"t": "Neutralität", "s": "Historisches Lexikon der Schweiz", "u": "https://hls-dhs-dss.ch/de/articles/016572/2010-11-09/"},
 {"t": "The day Switzerland became neutral", "s": "Swissinfo", "u": "https://swissinfo.ch/eng/politics/the-day-switzerland-became-neutral/41335520"},
 {"t": "Neutrality", "s": "Eidgenössisches Departement für auswärtige Angelegenheiten", "u": "https://www.aboutswitzerland.eda.admin.ch/en/neutrality"},
 {"t": "Nein zur Neutralitätsinitiative", "s": "Swissinfo, 2026", "u": "https://www.swissinfo.ch/ger/abstimmungen/nein-zur-neutralit%C3%A4tsinitiative/92114086"}],
+"rel":[
+"veto",
+"maerket"],
+"place":{"n": "Paris", "lat": 48.86, "lon": 2.33},
+"year":1815,
 "aussprache":{"Marignano": "Marinjano", "Olivier Meuwly": "Olivjeh Mövli"},
 "talk":"Darf ein neutrales Land Sanktionen gegen einen Staat verhängen, der einen Krieg beginnt?",
 "quiz":[
@@ -138,12 +166,23 @@
 {"p": "Sinkende Preise wären doch schöner? Leider nein, denn auch das hat einen Haken. Wenn alles bald billiger wird, wartet man mit dem Kaufen. Firmen verkaufen weniger, und die Wirtschaft kann in eine Krise rutschen wie in den Dreissigerjahren.[1]"},
 {"p": "Die Nationalbank will deshalb stabile Preise. Darunter versteht sie einen Anstieg von weniger als zwei Prozent im Jahr.[2] Ihr wichtigstes Werkzeug ist der Leitzins. Ist er hoch, werden Kredite teurer, die Leute geben weniger aus, und die Preise beruhigen sich. Ist er tief, passiert das Gegenteil.[4]"}],
 "tell":"Bei nur zwei Prozent Inflation ist das Geld nach 35 Jahren noch halb so viel wert. Trotzdem wären dauernd sinkende Preise schlimmer.",
+"deep":{"body": [{"h": "Der Einkaufskorb der ganzen Schweiz"}, {"p": "Woher weiss der Bund, dass die Preise um 1,4 Prozent gestiegen sind? Er stellt sich einen typischen Schweizer Haushalt vor und füllt für ihn einen riesigen Einkaufskorb: Essen, Verkehr, Freizeit und vieles mehr. Jeden Monat sammeln Fachleute an rund 5400 Orten 100'000 Preise. Daraus entsteht der Landesindex der Konsumentenpreise."}, {"p": "Das erklärt auch, warum sich die Teuerung für dich oft anders anfühlt. Dein Korb sieht nicht aus wie der Durchschnitt. Wer kein Auto hat, spürt teures Benzin kaum. Wer viel pendelt, spürt es sofort."}, {"h": "Wen trifft es am härtesten?"}, {"p": "Schwankende Preise bringen vieles durcheinander. Firmen können schlechter planen, und Vermögen wird still umverteilt. Am stärksten trifft es laut der Nationalbank Leute mit wenig Geld, denn sie haben am wenigsten Möglichkeiten, sich zu schützen."}, {"h": "55 Milliarden für ein Brot"}, {"p": "Wie schlimm es werden kann, zeigte Deutschland im Jahr 1923. Ein einziger Laib Brot kostete dort am Ende 55 Milliarden Mark. Steigen die Preise immer schneller, verliert das Geld seinen Sinn. Wer Lohn bekommt, muss ihn sofort ausgeben, weil er am nächsten Tag weniger wert ist."}, {"h": "Kleine Prozente, lange Zeit"}, {"p": "Mit der Schweiz ist das nicht zu vergleichen. Aber auch hier wirkt die Zeit. Bei einem Prozent Teuerung dauert es 70 Jahre, bis ein Franken noch halb so viel wert ist. Ein Fünfliber reichte vor hundert Jahren für über 20 Kilo Kartoffeln, vor fünfzig Jahren noch für knapp 6. Heute sind es nicht einmal mehr 2."}], "sources": [{"t": "Preisstabilität", "s": "Schweizerische Nationalbank", "u": "https://www.snb.ch/de/snb-explained/price-stability"}, {"t": "Inflation einfach erklärt", "s": "Zürcher Kantonalbank", "u": "https://www.zkb.ch/de/private/blog/private/anlegen/wissen-aufbauen/inflation.html"}]},
+"words":[
+{"w": "Fünfliber", "e": "So heisst in der Schweiz das Fünffrankenstück."},
+{"w": "Teuerung", "e": "Das deutsche Wort für Inflation. Es sagt, um wie viel Prozent die Preise innerhalb eines Jahres gestiegen sind."},
+{"w": "Leitzins", "e": "Der Zinssatz, den die Nationalbank vorgibt. Nach ihm richten sich die Zinsen für Kredite und Sparkonten."},
+{"w": "Nationalbank", "e": "Die Bank der Banken: Sie gibt die Franken heraus und sorgt dafür, dass das Geld seinen Wert behält."}],
 "more":{"t": "Inflation, Teil 1: Begriff, Gründe, Geldpolitik", "s": "Zürcher Kantonalbank", "u": "https://www.zkb.ch/de/private/blog/private/anlegen/wissen-aufbauen/inflation.html"},
 "sources":[
 {"t": "Inflation, Teil 1: Begriff, Gründe, Geldpolitik", "s": "Zürcher Kantonalbank, 2024", "u": "https://www.zkb.ch/de/private/blog/private/anlegen/wissen-aufbauen/inflation.html"},
 {"t": "Preisstabilität", "s": "Schweizerische Nationalbank", "u": "https://www.snb.ch/de/snb-explained/price-stability"},
 {"t": "Teuerung 2026: Inflation geht im November leicht auf 1,4 Prozent zurück", "s": "SRF", "u": "https://www.srf.ch/news/schweiz/teuerung-2026-inflation-geht-im-november-leicht-auf-1-4-prozent-zurueck"},
 {"t": "Fragen und Antworten zur Geldpolitik", "s": "Schweizerische Nationalbank", "u": "https://www.snb.ch/de/services-events/digital-services/faq-overview/qas_gp_strat"}],
+"rel":[
+"geburtstagslied",
+"neutralitaet"],
+"place":{"n": "Bern", "lat": 46.95, "lon": 7.44},
+"year":1925,
 "aussprache":{},
 "talk":"Würdest du lieber dein ganzes Geld auf dem Konto lassen oder einen Teil anlegen? Warum?",
 "quiz":[
@@ -177,11 +216,21 @@
 {"p": "Sogar die Markierung ist speziell. Grenzsteine würde das Treibeis im Winter abscheren.[3] Darum sind die meisten Grenzpunkte einfach Löcher im Fels.[2]"},
 {"fig": 3}],
 "tell":"Zwischen Schweden und Finnland gibt es eine Insel, auf der man lieber die Staatsgrenze verbogen hat, als einen falsch platzierten Leuchtturm zu versetzen.",
+"deep":{"body": [{"h": "Ein gefährlicher Fleck im Meer"}, {"p": "Warum baut man auf einen kahlen Felsen überhaupt einen Turm? Weil die Schiffe Angst vor ihm hatten. Der Felsen ist etwa 350 Meter lang, 150 Meter breit und so flach, dass man ihn bei schlechtem Wetter kaum sieht. Viele Kapitäne machten darum einen grossen Bogen um Märket und kamen dabei auf der schwedischen Seite in Not. Allein 1873 liefen dort bis zu 23 Schiffe auf Grund, acht davon gingen verloren."}, {"h": "Leben auf dem Felsen"}, {"p": "Am 10. November 1885 leuchtete der Turm zum ersten Mal. Er ist 14 Meter hoch, daneben stand das zweistöckige Haus der Wärter. Sie hielten nicht nur das Licht am Brennen, sondern massen ab 1896 auch das Wetter. Der nächste Hafen lag 23 Kilometer entfernt. Einen eigenen gibt es auf Märket nicht, und bei hohen Wellen kommt man nur mit dem Helikopter an Land."}, {"p": "1979 wurde das Licht automatisch, und die letzten Wärter zogen aus. Seither ist der Felsen unbewohnt. Dank Satellitennavigation braucht ihn die Schifffahrt heute kaum noch."}, {"h": "Berühmt unter Funkern"}, {"p": "Still ist es trotzdem nicht. Für Amateurfunker ist Märket ein Traumziel, denn der finnische Teil zählt bei ihnen als eigenes Gebiet mit eigenem Rufzeichen. In den meisten Jahren reisen Gruppen an und sprechen von dort aus Zehntausende Male mit Leuten in aller Welt."}, {"p": "Von der Grenze merkt man dabei nichts. Kontrollen gibt es zwischen den beiden Ländern seit 1958 keine mehr. Alle 25 Jahre schauen Fachleute nach, ob die Markierungen noch stimmen, zuletzt im August 2006."}], "sources": [{"t": "Märket", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/M%C3%A4rket"}]},
+"words":[
+{"w": "Åland-Inseln", "e": "Eine Inselgruppe in der Ostsee. Sie gehört zu Finnland, die Menschen dort sprechen aber Schwedisch."},
+{"w": "Hektar", "e": "Ein Flächenmass: 100 mal 100 Meter, also etwas mehr als ein Fussballfeld."},
+{"w": "Fischereirechte", "e": "Sie regeln, welches Land in welchem Teil des Meeres fischen darf."}],
 "more":{"t": "Leuchtfeuer Märket", "s": "Wikipedia, deutsch", "u": "https://de.wikipedia.org/wiki/Leuchtfeuer_M%C3%A4rket"},
 "sources":[
 {"t": "Leuchtfeuer Märket", "s": "Wikipedia, deutsch", "u": "https://de.wikipedia.org/wiki/Leuchtfeuer_M%C3%A4rket"},
 {"t": "The State Border of Märket", "s": "Rajamme Vartijat 5/1987, Zeitschrift des finnischen Grenzschutzes", "u": "https://www.qsl.net/pa8km/borderland/europa/fi-se-market_bestanden/Rajamme-Vartijat_5-1987-gecorrigeerd.pdf"},
 {"t": "Märket", "s": "Wikipedia, englisch", "u": "https://en.wikipedia.org/wiki/M%C3%A4rket"}],
+"rel":[
+"neutralitaet",
+"veto"],
+"place":{"n": "Märket", "lat": 60.3, "lon": 19.13},
+"year":1985,
 "aussprache":{"Märket": "Märkett", "Åland": "Oland"},
 "talk":"Wo sollte man heute noch Grenzen verschieben, weil sie unpraktisch sind?",
 "quiz":[
@@ -212,18 +261,29 @@
 {"h": "Erst später zur Regel gemacht"},
 {"p": "1921 wurden die 42,195 Kilometer schliesslich als offizielle Länge festgelegt.[1] Seither gilt das Londoner Mass überall, auch in Boston, wo schon seit 1897 jedes Jahr gelaufen wird.[1] Frauen mussten länger warten: Den ersten olympischen Marathon für sie gab es erst 1984.[1] Ein Zufall vor einer Königsloge bestimmt also bis heute, wie lange Hunderttausende jedes Jahr leiden."}],
 "tell":"Die letzten 195 Meter beim Marathon gibt es nur, weil das Ziel 1908 in London direkt vor der Loge der Königsfamilie lag.",
+"deep":{"body": [{"h": "Der Mann mit dem Hammer"}, {"p": "Viele Läufer kennen das Gefühl: Bis etwa Kilometer 30 geht alles gut, und dann ist plötzlich der Stecker gezogen. Dafür gibt es einen einfachen Grund. Der Körper speichert Zucker als Treibstoff, rund 2000 Kalorien davon. Das reicht für etwa 30 Kilometer. Danach muss er vor allem Fett verbrennen, und das geht mühsamer. Der Marathon ist also ziemlich genau so lang, dass der Tank vorher leer ist."}, {"h": "Unter zwei Stunden"}, {"p": "Lange galt eine Zeit unter zwei Stunden als kaum erreichbar. Am 26. April 2026 war es so weit. Der Kenianer Sabastian Sawe lief in London nach 1 Stunde, 59 Minuten und 30 Sekunden ins Ziel. Den alten Rekord unterbot er um 65 Sekunden. Der Zweite, der Äthiopier Yomif Kejelcha, blieb ebenfalls unter zwei Stunden, und das bei seinem ersten Marathon. Rechnet man es um, lief Sawe jeden Kilometer in etwa 2 Minuten und 50 Sekunden."}, {"h": "Die Frau mit der Startnummer"}, {"p": "Frauen mussten sich den Platz am Start erkämpfen. 1966 lief die Amerikanerin Bobbi Gibb in Boston einfach ohne Anmeldung mit. Ein Jahr später bekam Kathrine Switzer als erste Frau eine offizielle Startnummer, allerdings nur aus Versehen. Als man es bemerkte, behandelte man sie als Eindringling. Bobbi Gibb wurde Jahre später nachträglich als Siegerin anerkannt."}, {"p": "Heute gibt es weltweit über 800 Marathons im Jahr. In den USA kamen 2014 rund 550'000 Menschen ins Ziel, 1980 waren es erst 143'000. Aus einer Prüfung für wenige ist ein Volkssport geworden."}], "sources": [{"t": "Sawe breaks two-hour barrier, London Marathon", "s": "World Athletics", "u": "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon"}, {"t": "Marathon", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Marathon"}]},
+"words":[
+{"w": "Spielen der Neuzeit", "e": "Die modernen Olympischen Spiele seit 1896, im Unterschied zu den antiken Spielen im alten Griechenland."},
+{"w": "Yards", "e": "Ein englisches Längenmass. Ein Yard ist etwas mehr als 91 Zentimeter lang."},
+{"w": "Meilen", "e": "Ein englisches Längenmass. Eine Meile sind rund 1,6 Kilometer."}],
 "more":{"t": "Der erste olympische Marathon der Neuzeit (englisch)", "s": "Olympics.com", "u": "https://www.olympics.com/ioc/news/the-inaugural-modern-olympic-marathon"},
 "sources":[
 {"t": "Why Is a Marathon 26.2 Miles?", "s": "History", "u": "https://www.history.com/articles/why-is-a-marathon-26-2-miles"},
 {"t": "The inaugural modern Olympic marathon", "s": "Internationales Olympisches Komitee", "u": "https://www.olympics.com/ioc/news/the-inaugural-modern-olympic-marathon"},
 {"t": "Going the distance", "s": "Association of International Marathons and Distance Races", "u": "https://www.aims-worldrunning.org/articles/678-going-the-distance.html"},
 {"t": "Athletics at the 1908 Summer Olympics, Men's marathon", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/1908_Olympic_Marathon"}],
+"rel":[
+"monalisa",
+"veto"],
+"place":{"n": "London", "lat": 51.51, "lon": -0.13},
+"year":1908,
 "aussprache":{"Dorando Pietri": "Dorando Pjetri", "Johnny Hayes": "Tschonni Heis", "Yards": "Jards", "Spyridon Louis": "Spiridon Luis", "75'000": "fünfundsiebzigtausend"},
 "talk":"War es fair, Dorando Pietri den Sieg wegzunehmen, obwohl er gar nicht um Hilfe gebeten hatte?",
 "quiz":[
 {"q": "Woher stammt die genaue Länge des Marathons?", "a": ["Von der Strecke in Griechenland", "Von den Olympischen Spielen in London", "Von einer Messung in Boston"], "r": 1, "e": "1908 lief man vom Schloss Windsor bis vor die Königsloge im Stadion."},
 {"q": "Wie lang war der erste Marathon 1896 in Athen?", "a": ["Rund 40 Kilometer", "Rund 30 Kilometer", "Genau 42,195 Kilometer"], "r": 0, "e": "Die heutige Länge kam erst 1908 zustande und wurde 1921 festgelegt."},
-{"q": "Warum wurde der Läufer Dorando Pietri 1908 disqualifiziert?", "a": ["Er nahm eine Abkürzung", "Er startete zu früh", "Kampfrichter halfen ihm auf"], "r": 2, "e": "Er stürzte im Stadion fünfmal und wurde jedes Mal hochgehoben."}]},
+{"q": "Warum wurde der Läufer Dorando Pietri 1908 disqualifiziert?", "a": ["Er nahm eine Abkürzung", "Er startete zu früh", "Kampfrichter halfen ihm auf"], "r": 2, "e": "Er stürzte im Stadion fünfmal und wurde jedes Mal hochgehoben."}],
+"audio":{"src": "audio/marathon.m4a", "dur": 161.1, "t": [0.25, 5.55, 11.5, 21.17, 23.13, 55.81, 57.71, 90.04, 92.0, 119.33, 121.36, 151.45]}},
 
 {"id":"mond",
 "date":"2026-12-21",
@@ -247,18 +307,28 @@
 {"p": "Oft spricht man von der dunklen Seite des Mondes. Das ist falsch, denn sie bekommt genauso viel Sonne wie die Vorderseite. Bei Neumond ist sie sogar voll beleuchtet, wir sehen es nur nicht.[2] Die ersten Bilder machte im Oktober 1959 die sowjetische Sonde Luna 3. Sie entwickelte den Film selbst an Bord und funkte 29 Aufnahmen zur Erde.[4] Die Überraschung war gross: Dunkle Ebenen bedecken fast einen Drittel der Vorderseite, aber nur etwa 2 Prozent der Rückseite.[4] Bis dort etwas weich landete, dauerte es noch einmal sechzig Jahre. Im Januar 2019 gelang es China.[2]"},
 {"fig": 2}],
 "tell":"Der Mond hat keine dunkle Seite: Bei Neumond scheint die Sonne voll auf seine Rückseite, wir sehen es nur nicht.",
+"deep":{"body": [{"h": "Woher kommt der Mond überhaupt?"}, {"p": "Die Geschichte beginnt mit einem gewaltigen Unfall. Als das Sonnensystem noch jung war, prallte ein Himmelskörper von der Grösse des Mars auf die Erde. Forscher haben ihm einen Namen gegeben: Theia, nach einer Göttin der Griechen. Beim Aufprall wurde Gestein aus dem Erdmantel ins All geschleudert. Es bildete einen Ring aus Staub, und daraus ballte sich innerhalb weniger Jahrtausende der Mond zusammen. Von Theia selbst hat man bis heute keine Spur gefunden."}, {"h": "Ein Meer aus flüssigem Gestein"}, {"p": "Der junge Mond glühte. Fast alles war geschmolzen, und seine Oberfläche bedeckte ein Meer aus Magma, vielleicht über tausend Kilometer tief. Leichte Kristalle stiegen nach oben und bildeten eine Kruste. Diese wirkte wie eine Decke und hielt die Wärme im Innern. Darum dauerte es fast 200 Millionen Jahre, bis alles erstarrt war."}, {"p": "Aus diesen Berechnungen schätzten Forscher 2020 das Alter des Mondes neu. Er ist demnach rund 4,425 Milliarden Jahre alt und damit etwa 85 Millionen Jahre jünger, als man vorher dachte."}, {"h": "Ein Ort ohne Mitte"}, {"p": "Heute ist er kalt und heiss zugleich. Weil ihn keine Luft schützt, heizen sich Steine am Tag auf bis zu 110 Grad auf. In der Nacht fällt die Temperatur auf bis zu minus 170 Grad."}, {"p": "Und er geht auf Abstand, 3,8 Zentimeter im Jahr. Woher man das so genau weiss? Auf dem Mond stehen Spiegel, die Astronauten und Sonden dort zurückgelassen haben. Man schiesst einen Laserstrahl hinauf und misst, wie lange er für den Weg zurück braucht."}], "sources": [{"t": "Der etwas jüngere Mond", "s": "Deutsches Zentrum für Luft- und Raumfahrt", "u": "https://www.dlr.de/de/aktuelles/nachrichten/2020/03/20200710_der-etwas-juengere-mond"}, {"t": "Als die Tage kürzer waren", "s": "Bild der Wissenschaft", "u": "https://www.wissenschaft.de/astronomie-physik/als-die-tage-kuerzer-waren/"}, {"t": "Mond", "s": "Planet Wissen", "u": "https://www.planet-wissen.de/natur/weltall/mond/index.html"}]},
+"words":[
+{"w": "gebundene Rotation", "e": "So nennt man es, wenn sich ein Mond genau einmal um sich selbst dreht, während er einmal um seinen Planeten kreist."},
+{"w": "Gezeiten", "e": "Ebbe und Flut: Der Mond zieht an der Erde und bewegt damit das Wasser der Meere."},
+{"w": "Neumond", "e": "Der Zeitpunkt, an dem der Mond zwischen Erde und Sonne steht und wir seine beleuchtete Seite nicht sehen."}],
 "more":{"t": "Der Mond", "s": "Planet Wissen", "u": "https://www.planet-wissen.de/natur/weltall/mond/index.html"},
 "sources":[
 {"t": "Why do we never see the far side of the moon?", "s": "PBS NewsHour", "u": "https://www.pbs.org/newshour/science/never-see-far-side-moon"},
 {"t": "The Far Side of the Moon", "s": "timeanddate.com", "u": "https://www.timeanddate.com/astronomy/moon/far-side.html"},
 {"t": "Der Mond", "s": "Planet Wissen", "u": "https://www.planet-wissen.de/natur/weltall/mond/index.html"},
 {"t": "How Luna 3 first unveiled the Moon's farside", "s": "Astronomy", "u": "https://www.astronomy.com/science/how-luna-3-first-unveiled-the-moons-farside/"}],
+"rel":[
+"gps",
+"ostern"],
+"year":1959,
 "aussprache":{},
 "talk":"Soll man auf dem Mond eine bewohnte Station bauen, oder wäre das Geld auf der Erde besser eingesetzt?",
 "quiz":[
 {"q": "Warum zeigt uns der Mond immer dieselbe Seite?", "a": ["Er dreht sich überhaupt nicht", "Er dreht sich pro Umlauf genau einmal", "Die Rückseite ist immer dunkel"], "r": 1, "e": "Drehung und Umlauf dauern gleich lang. Die Anziehungskraft der Erde hat das so eingestellt."},
 {"q": "Wie viel der Mondoberfläche sieht man von der Erde aus mit der Zeit?", "a": ["Genau 50 Prozent", "Rund 75 Prozent", "Rund 59 Prozent"], "r": 2, "e": "Der Mond scheint leicht zu schaukeln, deshalb sieht man etwas mehr als die Hälfte."},
-{"q": "Wodurch unterscheidet sich die Rückseite des Mondes?", "a": ["Sie hat kaum dunkle Ebenen", "Sie bekommt nie Sonnenlicht", "Sie ist ganz von Eis bedeckt"], "r": 0, "e": "Auf der Vorderseite bedecken die Ebenen fast einen Drittel, hinten nur etwa 2 Prozent."}]},
+{"q": "Wodurch unterscheidet sich die Rückseite des Mondes?", "a": ["Sie hat kaum dunkle Ebenen", "Sie bekommt nie Sonnenlicht", "Sie ist ganz von Eis bedeckt"], "r": 0, "e": "Auf der Vorderseite bedecken die Ebenen fast einen Drittel, hinten nur etwa 2 Prozent."}],
+"audio":{"src": "audio/mond.m4a", "dur": 140.3, "t": [0.25, 3.59, 10.42, 20.85, 22.54, 43.05, 45.46, 77.22, 79.24, 94.01, 95.95, 133.49]}},
 
 {"id":"monalisa",
 "date":"2026-12-20",
@@ -282,6 +352,11 @@
 {"h": "Berühmt, weil berühmt"},
 {"p": "Nach der Rückkehr kamen allein in den ersten zwei Tagen mindestens 120'000 Menschen.[4] Seither ist das Bild ein Star, und jeder Besuch macht es noch bekannter. 2024 zählte der Louvre fast 9 Millionen Eintritte. Nun soll die Mona Lisa einen eigenen Bereich bekommen.[5]"}],
 "tell":"Als die Mona Lisa 1911 gestohlen wurde, drängten sich die Leute im Louvre, um die leere Wand zu sehen.",
+"deep":{"body": [{"h": "Kleiner, als man denkt"}, {"p": "Wer zum ersten Mal vor der Mona Lisa steht, ist oft überrascht. Das Bild misst nur 77 mal 53 Zentimeter. Es ist auch nicht auf Leinwand gemalt, sondern auf ein Brett aus Pappelholz. Und dem Gesicht fehlt etwas: Augenbrauen sind kaum zu erkennen. Ein französischer Ingenieur berichtete 2007, Leonardo habe sie ursprünglich gemalt. Vielleicht verschwanden sie, weil man das Bild zu gründlich gereinigt hat."}, {"h": "Steine, Farbe, Torte und Suppe"}, {"p": "Ruhm hat seinen Preis. Am 30. Dezember 1956 warf ein Mann einen Stein auf das Bild und traf das Glas davor. Am linken Ellbogen sprang ein wenig Farbe ab. Seither schützt sie Panzerglas, und das war nötig. 1974 sprühte eine Frau in Tokio rote Farbe, 2009 flog eine Tasse, 2022 ein Stück Torte und 2024 eine Ladung Suppe. Dem Bild selbst ist dabei nichts mehr passiert."}, {"h": "Eine Reise mit Folgen"}, {"p": "1962 fuhr die Mona Lisa mit dem Schiff nach Amerika. Allein in New York standen rund 1,7 Millionen Menschen an, um sie etwa 20 Sekunden lang zu sehen. Im Museum ging dort eine defekte Sprinkleranlage los und hätte sie beinahe durchnässt. Gerettet hat sie das Glas."}, {"p": "Vor der Reise schätzte man ihren Wert für die Versicherung auf 100 Millionen Dollar, ein Rekord. Abgeschlossen wurde die Versicherung nie. Man gab das Geld lieber für die Bewachung aus. Und das ist eigentlich logisch: Ein zweites Exemplar könnte man auch mit 100 Millionen nicht kaufen."}], "sources": [{"t": "Mona Lisa", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Mona_Lisa"}]},
+"words":[
+{"w": "Louvre", "e": "Das grösste Kunstmuseum von Paris, untergebracht in einem früheren Königspalast."},
+{"w": "Französischen Revolution", "e": "Der Umsturz ab 1789, bei dem die Franzosen den König stürzten. Danach wurden viele königliche Kunstwerke öffentlich gezeigt."},
+{"w": "Karikaturen", "e": "Zeichnungen, die etwas absichtlich übertreiben, um darüber zu spotten."}],
 "more":{"t": "Kleine Geschichte vom Raub der Mona Lisa", "s": "Spektrum der Wissenschaft", "u": "https://www.spektrum.de/kolumne/hemmer-und-messner-erzaehlen-kleine-geschichte-vom-raub-der-mona-lisa/2211852"},
 "sources":[
 {"t": "A superstar facing a crowd of 132", "s": "Musée du Louvre", "u": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-superstar-facing-a-crowd-of-132"},
@@ -289,18 +364,24 @@
 {"t": "Der Raub, der die Mona Lisa weltberühmt machte", "s": "SRF", "u": "https://www.srf.ch/news/international/der-diebstahl-der-gioconda-der-raub-der-die-mona-lisa-weltberuehmt-machte"},
 {"t": "The Heist That Made the Mona Lisa Famous", "s": "History", "u": "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous"},
 {"t": "Louvre wird saniert, neuer Bereich für Mona Lisa", "s": "ORF", "u": "https://orf.at/stories/3383186/"}],
+"rel":[
+"geburtstagslied",
+"nobel"],
+"place":{"n": "Paris", "lat": 48.86, "lon": 2.33},
+"year":1911,
 "aussprache":{"Louvre": "Luhvr", "Gherardini": "Gerardini", "Francesco del Giocondo": "Frantschesko del Tschokondo", "Vincenzo Peruggia": "Wintschenzo Perudscha", "Peruggia": "Perudscha", "Pablo Picasso": "Pablo Pikasso", "120'000": "hundertzwanzigtausend"},
 "talk":"Ist ein Kunstwerk gut, weil es berühmt ist, oder berühmt, weil es gut ist?",
 "quiz":[
 {"q": "Was machte die Mona Lisa weltberühmt?", "a": ["Ihr hoher Verkaufspreis", "Ein Film über Leonardo", "Der Diebstahl von 1911"], "r": 2, "e": "Zwei Jahre lang berichteten die Zeitungen, und das Bild tauchte auf Postkarten und in Karikaturen auf."},
 {"q": "Wo war die Mona Lisa nach dem Diebstahl zwei Jahre lang?", "a": ["Unter einem Bett in Paris", "In einem Keller in Rom", "Auf einem Schiff nach Amerika"], "r": 0, "e": "Der Dieb Vincenzo Peruggia bewahrte sie in seiner Wohnung auf."},
-{"q": "Wie kam die Mona Lisa ursprünglich nach Frankreich?", "a": ["Napoleon raubte sie", "Ein französischer König kaufte sie", "Italien schenkte sie her"], "r": 1, "e": "Darum war die Ausrede des Diebs falsch, er bringe gestohlene Kunst nach Italien zurück."}]},
+{"q": "Wie kam die Mona Lisa ursprünglich nach Frankreich?", "a": ["Napoleon raubte sie", "Ein französischer König kaufte sie", "Italien schenkte sie her"], "r": 1, "e": "Darum war die Ausrede des Diebs falsch, er bringe gestohlene Kunst nach Italien zurück."}],
+"audio":{"src": "audio/monalisa.m4a", "dur": 142.8, "t": [0.25, 3.56, 9.52, 20.2, 21.9, 47.52, 49.63, 75.29, 76.89, 114.04, 115.74, 135.37]}},
 
 {"id":"regenwahrscheinlichkeit",
 "date":"2026-12-19",
 "topic":"klima",
-"title":"Was bedeuten 30 Prozent Regenwahrscheinlichkeit?",
-"short":"Bei zehn solchen Wetterlagen regnet es an deinem Ort etwa dreimal.",
+"title":"Warum verstehen fast alle 30 Prozent Regen falsch?",
+"short":"Weil die Zahl nichts über Dauer oder Fläche sagt: In drei von zehn solchen Fällen wird es nass.",
 "images":[
 {"src": "art/regenwahrscheinlichkeit-1.webp", "alt": "Aufgespannter Regenschirm mit Regentropfen", "cap": "Mitnehmen oder nicht? Die Prozentzahl in der Wetter-App hilft, wenn man sie richtig liest."},
 {"src": "art/regenwahrscheinlichkeit-2.webp", "alt": "Zehn Tagesfelder, drei mit Regen und sieben mit Sonne", "cap": "30 Prozent: Von zehn Tagen mit vergleichbarer Wetterlage sind drei nass und sieben trocken."},
@@ -318,11 +399,19 @@
 {"h": "Auf den Zeitraum kommt es an"},
 {"p": "Wichtig ist, wofür die Zahl gilt. Für einen ganzen Tag können es 80 Prozent sein, für eine einzelne Stunde nur 25.[3] Das ist kein Widerspruch: Irgendwann regnet es ziemlich sicher, man weiss nur nicht genau wann. Schau darum zuerst auf die Stunden, in denen du draussen bist, und dann auf die Regenmenge. Wenig Wahrscheinlichkeit und viel Menge heisst zum Beispiel: Wahrscheinlich bleibt es trocken, aber wenn es kommt, dann heftig.[3] Bei Gewittern weiss man oft erst kurz vorher, welches Dorf es trifft. Dann ist ein Blick auf das Regenradar besser als jede Prozentzahl.[1]"}],
 "tell":"30 Prozent Regen heisst weder ein Drittel des Tages noch ein Drittel der Stadt, sondern: In drei von zehn solchen Fällen wird es nass.",
+"deep":{"body": [{"h": "Warum gibt es überhaupt keine sichere Antwort?"}, {"p": "Eine Wettervorhersage beginnt immer mit einer Messung: So sieht die Luft jetzt gerade aus. Doch man kann nicht jeden Kubikmeter Luft messen, und jedes Gerät ist ein kleines bisschen ungenau. Am Anfang macht das fast nichts aus. Mit jedem weiteren Tag wächst der Fehler, bis die Rechnung mit der Wirklichkeit nichts mehr zu tun hat."}, {"h": "52 Mal dasselbe Wetter"}, {"p": "Die Wetterdienste haben daraus eine kluge Methode gemacht. Statt einmal rechnen sie viele Male. Das europäische Wetterzentrum liess dasselbe Modell nach einer Beschreibung des Deutschen Wetterdienstes von 2012 alle zwölf Stunden 52 Mal laufen. Bei 50 dieser Rechnungen veränderte man die Messwerte am Anfang ein klein wenig, so als hätte man sich ein bisschen vermessen. Fachleute nennen eine solche Gruppe von Rechnungen ein Ensemble."}, {"h": "Zählen statt raten"}, {"p": "Dann wird gezählt. Zeigt etwa jede dritte Rechnung Regen, liegt die Wahrscheinlichkeit bei rund 30 Prozent. Die Zahl in der App ist also kein Bauchgefühl, sondern beruht auf vielen durchgespielten Versionen von morgen."}, {"p": "Man sieht dabei auch, wie sicher die Vorhersage ist. In den ersten Tagen liegen die Rechnungen meistens nah beieinander. Später laufen sie auseinander wie die Äste eines Baums. Bleiben sie lange zusammen, darf man der Prognose trauen. Fächern sie früh auf, ist fast alles möglich."}, {"p": "Darum schwankt die Vorhersage für nächsten Samstag am Montag noch wild hin und her. Der Computer hat sich nicht vertan. Er weiss nur ehrlich noch nicht, welche der vielen Versionen eintreffen wird."}], "sources": [{"t": "Warum nur einen Modelllauf nehmen, wenn man 52 haben kann?", "s": "Deutscher Wetterdienst", "u": "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/524/warum-nur-einen-modelllauf-nehmen-wenn-man-52-haben-kann"}]},
+"words":[
+{"w": "Wetterlagen", "e": "Eine Wetterlage beschreibt, wie sich Hochs, Tiefs und Luftmassen über einem grösseren Gebiet verteilen."},
+{"w": "Regenradar", "e": "Ein Gerät, das mit Funkwellen misst, wo gerade Regen fällt und wohin er zieht."}],
 "more":{"t": "Regenwahrscheinlichkeit: der tägliche Regenpoker", "s": "SRF Meteo", "u": "https://www.srf.ch/meteo/meteo-stories/regenwahrscheinlichkeit-der-taegliche-regenpoker-1"},
 "sources":[
 {"t": "30 Prozent Regenwahrscheinlichkeit, was bedeutet das?", "s": "Wetterdienst.de", "u": "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/6253/30-abbr-titleprozentabbr-regenwahrscheinlichkeit-was-bedeutet-das"},
 {"t": "A 30% Chance of Rain Tomorrow", "s": "Risk Analysis, Gigerenzer und andere, 2005", "u": "https://ideas.repec.org/a/wly/riskan/v25y2005i3p623-629.html"},
 {"t": "Regenwahrscheinlichkeit: der tägliche Regenpoker", "s": "SRF Meteo", "u": "https://www.srf.ch/meteo/meteo-stories/regenwahrscheinlichkeit-der-taegliche-regenpoker-1"}],
+"rel":[
+"eis",
+"halluzination"],
+"year":2005,
 "aussprache":{"SRF Meteo": "Ess Er Eff Meteo", "New York": "Nju Jork"},
 "talk":"Ab wie viel Prozent nimmst du einen Schirm mit, und warum gerade dann?",
 "quiz":[
@@ -352,18 +441,28 @@
 {"p": "Der Anwalt hatte ChatGPT vertraut, statt nachzuschauen. Er, ein Kollege und ihre Kanzlei mussten zusammen 5000 Dollar zahlen. Der Richter hielt fest, dass KI als Werkzeug in Ordnung ist, man die Ergebnisse aber prüfen muss.[1] Für dich heisst das: Lass dir Texte schreiben, Ideen geben und Dinge erklären. Bei Namen, Zahlen, Zitaten und Gesundheit öffnest du die Quelle selbst."},
 {"fig": 2}],
 "tell":"Eine KI rät lieber, als zuzugeben, dass sie etwas nicht weiss, weil sie in vielen Tests genau dafür belohnt wird.",
+"deep":{"body": [{"h": "Drei Antworten, alle falsch"}, {"p": "Ein Forscher von OpenAI machte die Probe an sich selbst. Er fragte einen bekannten Chatbot nach dem Titel seiner eigenen Doktorarbeit und bekam drei verschiedene Antworten. Keine stimmte. Dann fragte er nach seinem Geburtstag. Wieder kamen drei verschiedene Daten, wieder waren alle falsch."}, {"p": "Warum rät das Programm überhaupt? Tippt es auf irgendeinen Tag, liegt es mit einer Chance von 1 zu 365 richtig. Sagt es \"Das weiss ich nicht\", bekommt es in den üblichen Tests sicher keinen Punkt. Über Tausende Fragen gerechnet, sieht der Rater besser aus."}, {"h": "Der Unterschied in Zahlen"}, {"p": "Wie viel das ausmacht, zeigt ein Vergleich von zwei Modellen. Beide wussten etwa gleich viel: Das ältere beantwortete 24 Prozent der Fragen richtig, das neuere 22 Prozent. Das neuere sagte aber bei gut der Hälfte der Fragen, es wisse es nicht. Das ältere tat das nur bei einer von hundert. Den Rest erfand es."}, {"h": "Wie man es besser machen könnte"}, {"p": "Die Forscher schlagen vor, die Punkte anders zu verteilen. Wer überzeugt etwas Falsches behauptet, soll stärker bestraft werden als jemand, der seine Unsicherheit zugibt. Bei manchen Prüfungen für Menschen macht man das schon lange so: Falsches Ankreuzen gibt Abzug."}, {"p": "Ganz verschwinden werden falsche Antworten damit nicht, denn manche Fragen kann niemand beantworten. Unvermeidlich sind sie laut den Forschern aber auch nicht. Eine Maschine kann lernen zu schweigen. Man muss sie nur dafür belohnen. Vielleicht gilt das ja nicht nur für Maschinen."}], "sources": [{"t": "Why language models hallucinate", "s": "OpenAI", "u": "https://openai.com/index/why-language-models-hallucinate/"}]},
+"words":[
+{"w": "Sprachmodell", "e": "Ein Computerprogramm, das aus riesigen Textmengen gelernt hat, wie Sprache aufgebaut ist, und damit selbst Texte schreibt."},
+{"w": "Assistenten", "e": "Programme wie ChatGPT, denen man Fragen in normaler Sprache stellen kann."}],
 "more":{"t": "Neue Studie: KI-Antworten enthalten oft Fehler", "s": "SRF", "u": "https://www.srf.ch/news/gesellschaft/neue-studie-fast-jede-dritte-ki-antwort-enthaelt-fehler"},
 "sources":[
 {"t": "KI generiert fiktive Fälle: US-Anwälte verurteilt", "s": "ORF", "u": "https://orf.at/stories/3321326/"},
 {"t": "Why language models hallucinate", "s": "OpenAI", "u": "https://openai.com/index/why-language-models-hallucinate/"},
 {"t": "Neue Studie: KI-Antworten enthalten oft Fehler", "s": "SRF", "u": "https://www.srf.ch/news/gesellschaft/neue-studie-fast-jede-dritte-ki-antwort-enthaelt-fehler"},
 {"t": "AI's systemic distortion of news", "s": "Europäische Rundfunkunion", "u": "https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste"}],
+"rel":[
+"gps",
+"zuschauer"],
+"place":{"n": "New York", "lat": 40.71, "lon": -73.95},
+"year":2023,
 "aussprache":{"ChatGPT": "Tschätt Dschi Pi Ti", "OpenAI": "Oupen Ei Ei", "New York": "Nju Jork", "SRF": "Ess Er Eff", "KI-Assistenten": "Ka I Assistenten", "KI": "Ka I"},
 "talk":"Wer soll haften, wenn eine KI etwas Falsches sagt: die Firma oder die Person, die es übernimmt?",
 "quiz":[
 {"q": "Wie entsteht die Antwort eines Sprachmodells wie ChatGPT?", "a": ["Es schlägt in einem Lexikon nach", "Es wählt laufend passende nächste Wörter", "Menschen schreiben sie im Hintergrund"], "r": 1, "e": "Es hat aus sehr viel Text gelernt, was wahrscheinlich als nächstes kommt."},
 {"q": "Warum rät eine KI oft, statt Nichtwissen zuzugeben?", "a": ["Viele Tests belohnen das Raten", "Sie will die Leute täuschen", "Das Gesetz schreibt es vor"], "r": 0, "e": "Wie bei einer Prüfung mit Ankreuzen: Wer rät, kann punkten, wer passt, bekommt nichts."},
-{"q": "Was fand die Medienstudie von 2025 über KI-Antworten zu Nachrichten heraus?", "a": ["Fast alle waren fehlerfrei", "Jede hundertste war falsch", "45 Prozent hatten einen erheblichen Mangel"], "r": 2, "e": "22 Medienhäuser prüften über 3000 Antworten. Oft lag das Problem bei den Quellen."}]},
+{"q": "Was fand die Medienstudie von 2025 über KI-Antworten zu Nachrichten heraus?", "a": ["Fast alle waren fehlerfrei", "Jede hundertste war falsch", "45 Prozent hatten einen erheblichen Mangel"], "r": 2, "e": "22 Medienhäuser prüften über 3000 Antworten. Oft lag das Problem bei den Quellen."}],
+"audio":{"src": "audio/halluzination.m4a", "dur": 146.0, "t": [0.25, 3.45, 10.26, 23.52, 25.61, 49.94, 51.41, 86.13, 88.11, 112.06, 113.58, 138.68]}},
 
 {"id":"antibiotika",
 "date":"2026-12-17",
@@ -387,6 +486,12 @@
 {"h": "So viel wie nötig"},
 {"p": "Etwa jede fünfte Person in der Schweiz nimmt innerhalb eines Jahres ein Antibiotikum.[3] Das heisst nicht, dass man sie fürchten muss. Bei einer Infektion mit Bakterien können sie Leben retten. Nimm sie so, wie sie verschrieben wurden, und nie auf eigene Faust. Der Bund fasst es in einem Satz zusammen: so viel wie nötig, so wenig wie möglich.[5]"}],
 "tell":"Nicht der Mensch wird resistent gegen Antibiotika, sondern das Bakterium. In der Schweiz glauben 80 Prozent das Gegenteil.",
+"deep":{"body": [{"h": "Wie ein Bakterium widerstandsfähig wird"}, {"p": "Bakterien vermehren sich rasend schnell, und dabei passieren immer wieder kleine Fehler im Erbgut. Die meisten nützen nichts. Manchmal aber ist zufällig einer dabei, der das Bakterium vor einem Medikament schützt. Kommt nun ein Antibiotikum ins Spiel, sterben alle anderen, und dieses eine hat plötzlich freie Bahn. Seine Nachkommen erben den Schutz. Auf einem einzigen Ring aus Erbgut kann die Information für 16 Resistenzen liegen."}, {"p": "Kommt eine neue Klasse von Antibiotika auf den Markt, haben sich Bakterien meistens schon innerhalb weniger Jahre angepasst."}, {"h": "Warum das alle betrifft"}, {"p": "Man denkt dabei an seltene Tropenkrankheiten. Es geht aber um ganz normale Medizin. Etwa ein Drittel aller Patienten in Schweizer Spitälern bekommt Antibiotika. Auch bei Operationen sind sie unerlässlich, weil sie Infektionen verhindern. Wirken die üblichen Mittel nicht mehr, muss man auf andere ausweichen. Diese sind oft teurer, haben mehr Nebenwirkungen oder müssen direkt in die Vene gegeben werden."}, {"h": "Und neue Medikamente?"}, {"p": "Sie wären die naheliegende Lösung, kommen aber nur langsam. Allein die Versuche mit Patienten dauern rund zehn Jahre und kosten viel. Dazu kommt ein Widerspruch: Ein neues Antibiotikum soll man möglichst selten einsetzen, damit es lange wirkt."}, {"p": "Nicht nur Menschen bekommen übrigens Antibiotika. Auch in der Tierhaltung werden sie eingesetzt, teilweise sogar vorsorglich. Resistente Bakterien fragen nicht, ob sie in einem Stall oder in einem Spital entstanden sind."}], "sources": [{"t": "Wieso betreffen Antibiotikaresistenzen auch mich?", "s": "Bundesamt für Gesundheit", "u": "https://www.bag.admin.ch/de/wieso-betreffen-antibiotikaresistenzen-auch-mich"}, {"t": "Resistente Keime", "s": "Planet Wissen", "u": "https://www.planet-wissen.de/natur/mikroorganismen/resistente_keime/index.html"}]},
+"words":[
+{"w": "Stoffwechsel", "e": "Alles, was ein Lebewesen tut, um aus Nahrung Energie und Baustoffe zu gewinnen."},
+{"w": "Zellwand", "e": "Die feste Hülle, die ein Bakterium schützt und in Form hält."},
+{"w": "Viren", "e": "Winzige Krankheitserreger, viel kleiner als Bakterien. Sie können sich nur in fremden Zellen vermehren."},
+{"w": "resistent", "e": "Widerstandsfähig: Ein resistentes Bakterium überlebt das Mittel, das es töten sollte."}],
 "more":{"t": "Mir wurden keine Antibiotika verschrieben, wieso?", "s": "Bundesamt für Gesundheit", "u": "https://www.bag.admin.ch/de/mir-wurden-keine-antibiotika-verschrieben-wieso"},
 "sources":[
 {"t": "Antibiotika", "s": "Gesundheitsportal Österreich", "u": "https://www.gesundheit.gv.at/gesundheitsleistungen/medikamente/antibiotika.html"},
@@ -394,12 +499,18 @@
 {"t": "Bevölkerungsumfrage 2024 zu Antibiotikaresistenzen", "s": "Bundesamt für Gesundheit", "u": "https://www.bag.admin.ch/de/bevoelkerungsumfrage-2024-zu-antibiotikaresistenzen"},
 {"t": "Resistente Keime", "s": "Planet Wissen", "u": "https://www.planet-wissen.de/natur/mikroorganismen/resistente_keime/index.html"},
 {"t": "Wieso betreffen Antibiotikaresistenzen auch mich?", "s": "Bundesamt für Gesundheit", "u": "https://www.bag.admin.ch/de/wieso-betreffen-antibiotikaresistenzen-auch-mich"}],
+"rel":[
+"nobel",
+"zucker"],
+"place":{"n": "London", "lat": 51.51, "lon": -0.13},
+"year":1928,
 "aussprache":{"Fleming": "Flemming", "Penicillin": "Penizilihn"},
 "talk":"Sollte man jedes Antibiotikum erst nach einem Test bekommen, auch wenn man dafür länger warten muss?",
 "quiz":[
 {"q": "Warum wirken Antibiotika nicht gegen Viren?", "a": ["Viren sind zu gross dafür", "Viren sind schneller als das Mittel", "Viren haben keine Zellwand und keinen Stoffwechsel"], "r": 2, "e": "Genau dort greifen Antibiotika bei Bakterien an."},
 {"q": "Wer wird resistent, wenn man oft Antibiotika nimmt?", "a": ["Der Mensch", "Das Bakterium", "Das Virus"], "r": 1, "e": "80 Prozent der Leute in der Schweiz glauben fälschlicherweise, es sei der Mensch."},
-{"q": "Wie wurde das Penicillin entdeckt?", "a": ["Durch Schimmel auf vergessenen Schalen", "Durch eine gezielte Suche im Urwald", "Durch Versuche mit Grippeviren"], "r": 0, "e": "Alexander Fleming bemerkte 1928 nach den Ferien, dass um den Pilz keine Bakterien wuchsen."}]},
+{"q": "Wie wurde das Penicillin entdeckt?", "a": ["Durch Schimmel auf vergessenen Schalen", "Durch eine gezielte Suche im Urwald", "Durch Versuche mit Grippeviren"], "r": 0, "e": "Alexander Fleming bemerkte 1928 nach den Ferien, dass um den Pilz keine Bakterien wuchsen."}],
+"audio":{"src": "audio/antibiotika.m4a", "dur": 151.3, "t": [0.25, 3.63, 9.73, 19.67, 21.82, 57.8, 59.46, 85.55, 87.8, 120.26, 121.66, 143.28]}},
 
 {"id":"einundzwanzig",
 "date":"2026-12-16",
@@ -423,6 +534,11 @@
 {"p": "Die Idee, das zu ändern, ist alt. Schon 1517 schlug der Rechenmeister Jakob Köbel \"zwentzigeins\" vor. Adam Ries und Martin Luther machten nicht mit, und auch spätere Anläufe scheiterten.[1] Heute wirbt ein Verein namens Zwanzigeins für die neue Form. Logischer wäre es. Aber eine Gewohnheit, die Jahrtausende überstanden hat, gibt so schnell nicht auf."},
 {"fig": 2}],
 "tell":"Schon vor 500 Jahren schlug ein Rechenmeister vor, zwanzigeins zu sagen, aber Luther und Adam Ries machten nicht mit.",
+"deep":{"body": [{"h": "Vier mal zwanzig und zehn"}, {"p": "Wer unsere Zahlen kompliziert findet, soll einmal auf Französisch bis hundert zählen. In Frankreich heisst neunzig \"quatre-vingt-dix\", also vier mal zwanzig und zehn. Dahinter steckt eine alte Art zu zählen, die mit der Zwanzig arbeitet statt mit der Zehn. Vielleicht kam sie mit den Kelten und den Normannen ins Land."}, {"p": "Im Mittelalter ging das noch weiter. Vierzig hiess \"zwei Zwanziger\", sechzig \"drei Zwanziger\". Ein Spital in Paris trägt bis heute den Namen \"Quinze-Vingts\", fünfzehn Zwanziger, weil es für 300 Bewohner gebaut wurde."}, {"h": "Die Romands machen es einfacher"}, {"p": "Später setzten sich für kleinere Zahlen Wörter wie \"trente\" und \"quarante\" durch. Bei siebzig, achtzig und neunzig blieb Frankreich auf halbem Weg stehen. Im 17. Jahrhundert schrieben die Wörterbücher die alten Formen fest. In der Westschweiz und in Belgien sagt man dagegen \"septante\" und \"nonante\". In Teilen der Westschweiz hört man für achtzig sogar \"huitante\". Falsch ist das nicht: Die Wörter stehen in jeder Ausgabe des Wörterbuchs der Académie française."}, {"h": "Die Dänen rechnen mit halben Zwanzigern"}, {"p": "Den Rekord hält aber Dänemark. Fünfzig heisst dort \"halvtreds\". Das ist die Abkürzung für \"halb drei mal zwanzig\", also zweieinhalb mal zwanzig. Man muss das \"halb drei\" lesen wie bei der Uhrzeit. Neunzig ist entsprechend viereinhalb mal zwanzig. Das Merkwürdige: Bis etwa 1300 zählten die Dänen ganz normal mit Zehnern. Sie haben es sich selbst schwer gemacht."}], "sources": [{"t": "Septante, octante, nonante", "s": "Académie française", "u": "https://dictionnaire-academie.fr/article/QDL078"}, {"t": "Who gave Denmark its insanely complex numbering system?", "s": "The Local Denmark", "u": "https://www.thelocal.dk/20210630/who-gave-denmark-its-insanely-complex-numbering-system"}]},
+"words":[
+{"w": "arabischen Ziffern", "e": "Unsere heutigen Ziffern von 0 bis 9. Sie stammen ursprünglich aus Indien und kamen über die arabische Welt nach Europa."},
+{"w": "römischen Zahlen", "e": "Zahlen aus Buchstaben, zum Beispiel X für zehn und V für fünf. Eine Null gab es nicht."},
+{"w": "Rechenmeister", "e": "Ein Lehrer, der früher Kaufleuten und Handwerkern das Rechnen beibrachte."}],
 "more":{"t": "Zwanzigeins: für die unverdrehte Zahlensprechweise", "s": "Lothar Gerritzen und andere", "u": "https://zwanzigeins.justedit.com/downloads/Gerritzen%20et%20al%20(2008)%20-%20Zwanzigeins.pdf"},
 "sources":[
 {"t": "Zwanzigeins: für die unverdrehte Zahlensprechweise", "s": "Lothar Gerritzen und andere, 2008", "u": "https://zwanzigeins.justedit.com/downloads/Gerritzen%20et%20al%20(2008)%20-%20Zwanzigeins.pdf"},
@@ -430,18 +546,23 @@
 {"t": "Old vs New Counting", "s": "Elon Norwegian Grammar", "u": "https://elon.io/grammar/norwegian/numbers/old-new-counting"},
 {"t": "Übersicht zur Inversion der Zahlwörter", "s": "Fachartikel, PubMed Central", "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3733006"},
 {"t": "Number writing and reading in German and English", "s": "Journal of Numerical Cognition, 2021", "u": "https://eprints.whiterose.ac.uk/id/eprint/181380/"}],
+"rel":[
+"februar",
+"geburtstagslied"],
+"year":1517,
 "aussprache":{"one and twenty": "wann änd twenti", "One and twenty": "wann änd twenti", "twenty-one": "twenti wann", "zwentzigeins": "zwanzig eins", "zwanzigeins": "zwanzig eins", "Zwanzigeins": "Zwanzig eins", "fourteen": "fortihn"},
 "talk":"Sollte man in der Schule auch zwanzigeins sagen dürfen, wenn es das Rechnen einfacher macht?",
 "quiz":[
 {"q": "Warum sprechen wir bei 21 die Eins zuerst?", "a": ["Weil die Schule es so einführte", "Weil die Reihenfolge älter ist als unsere Ziffern", "Weil es sich besser reimt"], "r": 1, "e": "Die Sprechweise blieb, als die arabischen Ziffern kamen."},
 {"q": "Welches Land stellte die Zahlwörter 1951 per Beschluss um?", "a": ["Dänemark", "Die Niederlande", "Norwegen"], "r": 2, "e": "Das Parlament entschied, und ab dem Schuljahr 1951 galt die neue Form im Unterricht."},
-{"q": "Wie sagte man in England früher zu 21?", "a": ["One and twenty", "Twenty and one", "Two and one"], "r": 0, "e": "Der Wechsel zu twenty-one dauerte rund sieben Jahrhunderte."}]},
+{"q": "Wie sagte man in England früher zu 21?", "a": ["One and twenty", "Twenty and one", "Two and one"], "r": 0, "e": "Der Wechsel zu twenty-one dauerte rund sieben Jahrhunderte."}],
+"audio":{"src": "audio/einundzwanzig.m4a", "dur": 142.8, "t": [0.25, 3.74, 9.85, 24.87, 26.52, 50.61, 52.32, 91.75, 93.58, 109.69, 111.8, 134.87]}},
 
 {"id":"gps",
 "date":"2026-12-15",
 "topic":"technik",
-"title":"Woher weiss dein Handy, wo du bist?",
-"short":"Es misst, wie lange die Signale von mindestens vier Satelliten unterwegs waren.",
+"title":"Warum weiss dein Handy immer, wo du bist?",
+"short":"Weil es misst, wie lange die Signale von mindestens vier Satelliten unterwegs waren.",
 "images":[
 {"src": "art/gps-1.webp", "alt": "Smartphone mit Karte und Standortnadel, darüber ein Satellit", "cap": "Dein Handy hört nur zu. Die Satelliten wissen nicht, dass es dich gibt."},
 {"src": "art/gps-2.webp", "alt": "Erdkugel mit Satelliten auf ihren Bahnen", "cap": "Die Satelliten kreisen rund 20'000 Kilometer über der Erde. Der Abstand ist etwa massstäblich, die Satelliten sind viel zu gross gezeichnet."},
@@ -459,17 +580,27 @@
 {"p": "Und trotzdem würde es ohne Albert Einstein nicht funktionieren. Er sagte voraus, dass Zeit nicht überall gleich schnell vergeht. Weil sich die Satelliten schnell bewegen, verlieren ihre Uhren pro Tag 7 Millionstelsekunden. Weil die Schwerkraft dort oben schwächer ist, gewinnen sie 45.[3] Unter dem Strich gehen sie jeden Tag 38 Millionstelsekunden vor. Das klingt nach nichts. Würde man es nicht korrigieren, wäre die Position aber schon nach zwei Minuten falsch, und der Fehler würde pro Tag um rund 10 Kilometer wachsen.[3] Die Lösung ist elegant: Man stellt die Uhren vor dem Start so ein, dass sie am Boden absichtlich etwas zu langsam gehen.[3]"},
 {"fig": 2}],
 "tell":"Ohne Einsteins Relativitätstheorie läge das Navi nach einem Tag rund 10 Kilometer daneben.",
+"deep":{"body": [{"h": "Alles begann mit einem Piepsen"}, {"p": "1957 schoss die Sowjetunion mit Sputnik den ersten Satelliten ins All. Zwei amerikanische Physiker hörten sein Funksignal ab und merkten etwas: Der Ton veränderte sich leicht, je nachdem, ob Sputnik näher kam oder sich entfernte. Man kennt das von einer Ambulanz, die vorbeifährt. Daraus konnten sie ausrechnen, wo der Satellit war."}, {"p": "Dann drehte man die Idee um. Wenn man weiss, wo der Satellit ist, kann man damit auch herausfinden, wo man selbst steht. Ein erstes solches System wurde 1960 getestet."}, {"h": "Ein Projekt für den Krieg"}, {"p": "GPS selbst startete 1973 als Projekt des amerikanischen Verteidigungsministeriums. Es war die Zeit der Atomwaffen, und das Militär wollte überall auf der Welt genau wissen, wo seine Leute und Waffen sind."}, {"p": "1983 kam ein koreanisches Passagierflugzeug wegen eines Navigationsfehlers vom Kurs ab und geriet über gesperrtes sowjetisches Gebiet. Es wurde abgeschossen, 269 Menschen starben. Präsident Ronald Reagan versprach darauf, GPS für alle freizugeben, sobald es fertig sei."}, {"h": "Absichtlich ungenau"}, {"p": "Seit 1995 läuft das System in vollem Umfang. Für zivile Nutzer war es aber lange mit Absicht verfälscht. Das Militär wollte seinen Vorteil behalten, und so lag die Position im Schnitt um rund 100 Meter daneben. Für ein Schiff genügt das, für eine Strassenkreuzung nicht."}, {"p": "Anfang Mai 2000 schaltete Präsident Bill Clinton die Störung ab. Über Nacht wurde GPS für alle auf etwa 5 Meter genau. Erst damit war möglich, was heute selbstverständlich ist: Navigation im Auto, das bestellte Taxi, die Joggingrunde auf der Karte."}], "sources": [{"t": "Global Positioning System", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Global_Positioning_System"}]},
+"words":[
+{"w": "Lichtgeschwindigkeit", "e": "Die höchste Geschwindigkeit, die es gibt: rund 300'000 Kilometer in einer einzigen Sekunde."},
+{"w": "Atomuhren", "e": "Die genausten Uhren der Welt. Als Taktgeber dienen ihnen Atome, die immer gleich schnell schwingen."},
+{"w": "Schwerkraft", "e": "Die Kraft, mit der sich Massen anziehen. Sie hält uns am Boden und die Satelliten auf ihrer Bahn."}],
 "more":{"t": "Wenn sich das Navi mit den Satelliten unterhält", "s": "Deutsches Zentrum für Luft- und Raumfahrt", "u": "https://www.dlr.de/de/next/verkehr/satellitennavigation/wenn-sich-das-navi-mit-den-satelliten-unterhalt"},
 "sources":[
 {"t": "Wenn sich das Navi mit den Satelliten unterhält", "s": "Deutsches Zentrum für Luft- und Raumfahrt", "u": "https://www.dlr.de/de/next/verkehr/satellitennavigation/wenn-sich-das-navi-mit-den-satelliten-unterhalt"},
 {"t": "Wie genau gehen die Uhren der Navigationssatelliten?", "s": "Deutsches Zentrum für Luft- und Raumfahrt", "u": "https://www.dlr.de/de/next/verkehr/wieso-weshalb-warum-verkehr/wie-genau-gehen-die-uhren-der-navigationssatelliten"},
 {"t": "Real-World Relativity: The GPS Navigation System", "s": "Ohio State University", "u": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"}],
+"rel":[
+"mond",
+"halluzination"],
+"year":1973,
 "aussprache":{"300'000": "dreihunderttausend", "20'000": "zwanzigtausend", "Navi": "Nawi"},
 "talk":"Findest du dich ohne Navi noch zurecht, und sollte man das überhaupt noch können müssen?",
 "quiz":[
 {"q": "Was macht ein Handy, um seinen Standort zu bestimmen?", "a": ["Es empfängt Signale von Satelliten", "Es sendet Signale an Satelliten", "Es wird von oben fotografiert"], "r": 0, "e": "Aus der Laufzeit der Signale berechnet es den Abstand zu jedem Satelliten."},
 {"q": "Wie viele Satelliten braucht es für einen eindeutigen Standort?", "a": ["Einen", "Zwei", "Vier"], "r": 2, "e": "Mit jedem Satelliten bleiben weniger mögliche Orte übrig, bei vier nur noch einer."},
-{"q": "Warum braucht die Satellitennavigation Einsteins Theorie?", "a": ["Damit die Satelliten nicht abstürzen", "Weil Uhren im All schneller gehen", "Weil Licht im All langsamer ist"], "r": 1, "e": "Pro Tag sind es 38 Millionstelsekunden. Ohne Korrektur wüchse der Fehler um rund 10 Kilometer pro Tag."}]},
+{"q": "Warum braucht die Satellitennavigation Einsteins Theorie?", "a": ["Damit die Satelliten nicht abstürzen", "Weil Uhren im All schneller gehen", "Weil Licht im All langsamer ist"], "r": 1, "e": "Pro Tag sind es 38 Millionstelsekunden. Ohne Korrektur wüchse der Fehler um rund 10 Kilometer pro Tag."}],
+"audio":{"src": "audio/gps.m4a", "dur": 145.0, "t": [0.25, 3.05, 8.79, 20.15, 21.86, 46.73, 48.42, 77.95, 81.32, 94.75, 97.03, 138.99]}},
 
 {"id":"veto",
 "date":"2026-12-14",
@@ -493,6 +624,11 @@
 {"h": "Warum es so bleibt"},
 {"p": "Abschaffen lässt sich das Veto kaum, denn dazu müssten die fünf selbst Ja sagen.[1] Etwas hat sich trotzdem bewegt, und zwar dank einem Nachbarn der Schweiz. Auf Vorschlag von Liechtenstein beschloss die UNO 2022: Nach jedem Veto kommt innerhalb von zehn Tagen die Generalversammlung zusammen. Dort muss sich das Land vor allen anderen erklären.[5] Die Schweiz sass 2023 und 2024 übrigens selbst im Rat, natürlich ohne Veto.[6]"}],
 "tell":"Ausgerechnet das kleine Liechtenstein setzte durch, dass sich die Grossmächte nach jedem Veto vor der ganzen UNO erklären müssen.",
+"deep":{"body": [{"h": "Nicht jedes Schweigen ist ein Nein"}, {"p": "Ein ständiges Mitglied hat neben Ja und Nein noch eine dritte Möglichkeit: Es kann sich enthalten. Das kommt oft vor, wenn ein Land einen Beschluss nicht mag, ihn aber auch nicht verhindern will. In der Praxis gilt eine Enthaltung nicht als Veto. Der Beschluss kommt trotzdem durch, wenn genug andere zustimmen."}, {"p": "Bei reinen Fragen des Ablaufs, etwa zur Tagesordnung, gibt es gar kein Veto. Dort genügen neun beliebige Stimmen."}, {"h": "Wer bekommt die anderen zehn Sitze?"}, {"p": "Die zehn übrigen Sitze werden nach Weltgegenden verteilt. Drei gehen an Afrika, je zwei an Asien, an Lateinamerika und an die Gruppe der westlichen Staaten, zu der auch die Schweiz gehört. Einer ist für Osteuropa reserviert. Gewählt wird immer nur für zwei Jahre. Alle Länder dürfen abstimmen, denn zuständig ist die Generalversammlung."}, {"h": "Der Streit um eine Reform"}, {"p": "Viele Länder finden diese Ordnung veraltet. Sie zeige noch immer, wer 1945 mächtig war, und nicht, wie die Welt heute aussieht. Kein Land aus Afrika und keines aus Lateinamerika sitzt dauerhaft am Tisch. Deutschland zum Beispiel wünscht sich eine Reform und langfristig einen gemeinsamen Sitz für die Europäische Union."}, {"p": "Über Reformen wird seit Jahrzehnten geredet. Doch jede Änderung an den Grundregeln braucht auch die Zustimmung der fünf ständigen Mitglieder. Sie müssten also freiwillig Macht abgeben oder teilen. Das Veto schützt damit am Ende vor allem eines: sich selbst."}], "sources": [{"t": "Der Sicherheitsrat der Vereinten Nationen", "s": "Bundeszentrale für politische Bildung", "u": "https://www.bpb.de/themen/internationale-organisationen/vereinte-nationen/48583/sicherheitsrat-der-vereinten-nationen/"}, {"t": "Fragen und Antworten: Vereinte Nationen", "s": "Bundeszentrale für politische Bildung", "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/571997/faq-vereinte-nationen/"}]},
+"words":[
+{"w": "Sanktionen", "e": "Strafmassnahmen gegen ein Land, zum Beispiel ein Verbot, mit ihm Handel zu treiben."},
+{"w": "Friedenstruppen", "e": "Soldaten aus verschiedenen Ländern, die im Auftrag der UNO einen Waffenstillstand überwachen."},
+{"w": "Generalversammlung", "e": "Das Parlament der UNO: Jedes der 193 Länder hat dort genau eine Stimme."}],
 "more":{"t": "Fragen und Antworten: die Vereinten Nationen", "s": "Bundeszentrale für politische Bildung", "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/571997/faq-vereinte-nationen/"},
 "sources":[
 {"t": "FAQ: Vereinte Nationen", "s": "Bundeszentrale für politische Bildung", "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/571997/faq-vereinte-nationen/"},
@@ -501,18 +637,24 @@
 {"t": "The Veto", "s": "Security Council Report", "u": "https://securitycouncilreport.org/un-security-council-working-methods/the-veto.php"},
 {"t": "UNO-Vollversammlung: Resolution gegen Vetogebrauch", "s": "ORF", "u": "https://orf.at/stories/3262088/"},
 {"t": "Die Schweiz und der UNO-Sicherheitsrat", "s": "Eidgenössisches Departement für auswärtige Angelegenheiten", "u": "https://www.eda.admin.ch/de/fragen-und-antworten-die-schweiz-und-der-uno-sicherheitsrat"}],
+"rel":[
+"neutralitaet",
+"maerket"],
+"place":{"n": "San Francisco", "lat": 37.77, "lon": -122.42},
+"year":1945,
 "aussprache":{"Tom Connally": "Tomm Konneli", "Charta": "Karta"},
 "talk":"Wäre die Welt ohne Veto friedlicher, oder würden die Grossmächte dann einfach aus der UNO austreten?",
 "quiz":[
 {"q": "Welche Länder haben im UNO-Sicherheitsrat ein Veto?", "a": ["USA, Russland, China, Grossbritannien, Frankreich", "USA, Russland, China, Indien, Deutschland", "Alle 15 Mitglieder des Rates"], "r": 0, "e": "Sie galten 1945 als Sieger des Zweiten Weltkriegs."},
 {"q": "Warum lässt sich das Veto in der UNO kaum abschaffen?", "a": ["Es steht in keinem Vertrag", "Die Schweiz ist dagegen", "Die fünf müssten selbst zustimmen"], "r": 2, "e": "Eine Reform braucht die Zustimmung aller fünf ständigen Mitglieder."},
-{"q": "Was passiert seit 2022 nach jedem Veto im Sicherheitsrat?", "a": ["Das Land verliert seinen Sitz", "Das Land muss sich vor der UNO erklären", "Die Abstimmung wird wiederholt"], "r": 1, "e": "Die Generalversammlung trifft sich innerhalb von zehn Tagen. Die Idee kam aus Liechtenstein."}]},
+{"q": "Was passiert seit 2022 nach jedem Veto im Sicherheitsrat?", "a": ["Das Land verliert seinen Sitz", "Das Land muss sich vor der UNO erklären", "Die Abstimmung wird wiederholt"], "r": 1, "e": "Die Generalversammlung trifft sich innerhalb von zehn Tagen. Die Idee kam aus Liechtenstein."}],
+"audio":{"src": "audio/veto.m4a", "dur": 152.8, "t": [0.25, 3.95, 8.92, 22.85, 24.87, 48.39, 50.19, 77.77, 79.7, 111.57, 113.23, 144.47]}},
 
 {"id":"zucker",
 "date":"2026-12-13",
 "topic":"essen",
-"title":"Macht Zucker Kinder wirklich zappelig?",
-"short":"Nein. In 23 Versuchen fand man keinen Unterschied, nur die Eltern glaubten einen zu sehen.",
+"title":"Warum halten wir Zucker für schuld, wenn Kinder zappeln?",
+"short":"Weil wir es erwarten. In 23 Versuchen fand man keinen Unterschied.",
 "images":[
 {"src": "art/zucker-1.webp", "alt": "Lutscher und Bonbons", "cap": "Süss, bunt und zu Unrecht verdächtigt, zumindest was das Zappeln betrifft."},
 {"src": "art/zucker-2.webp", "alt": "Zwei gleiche Gläser mit einem Fragezeichen", "cap": "Zucker oder Süssstoff? In den Versuchen wusste das niemand, weder die Kinder noch die Eltern."},
@@ -530,12 +672,21 @@
 {"h": "Woher die Idee kommt"},
 {"p": "Der Verdacht ist alt. Schon 1947 brachte ein Arzt Zucker mit unruhigen Kindern in Verbindung, und in den Siebzigerjahren tauchte die Idee mit neuen Begründungen wieder auf.[2] Bewiesen wurde sie nie. Gehalten hat sie sich trotzdem, weil jede wilde Geburtstagsparty sie scheinbar bestätigt."}],
 "tell":"Mütter, denen man sagte, ihr Kind habe Zucker bekommen, fanden es zappeliger, obwohl gar kein Zucker im Spiel war.",
+"deep":{"body": [{"h": "Wo sich der Zucker versteckt"}, {"p": "Wer Zucker sparen will, denkt an Schokolade und Kuchen. Viel davon steckt aber in Dingen, die man kaum als Süssigkeit sieht: in Joghurt, in Müesli, in Süssgetränken und in Milchmischgetränken. Genau dort setzt der Bund an, und zwar ohne Verbot."}, {"h": "Ein Versprechen in Mailand"}, {"p": "Am 4. August 2015 unterschrieben zehn Firmen in Mailand eine Erklärung. Sie versprachen, den Zucker in Joghurt und Frühstücksflocken Schritt für Schritt zu senken. Freiwillig, aber mit Zahlen, die man überprüfen kann. 2017 und 2023 kamen weitere Firmen dazu, auch Getränke und Quark wurden aufgenommen. Im August 2025 sassen 21 Firmen am Tisch."}, {"h": "Hat es etwas gebracht?"}, {"p": "Ja, vor allem bei den Frühstücksflocken. Der Zuckergehalt sank dort um fast 40 Prozent. Bei Joghurt, Süssgetränken und Milchmischgetränken waren es rund 13 bis 14 Prozent, bei Quark 10. Bis Ende 2028 soll es weiter nach unten gehen: bei Joghurt um 5 Prozent, bei den anderen um 10."}, {"p": "Gesenkt wird bewusst in kleinen Schritten. So kann sich der Geschmack daran gewöhnen, und die Kunden greifen nicht einfach zur süsseren Konkurrenz."}, {"h": "Was 50 Gramm bedeuten"}, {"p": "Die Empfehlung der Weltgesundheitsorganisation lautet genau genommen: höchstens 10 Prozent der täglichen Energie aus Zucker. Bei 2000 Kalorien am Tag sind das etwa 50 Gramm. Wer sehr viel Sport macht und mehr isst, darf also auch etwas mehr. Am einfachsten spart man bei den Getränken, denn dort steckt fast 40 Prozent des zugesetzten Zuckers. Wasser statt Eistee macht mehr aus als der Verzicht auf das Dessert am Sonntag."}], "sources": [{"t": "Zuckerreduktion", "s": "Bundesamt für Lebensmittelsicherheit und Veterinärwesen", "u": "https://www.blv.admin.ch/de/zuckerreduktion"}]},
+"words":[
+{"w": "Süssstoff", "e": "Ein Stoff, der süss schmeckt, aber kaum oder keine Kalorien liefert."},
+{"w": "Karies", "e": "Löcher in den Zähnen. Bakterien im Mund wandeln Zucker in Säure um, und diese greift den Zahn an."},
+{"w": "Diabetes", "e": "Eine Krankheit, bei der zu viel Zucker im Blut bleibt, weil der Körper ihn nicht richtig verarbeiten kann."}],
 "more":{"t": "Zuckerreduktion", "s": "Bundesamt für Lebensmittelsicherheit und Veterinärwesen", "u": "https://www.blv.admin.ch/de/zuckerreduktion"},
 "sources":[
 {"t": "The effect of sugar on behavior or cognition in children", "s": "JAMA, 1995", "u": "https://pubmed.ncbi.nlm.nih.gov/7474248/"},
 {"t": "Does sugar make children hyperactive?", "s": "Medical News Today", "u": "https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive?c=307778274448"},
 {"t": "Effects of Sugar Consumption on Human Behavior and Performance", "s": "The Psychological Record, 2013", "u": "https://link.springer.com/article/10.11133/j.tpr.2013.63.3.008"},
 {"t": "Zuckerreduktion", "s": "Bundesamt für Lebensmittelsicherheit und Veterinärwesen", "u": "https://www.blv.admin.ch/de/zuckerreduktion"}],
+"rel":[
+"zuschauer",
+"antibiotika"],
+"year":1995,
 "aussprache":{},
 "talk":"Braucht es eine Steuer auf Süssgetränke, oder ist das Sache jedes Einzelnen?",
 "quiz":[
@@ -565,11 +716,22 @@
 {"h": "Eine Formel für alle Jahre"},
 {"p": "Heute muss niemand mehr den Mond beobachten. Der Mathematiker Carl Friedrich Gauss veröffentlichte im Jahr 1800 eine Formel, mit der man Ostern für jedes beliebige Jahr ausrechnen kann.[2] Steht Ostern fest, folgt der Rest von selbst: Auffahrt feiern wir 39 Tage nach dem Ostersonntag, Pfingsten 49 Tage danach. So bestimmt ein Vollmond bis heute, wann du ein langes Wochenende hast."}],
 "tell":"2019 hätten wir nach dem Stand von Sonne und Mond eigentlich vier Wochen früher Ostern feiern müssen.",
+"deep":{"body": [{"h": "Könnte man Ostern nicht einfach festlegen?"}, {"p": "Die Idee gibt es seit langem. Grossbritannien hat dafür sogar ein Gesetz. Seit 1928 liegt es bereit: Ostern soll am Sonntag nach dem zweiten Samstag im April gefeiert werden. In Kraft gesetzt wurde es nie, bis heute nicht."}, {"p": "Auch die katholische Kirche war nicht abgeneigt. 1963 erklärte das Zweite Vatikanische Konzil, ein fester Sonntag sei möglich. Es stellte aber eine Bedingung: Die anderen Kirchen müssten mitmachen."}, {"h": "Der Vorschlag von Aleppo"}, {"p": "1997 trafen sich Vertreter vieler Kirchen in der syrischen Stadt Aleppo. Sie schlugen einen Mittelweg vor. Die alte Regel sollte bleiben, aber künftig sollte der echte Himmel zählen statt der Tabellen: der wirkliche Vollmond und der wirkliche Frühlingsanfang, gemessen in Jerusalem. Beginnen wollte man 2001, weil Ostern in jenem Jahr für alle auf denselben Tag fiel."}, {"p": "Daraus wurde nichts. Die orthodoxen Kirchen hätten ihr Datum sofort ändern müssen, während sich im Westen bis 2019 fast nichts geändert hätte. Manche hatten darum den Verdacht, der Westen wolle ihnen seine Rechnung aufdrücken."}, {"h": "Ein Jubiläum ohne Ergebnis"}, {"p": "Neue Hoffnung kam vor 2025 auf, denn da jährte sich das Konzil von Nizäa zum 1700. Mal. Papst Franziskus hatte schon 2015 gesagt, man müsse sich einigen. Auch das Oberhaupt der orthodoxen Kirche in Konstantinopel wünschte sich ein gemeinsames Datum. Eine Einigung gibt es bis heute trotzdem nicht. Es geht eben nicht nur um Astronomie, sondern auch um die Frage, wer nachgibt."}], "sources": [{"t": "Reform of the date of Easter", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Reform_of_the_date_of_Easter"}]},
+"words":[
+{"w": "Auffahrt", "e": "Der Feiertag Christi Himmelfahrt, immer an einem Donnerstag, 39 Tage nach dem Ostersonntag."},
+{"w": "Passahfest", "e": "Das jüdische Fest, das an den Auszug aus Ägypten erinnert."},
+{"w": "Konzil", "e": "Eine grosse Versammlung von Bischöfen, die über Fragen des Glaubens entscheidet."},
+{"w": "julianischen Kalender", "e": "Der Kalender von Julius Cäsar. Er ist ein wenig zu lang und geht heute 13 Tage nach."}],
 "more":{"t": "Die Regeln für den Ostertermin", "s": "SRF Meteo", "u": "https://www.srf.ch/meteo/meteo-stories/vollmond-war-am-palmsonntag-die-regeln-fuer-den-ostertermin"},
 "sources":[
 {"t": "Die Regeln für den Ostertermin", "s": "SRF Meteo", "u": "https://www.srf.ch/meteo/meteo-stories/vollmond-war-am-palmsonntag-die-regeln-fuer-den-ostertermin"},
 {"t": "Warum ist Ostern jedes Jahr zu einer anderen Zeit?", "s": "wissen.de", "u": "https://www.wissen.de/warum-ist-ostern-jedes-jahr-zu-einer-anderen-zeit"},
 {"t": "Ostern: Termin, Konzil und Kalender", "s": "Vatican News", "u": "https://www.vaticannews.va/de/welt/news/2019-03/ostern-termin-kirche-konzil-nicaea-fruehling-kalender-astronomie.html"}],
+"rel":[
+"februar",
+"mond"],
+"place":{"n": "Nizäa", "lat": 40.43, "lon": 29.72},
+"year":325,
 "aussprache":{"Nizäa": "Nizäha", "Carl Friedrich Gauss": "Karl Friedrich Gauss"},
 "talk":"Wäre ein festes Datum für Ostern besser, oder ginge damit etwas verloren?",
 "quiz":[
@@ -599,11 +761,21 @@
 {"h": "Was heisst das für dich?"},
 {"p": "Zu Hause durfte man das Lied immer singen. Bezahlen mussten jene, die damit öffentlich auftraten oder Geld verdienten. Die Geschichte zeigt, wie das Urheberrecht gedacht ist: Es schützt Künstler zu Lebzeiten und ihre Erben noch einige Jahrzehnte. Danach gehört ein Werk allen. Der Fall zeigt aber auch, dass sich ein falscher Anspruch lange halten kann, wenn jeder lieber zahlt, als nachzufragen."}],
 "tell":"Mit Happy Birthday verdiente ein Verlag bis zu 2 Millionen Dollar im Jahr, bis eine Filmemacherin bewies, dass er gar kein Recht daran hatte.",
+"deep":{"body": [{"h": "Die verschwommene Zeile"}, {"p": "Der Prozess nahm kurz vor dem Ende eine Wendung wie im Film. Am 28. Juli 2015, einen Tag vor dem geplanten Entscheid, legten die Anwälte von Jennifer Nelson ein neues Beweisstück vor. Es war ein altes Liederbuch von 1927, in dem das Geburtstagslied abgedruckt war. Der Musikverlag hatte die Unterlagen lange zurückgehalten. Und auf der Kopie war ausgerechnet eine Zeile unter dem Lied verschwommen und nicht lesbar."}, {"h": "Der Fund im älteren Buch"}, {"p": "Die Anwälte suchten nach einer besseren Fassung und fanden eine Ausgabe von 1922. Dort war die Zeile klar zu lesen. Sie besagte nur, dass man das Lied mit freundlicher Genehmigung einer Firma abdrucke. Ein Hinweis auf ein geschütztes Recht fehlte. Nach den damaligen Regeln in den USA konnte ein Lied ohne diesen Hinweis seinen Schutz verlieren, sagten die Anwälte. Der Verlag hielt dagegen, der Abdruck sei vielleicht gar nicht erlaubt gewesen."}, {"p": "Der Richter entschied schliesslich aus einem anderen Grund: Der Verlag konnte nicht beweisen, dass ihm der Text je übertragen worden war."}, {"h": "Wer hat den Text erfunden?"}, {"p": "Die Spur führt weit zurück. Schon 1901 stand der Text in einem Schulbuch, als letzte vier Zeilen eines Gedichts über den Geburtstag eines Buben. Dass man ihn singen soll, stand dort nicht. Text und Melodie gemeinsam finden sich in einem Buch von 1911. Wer die beiden zusammengebracht hat, bleibt offen. Vielleicht war es gar kein einzelner Mensch, sondern viele Kinder auf vielen Festen."}], "sources": [{"t": "Happy Birthday to You", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"}]},
+"words":[
+{"w": "Musikverlag", "e": "Eine Firma, die Lieder verbreitet und das Geld für ihre Nutzung einzieht."},
+{"w": "Dokumentarfilm", "e": "Ein Film, der wirkliche Ereignisse und Menschen zeigt statt einer erfundenen Geschichte."},
+{"w": "Urheberrecht", "e": "Das Recht, das regelt, wer ein Werk wie ein Lied, ein Bild oder einen Text nutzen darf und wer dafür Geld bekommt."}],
 "more":{"t": "Court confirms legal status of Happy Birthday to You (englisch)", "s": "Weltorganisation für geistiges Eigentum", "u": "https://www.wipo.int/web/wipo-magazine/articles/in-the-courts-court-confirms-legal-status-of-happy-birthday-to-you-55581"},
 "sources":[
 {"t": "Happy Birthday to You", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"},
 {"t": "Court confirms legal status of Happy Birthday to You", "s": "Weltorganisation für geistiges Eigentum", "u": "https://www.wipo.int/web/wipo-magazine/articles/in-the-courts-court-confirms-legal-status-of-happy-birthday-to-you-55581"},
 {"t": "Happy Birthday to You settlement", "s": "Fortune", "u": "https://fortune.com/2016/06/27/happy-birthday-to-you/"}],
+"rel":[
+"monalisa",
+"inflation"],
+"place":{"n": "Kentucky", "lat": 38.25, "lon": -85.76},
+"year":1893,
 "aussprache":{"Happy Birthday": "Häppi Börsdei", "Good Morning to All": "Gudd Morning tu Ohl", "Mildred Hill": "Mildred Hill", "Patty Hill": "Pätti Hill", "Kentucky": "Kentakki", "Warner": "Worner", "Hoop Dreams": "Huhp Drihms", "Jennifer Nelson": "Tschennifer Nelson", "USA": "U Ess A"},
 "talk":"Wie lange nach dem Tod sollen die Erben an einem Lied noch verdienen dürfen?",
 "quiz":[
@@ -633,12 +805,20 @@
 {"h": "Sprengkraft im Alltag"},
 {"p": "Dass sich Eis ausdehnt, merkt man auch zu Hause. Gefrorenes Wasser kann Leitungen platzen lassen, und in den Bergen sprengt es ganze Felsstücke ab.[2] Stell also nie eine volle Glasflasche ins Gefrierfach. Die Flasche verliert."}],
 "tell":"Am Grund eines zugefrorenen Sees ist es wärmer als oben: rund 4 Grad. Deshalb überleben dort die Fische.",
+"deep":{"body": [{"h": "Und warum ist Eis eigentlich rutschig?"}, {"p": "In der Schule lernte man lange eine einfache Antwort: Der Druck des Körpers und die Reibung der Schuhe schmelzen das Eis ein wenig, und auf diesem Wasserfilm rutscht man aus. Diese Erklärung ist rund 200 Jahre alt. 2025 kamen Forscher der Universität des Saarlandes zu einem anderen Schluss. In ihren Computersimulationen spielten Druck und Reibung kaum eine Rolle."}, {"h": "Kleine Magnete im Streit"}, {"p": "Man kann sich die Wasserteilchen ein bisschen wie winzige Magnete vorstellen: Eine Seite ist leicht positiv geladen, die andere leicht negativ. Fachleute nennen das einen Dipol. Im Eis sind sie alle ordentlich ausgerichtet. Auch in einer Schuhsohle gibt es solche Dipole. Kommt die Sohle auf das Eis, zerren ihre Dipole an denen der obersten Eisschicht und bringen sie durcheinander. Die Ordnung bricht zusammen, und die Schicht wird flüssig, ohne dass es dafür Wärme braucht."}, {"h": "Skifahren bei minus 40 Grad"}, {"p": "Damit räumen die Forscher auch mit einer zweiten Vorstellung auf. Es hiess, bei weniger als minus 40 Grad könne man nicht mehr Ski fahren, weil sich kein Wasserfilm mehr bilde. Laut der Studie entsteht er auch dann noch. Er wird bei grosser Kälte aber zäher als Honig, und darauf gleitet kein Ski mehr."}, {"p": "Die Erklärung stammt aus Berechnungen am Computer. Ob sie sich in weiteren Versuchen bestätigt, wird sich zeigen. Es ist also gut möglich, dass eine Alltagsfrage, die jedes Kind stellt, erst jetzt richtig beantwortet wird."}], "sources": [{"t": "Dipole machen das Eis rutschig", "s": "Spektrum der Wissenschaft", "u": "https://www.spektrum.de/news/materialphysik-dipole-machen-das-eis-rutschig/2285206"}]},
+"words":[
+{"w": "Gitter", "e": "Eine regelmässige Anordnung, in der jedes Teilchen seinen festen Platz hat, ähnlich wie bei einem Gerüst."},
+{"w": "Gefrierpunkt", "e": "Die Temperatur, bei der eine Flüssigkeit fest wird. Bei Wasser sind das null Grad."},
+{"w": "Sauerstoff", "e": "Das Gas in der Luft, das Menschen und Tiere zum Atmen brauchen. Fische holen es sich aus dem Wasser."}],
 "more":{"t": "Warum überleben Fische unterm Eis?", "s": "Tagesspiegel", "u": "https://www.tagesspiegel.de/gesundheit/warum-uberleben-fische-unterm-eis-1301152.html"},
 "sources":[
 {"t": "Die Anomalie des Wassers", "s": "Wetterdienst.de", "u": "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4513/die-anomalie-des-wassers"},
 {"t": "Anomalie des Wassers", "s": "Lernhelfer Physik", "u": "https://www.lernhelfer.de/schuelerlexikon/physik/artikel/anomalie-des-wassers"},
 {"t": "Warum Wasser von oben nach unten gefriert", "s": "Wetterdienst.de", "u": "https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4769/warum-wasser-von-oben-nach-unten-gefriert-und-eisberge-nicht-untergehen"},
 {"t": "Warum überleben Fische unterm Eis?", "s": "Tagesspiegel", "u": "https://www.tagesspiegel.de/gesundheit/warum-uberleben-fische-unterm-eis-1301152.html"}],
+"rel":[
+"regenwahrscheinlichkeit",
+"mond"],
 "aussprache":{},
 "talk":"Welche andere Eigenschaft von Wasser nehmen wir als selbstverständlich hin, obwohl unser Leben davon abhängt?",
 "quiz":[
@@ -668,11 +848,21 @@
 {"p": "Am 27. November 1895 schrieb er sein Testament. Sein grosses Vermögen sollte in Preise für Wissenschaft, Literatur und Frieden fliessen.[1] Die Verwandten waren wütend, und es dauerte rund fünf Jahre, bis alles geregelt war.[2] 1901 gab es die ersten Preise. Den Friedenspreis bekam auch ein Schweizer: Henry Dunant, der Mitgründer des Roten Kreuzes. Bertha von Suttner erhielt ihn 1905.[2]"},
 {"fig": 2}],
 "tell":"Der erste Friedensnobelpreis ging 1901 auch an einen Schweizer: Henry Dunant, den Mitgründer des Roten Kreuzes.",
+"deep":{"body": [{"h": "Fünf Preise und wer sie vergibt"}, {"p": "Nobel unterschrieb sein Testament in Paris. Darin legte er genau fest, wer entscheiden soll. Physik und Chemie gingen an die schwedische Akademie der Wissenschaften, Medizin an das Karolinska-Institut in Stockholm, Literatur an die Akademie in Stockholm. Den Friedenspreis aber gab er einem anderen Land. Ihn sollen fünf Personen vergeben, die das norwegische Parlament wählt."}, {"h": "Warum ausgerechnet Norwegen?"}, {"p": "Auch das hat Nobel nie erklärt. Schweden und Norwegen hatten damals denselben König, getrennt haben sie sich erst 1905. Vielleicht wollte er die Aufgaben auf beide Länder verteilen. Vielleicht hielt er das Parlament eines kleinen Landes für weniger anfällig für Machtpolitik. Sicher ist nur, dass das norwegische Parlament als erstes die internationale Friedensbewegung unterstützte."}, {"h": "Der sechste Preis, der keiner ist"}, {"p": "94 Prozent seines Vermögens flossen in die Preise, gut 31 Millionen schwedische Kronen. Von Wirtschaft steht im Testament nichts. Den Preis für Ökonomie stiftete erst 1968 die schwedische Nationalbank zu ihrem 300. Geburtstag. Ein Nachkomme von Alfred Nobel verlangte 2001, dass man ihn klar von den anderen fünf unterscheidet. Bis heute wird darüber gestritten, ob er ein echter Nobelpreis ist."}, {"h": "Der Mann hinter dem Namen"}, {"p": "Nobel sprach sechs Sprachen und blieb sein Leben lang unverheiratet. Bertha von Suttner war kurz seine Sekretärin, bevor sie eine der bekanntesten Stimmen der Friedensbewegung wurde. Ihre Freundschaft hielt, obwohl er vom Sprengstoff lebte und sie gegen den Krieg schrieb."}], "sources": [{"t": "Alfred Nobel's will", "s": "The Nobel Prize", "u": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-will"}, {"t": "The Norwegian Nobel Committee", "s": "The Nobel Prize", "u": "https://nobelprize.org/prizes/themes/norwegian-nobel-committee"}, {"t": "Alfred Nobel", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Alfred_Nobel"}]},
+"words":[
+{"w": "Nitroglyzerin", "e": "Eine ölige Flüssigkeit, die schon bei einem Stoss explodieren kann. In winzigen Mengen dient sie auch als Herzmedikament."},
+{"w": "Patente", "e": "Ein Patent gibt einem Erfinder für begrenzte Zeit das alleinige Recht, seine Erfindung zu nutzen."},
+{"w": "Kalten Krieg", "e": "Die Zeit der Feindschaft zwischen den USA und der Sowjetunion nach dem Zweiten Weltkrieg. Beide drohten einander mit Atomwaffen, kämpften aber nie direkt gegeneinander."}],
 "more":{"t": "Alfred Nobel's thoughts about war and peace (englisch)", "s": "Nobelstiftung", "u": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-thoughts-about-war-and-peace/"},
 "sources":[
 {"t": "How dynamite spawned the Nobel Prizes", "s": "McGill University", "u": "https://www.mcgill.ca/oss/article/history/how-dynamite-spawned-nobel-prizes"},
 {"t": "Did a Premature Obituary Inspire the Nobel Prize?", "s": "History", "u": "https://www.history.com/articles/did-a-premature-obituary-inspire-the-nobel-prize"},
 {"t": "Alfred Nobel's thoughts about war and peace", "s": "Nobelstiftung", "u": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-thoughts-about-war-and-peace/"}],
+"rel":[
+"antibiotika",
+"veto"],
+"place":{"n": "Paris", "lat": 48.86, "lon": 2.33},
+"year":1895,
 "aussprache":{"Henry Dunant": "Ongri Dünong", "Dunant": "Dünong", "Ludvig": "Ludwig"},
 "talk":"Ist ein Erfinder mitverantwortlich dafür, was andere mit seiner Erfindung anstellen?",
 "quiz":[
@@ -702,12 +892,22 @@
 {"p": "Brauchst du selbst Hilfe, dann ruf nicht einfach in die Runde. Schau eine Person an und gib ihr einen klaren Auftrag: Sie in der blauen Jacke, rufen Sie die 144 an. Genau so lernt man es im Nothilfekurs.[2] Und wenn du danebenstehst, dann tu so, als wärst du allein da.[3]"},
 {"fig": 2}],
 "tell":"Brauchst du Hilfe, sprich eine einzelne Person direkt an, statt in die Menge zu rufen.",
+"deep":{"body": [{"h": "Rauch im Wartezimmer"}, {"p": "Dieselben beiden Forscher, John Darley und Bibb Latané, liessen 1968 Studenten in einem Raum einen Fragebogen ausfüllen. Nach einer Weile drang Rauch durch ein Lüftungsgitter. Von jenen, die allein sassen, meldeten es drei Viertel, die Hälfte davon innerhalb von zwei Minuten."}, {"p": "Dann setzte man je eine Versuchsperson zu zwei Eingeweihten, die den Rauch einfach ignorierten. Jetzt meldeten ihn nur noch 10 Prozent. Die anderen blieben sitzen und redeten sich ein, es sei Dampf. In diesem Versuch ging es nicht darum, einem anderen zu helfen. Die Leute übersahen sogar eine Gefahr für sich selbst, nur weil die anderen ruhig blieben."}, {"h": "Fünf Hürden bis zur Hilfe"}, {"p": "Aus solchen Versuchen leiteten die Forscher fünf Schritte ab. Man muss etwas bemerken. Man muss es als Notfall erkennen. Man muss sich zuständig fühlen. Man muss wissen, was zu tun ist. Und dann muss man es wirklich tun. Scheitert ein einziger Schritt, bleibt die Hilfe aus. Oft kommt noch die Angst dazu, sich vor allen zu blamieren."}, {"h": "Wie stark ist der Effekt?"}, {"p": "Eine grosse Auswertung aus dem Jahr 2011 kam zum Schluss, dass es den Effekt gibt, dass er aber eher klein bis mittel ist. Am stärksten wirkt er, wenn eine Lage unklar ist. Ist sie eindeutig, hilft das Wegschauen der anderen kaum als Ausrede. Darum lohnt es sich, laut auszusprechen, was los ist: Das ist ein Notfall. Damit nimmst du allen anderen gleich die ersten beiden Hürden ab."}], "sources": [{"t": "Bystander Effect", "s": "Simply Psychology", "u": "https://www.simplypsychology.org/bystander-effect.html"}]},
+"words":[
+{"w": "Augenzeugen", "e": "Menschen, die ein Ereignis mit eigenen Augen gesehen haben."},
+{"w": "Gegensprechanlage", "e": "Ein Gerät, mit dem man von Raum zu Raum miteinander reden kann, ohne sich zu sehen."},
+{"w": "Nothilfekurs", "e": "Ein Kurs in Erster Hilfe. In der Schweiz ist er Pflicht, bevor man den Lernfahrausweis bekommt."}],
 "more":{"t": "Will someone help? Revisiting the bystander effect (englisch)", "s": "Australian Psychological Society", "u": "https://psychology.org.au/for-members/publications/inpsych/2019/august/will-someone-help-revisiting-the-bystander-effect"},
 "sources":[
 {"t": "The bystander effect started with a lie", "s": "McGill University", "u": "https://www.mcgill.ca/oss/article/critical-thinking-history/bystander-effect-started-lie"},
 {"t": "Bystander Effect In Psychology", "s": "Simply Psychology", "u": "https://www.simplypsychology.org/bystander-effect.html"},
 {"t": "Bystander Effect", "s": "Psychology Today", "u": "https://www.psychologytoday.com/au/basics/bystander-effect"},
 {"t": "Would I be helped? Cross-national CCTV footage", "s": "American Psychologist, Philpot und andere, 2020", "u": "https://gwern.net/doc/crime/2020-philpot.pdf"}],
+"rel":[
+"zucker",
+"halluzination"],
+"place":{"n": "New York", "lat": 40.71, "lon": -73.95},
+"year":1964,
 "aussprache":{"Kitty Genovese": "Kitti Dschenowihs", "Lancaster": "Länkäster", "New York": "Nju Jork", "144": "eins vier vier"},
 "talk":"Hast du schon einmal gezögert zu helfen, weil andere dabei waren, und was hätte dir geholfen?",
 "quiz":[
