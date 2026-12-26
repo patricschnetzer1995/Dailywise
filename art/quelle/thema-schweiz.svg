@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="schweiz">
+<ellipse cx="690" cy="215" rx="58" ry="58" fill="#cfa863" filter="url(#klein)" opacity="0.9"/>
+<g filter="url(#gross)"><path d="M90,640 L300,360 Q320,340 340,362 L560,640Z" fill="#a5c3d1"/></g>
+<g filter="url(#gross)"><path d="M250,640 L505,170 Q540,122 566,186 L620,330 L820,640Z" fill="#5b879b"/><path d="M505,170 Q540,122 566,186 L620,330 L588,372 L560,330 L520,392 L486,340 L440,392 L415,336Z" fill="#fffdf8"/></g>
+<g filter="url(#gross)"><path d="M60,640 Q260,560 500,610 T940,600 L940,690 Q940,720 910,720 L90,720 Q60,720 60,690Z" fill="#afbea2"/></g>
+<g filter="url(#klein)"><path d="M235,440 L274.1,543.5 L253.4,536.6 L285.6,612.5 L184.4,612.5 L216.6,536.6 L195.9,543.5Z" fill="#506752"/><rect x="226.95" y="610.2" width="16.099999999999998" height="27.599999999999998" rx="2" fill="#5f4837"/><path d="M310,500 L338.9,576.5 L323.6,571.4 L347.4,627.5 L272.6,627.5 L296.4,571.4 L281.1,576.5Z" fill="#7f9775"/><rect x="304.05" y="625.8" width="11.9" height="20.4" rx="2" fill="#5f4837"/><path d="M170,520 L195.5,587.5 L182.0,583.0 L203.0,632.5 L137.0,632.5 L158.0,583.0 L144.5,587.5Z" fill="#7f9775"/><rect x="164.75" y="631.0" width="10.5" height="18.0" rx="2" fill="#5f4837"/></g>
+<g filter="url(#klein)"><rect x="610" y="560" width="150" height="92" rx="6" fill="#95745a"/><path d="M585,572 L685,496 L785,572 L772,584 L685,520 L598,584Z" fill="#a3604a"/><rect x="668" y="602" width="34" height="50" rx="4" fill="#5f4837"/><rect x="628" y="590" width="26" height="24" rx="3" fill="#eadfca"/><rect x="716" y="590" width="26" height="24" rx="3" fill="#eadfca"/></g>
+</svg>

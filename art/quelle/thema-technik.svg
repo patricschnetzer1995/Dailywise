@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="technik">
+<ellipse cx="500" cy="730" rx="110" ry="24" fill="#5f4837" opacity="0.22" filter="url(#weich)"/>
+<g ><path d="M500,70 L500,30 M270,170 L242,142 M730,170 L758,142 M190,370 L150,370 M810,370 L850,370" fill="none" stroke="#cfa863" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#gross)"><path d="M500,140 Q690,146 694,340 Q690,430 624,494 Q592,530 588,570 L412,570 Q408,530 376,494 Q310,430 306,340 Q310,146 500,140Z" fill="#f6f1e7"/></g>
+<path d="M468,566 L440,380 M532,566 L560,380" fill="none" stroke="#777a7d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,380 Q460,320 480,380 T520,380 T560,380" fill="none" stroke="#cfa863" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#gross)"><rect x="410" y="566" width="180" height="36" rx="14" fill="#bcb6aa"/><rect x="418" y="606" width="164" height="30" rx="14" fill="#777a7d"/><rect x="428" y="640" width="144" height="30" rx="14" fill="#bcb6aa"/><path d="M446,674 L554,674 L530,712 L470,712Z" fill="#24384d"/></g>
+</svg>

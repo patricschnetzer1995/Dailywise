@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="persoenlichkeiten">
+<g filter="url(#gross)"><ellipse cx="500" cy="410" rx="236" ry="296" fill="#cfa863"/></g>
+<g filter="url(#klein)"><ellipse cx="500" cy="410" rx="204" ry="262" fill="#5b879b"/></g>
+<clipPath id="a"><ellipse cx="500" cy="410" rx="204" ry="262" fill="#fffdf8"/></clipPath>
+<g clip-path="url(#a)"><g filter="url(#gross)"><path d="M270,700 Q290,560 430,540 L570,540 Q710,560 730,700Z" fill="#24384d"/></g><g filter="url(#klein)"><path d="M452,470 L548,470 L556,566 Q500,610 444,566Z" fill="#e2c3a5"/></g><g filter="url(#klein)"><path d="M420,556 L500,612 L580,556 L604,590 L540,668 L500,626 L460,668 L396,590Z" fill="#fffdf8"/></g><g filter="url(#gross)"><path d="M414,330 Q414,236 500,236 Q586,236 586,330 L584,400 Q576,500 500,510 Q424,500 416,400Z" fill="#e2c3a5"/></g><g filter="url(#klein)"><path d="M404,410 Q372,240 462,208 Q560,170 602,250 Q624,310 598,412 Q590,350 566,320 Q500,330 452,296 Q420,330 404,410Z" fill="#5f4837"/></g></g>
+<g filter="url(#klein)"><rect x="482" y="92" width="36" height="40" rx="10" fill="#cfa863"/><path d="M500,60 a18,18 0 1 0 .1,0" fill="none" stroke="#cfa863" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

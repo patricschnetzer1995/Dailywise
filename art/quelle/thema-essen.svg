@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="essen">
+<ellipse cx="500" cy="692" rx="310" ry="24" fill="#5f4837" opacity="0.22" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M400,210 Q410,150 460,130" fill="none" stroke="#5f4837" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M412,190 Q470,120 560,170 Q500,230 412,190Z" fill="#7f9775"/></g>
+<g filter="url(#gross)"><path d="M400,200 Q470,206 474,300 Q480,370 540,440 Q590,540 530,630 Q470,690 390,686 Q290,690 236,620 Q190,530 260,430 Q316,360 322,290 Q330,200 400,200Z" fill="#cfa863"/></g>
+<g filter="url(#gross)"><ellipse cx="690" cy="560" rx="132" ry="132" fill="#cfa863"/><ellipse cx="690" cy="560" rx="114" ry="114" fill="#f6f1e7"/></g>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(0)"/>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(45)"/>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(90)"/>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(135)"/>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(180)"/>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(225)"/>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(270)"/>
+<path d="M0,-12 L-32,-86 Q0,-108 32,-86Z" fill="#cfa863" opacity="0.75" stroke="#cfa863" stroke-width="8" stroke-linejoin="round" transform="translate(690,560) rotate(315)"/>
+</svg>

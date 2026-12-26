@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="koerper">
+<ellipse cx="470" cy="690" rx="170" ry="24" fill="#5f4837" opacity="0.22" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M470,660 Q250,520 250,360 Q250,240 360,236 Q440,236 470,310 Q500,236 580,236 Q690,240 690,360 Q690,520 470,660Z" fill="#c78468"/></g>
+<path d="M300,430 L390,430 L425,360 L470,510 L510,400 L530,430 L640,430" fill="none" stroke="#fffdf8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#gross)"><path d="M600,120 Q560,300 660,320 Q760,300 730,120" fill="none" stroke="#24384d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M660,320 Q664,440 740,470 Q820,500 800,590" fill="none" stroke="#24384d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M600,120 L624,104 M730,120 L706,104" fill="none" stroke="#777a7d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#klein)"><ellipse cx="796" cy="620" rx="52" ry="52" fill="#bcb6aa"/><ellipse cx="796" cy="620" rx="32" ry="32" fill="#fffdf8"/></g>
+</svg>
