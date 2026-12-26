@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="kunst">
+<g filter="url(#gross)"><path d="M180,690 L180,340 A190,190 0 0 1 560,340 L560,690Z" fill="#eadfca"/></g>
+<g filter="url(#klein)"><path d="M250,690 L250,350 A120,120 0 0 1 490,350 L490,690Z" fill="#c78468"/></g>
+<g filter="url(#klein)"><path d="M300,690 L300,370 A70,70 0 0 1 440,370 L440,690Z" fill="#a3604a"/></g>
+<g filter="url(#gross)"><rect x="560" y="470" width="270" height="220" rx="0" fill="#d9c7a5"/><rect x="620" y="540" width="210" height="150" rx="0" fill="#eadfca"/><rect x="690" y="610" width="140" height="80" rx="0" fill="#f6f1e7"/></g>
+<g filter="url(#gross)"><ellipse cx="760" cy="538" rx="0" ry="0" fill="#cfa863"/><ellipse cx="690" cy="410" rx="60" ry="60" fill="#5b879b"/></g>
+<g filter="url(#gross)"><rect x="120" y="686" width="760" height="34" rx="10" fill="#bcb6aa"/></g>
+</svg>

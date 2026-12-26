@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="natur">
+<g filter="url(#gross)"><path d="M120,610 Q360,560 560,590 T890,540" fill="none" stroke="#95745a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/><path d="M700,574 Q760,500 830,470" fill="none" stroke="#95745a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#klein)"><path d="M0,0 Q40,-70 0,-140 Q-40,-70 0,0Z" fill="#7f9775" transform="translate(830,472) rotate(40)"/><path d="M0,0 Q40,-70 0,-140 Q-40,-70 0,0Z" fill="#afbea2" transform="translate(790,494) rotate(-30)"/><path d="M0,0 Q40,-70 0,-140 Q-40,-70 0,0Z" fill="#506752" transform="translate(850,545) rotate(80)"/><path d="M0,0 Q40,-70 0,-140 Q-40,-70 0,0Z" fill="#7f9775" transform="translate(210,592) rotate(-40)"/><path d="M0,0 Q40,-70 0,-140 Q-40,-70 0,0Z" fill="#afbea2" transform="translate(170,602) rotate(-95)"/><path d="M0,0 Q40,-70 0,-140 Q-40,-70 0,0Z" fill="#506752" transform="translate(250,588) rotate(20)"/></g>
+<g filter="url(#klein)"><path d="M452,540 L448,592 M500,545 L502,592" fill="none" stroke="#5f4837" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g filter="url(#gross)"><path d="M610,470 L800,590 L770,610 L560,520Z" fill="#24384d"/></g>
+<g filter="url(#gross)"><path d="M300,330 Q296,226 396,216 Q470,212 500,280 Q640,330 640,470 Q600,560 470,556 Q320,540 300,330Z" fill="#5b879b"/><path d="M302,340 Q300,300 330,300 Q410,330 470,420 Q520,520 470,556 Q320,540 302,340Z" fill="#c78468"/></g>
+<g filter="url(#klein)"><path d="M470,350 Q610,350 660,520 Q560,520 500,470 Q456,420 470,350Z" fill="#28527a"/></g>
+<g filter="url(#klein)"><path d="M306,286 L246,306 L306,326Z" fill="#cfa863"/></g>
+<ellipse cx="372" cy="280" rx="14" ry="14" fill="#2f3133"/>
+<ellipse cx="368" cy="275" rx="4" ry="4" fill="#fffdf8"/>
+</svg>

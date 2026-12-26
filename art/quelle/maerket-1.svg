@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="geografie">
+<ellipse cx="730" cy="220" rx="62" ry="62" fill="#f6f1e7" filter="url(#klein)"/>
+<g filter="url(#klein)"><path d="M150,250 q30,-46 70,-20 q40,-44 82,0 q46,-10 46,34 L140,264 Q124,256 150,250Z" fill="#fffdf8"/></g>
+<g filter="url(#gross)"><path d="M170,600 Q210,556 300,566 Q360,540 440,556 Q560,540 640,560 Q740,556 830,604 Q850,650 800,670 L200,670 Q150,650 170,600Z" fill="#bcb6aa"/></g>
+<g filter="url(#gross)"><path d="M452,560 L466,300 L534,300 L548,560Z" fill="#f6f1e7"/><path d="M463,350 L537,350 L540,402 L460,402Z" fill="#c78468"/><path d="M457,454 L543,454 L546,506 L454,506Z" fill="#c78468"/></g><g filter="url(#klein)"><rect x="448" y="282" width="104" height="22" rx="6" fill="#24384d"/><rect x="470" y="226" width="60" height="58" rx="4" fill="#cfa863"/><path d="M490,226 L490,284 M510,226 L510,284" fill="none" stroke="#24384d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M460,230 Q500,160 540,230Z" fill="#a3604a"/><ellipse cx="500" cy="184" rx="9" ry="9" fill="#cfa863"/></g>
+<g filter="url(#klein)"><rect x="560" y="480" width="130" height="86" rx="4" fill="#f6f1e7"/><path d="M548,484 L574,436 L676,436 L702,484Z" fill="#a3604a"/><rect x="582" y="506" width="20" height="28" rx="3" fill="#24384d"/><rect x="616" y="506" width="20" height="28" rx="3" fill="#24384d"/><rect x="650" y="506" width="20" height="28" rx="3" fill="#24384d"/><rect x="400" y="520" width="60" height="44" rx="4" fill="#d9c7a5"/></g>
+<g filter="url(#gross)"><path d="M0,640 q62.5,-16 125,0 t125,0 q62.5,-16 125,0 t125,0 q62.5,-16 125,0 t125,0 q62.5,-16 125,0 t125,0 q62.5,-16 125,0 t125,0 L1100,800 L0,800Z" fill="#a5c3d1"/></g>
+<g filter="url(#gross)"><path d="M-60,690 q62.5,-18 125,0 t125,0 q62.5,-18 125,0 t125,0 q62.5,-18 125,0 t125,0 q62.5,-18 125,0 t125,0 q62.5,-18 125,0 t125,0 L1100,800 L-60,800Z" fill="#5b879b" opacity="0.85"/></g>
+</svg>

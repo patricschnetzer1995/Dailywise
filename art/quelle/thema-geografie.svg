@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="geografie">
+<ellipse cx="500" cy="722" rx="170" ry="24" fill="#5f4837" opacity="0.22" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M640,150 A262,262 0 1 1 330,560" fill="none" stroke="#95745a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><rect x="484" y="618" width="32" height="70" rx="6" fill="#95745a"/><rect x="390" y="680" width="220" height="34" rx="17" fill="#5f4837"/></g>
+<clipPath id="a"><ellipse cx="500" cy="372" rx="208" ry="208" fill="#fffdf8"/></clipPath>
+<g filter="url(#gross)"><ellipse cx="500" cy="372" rx="208" ry="208" fill="#a5c3d1"/><g clip-path="url(#a)" transform="rotate(-14 500 372)"><path d="M396,250 Q440,205 500,226 Q520,262 486,286 Q470,330 424,322 Q380,300 396,250Z M360,360 Q420,352 446,394 Q452,450 416,500 Q392,520 384,470 Q340,420 360,360Z M560,240 Q640,240 676,300 Q690,372 640,372 Q616,344 584,352 Q532,330 560,240Z M560,386 Q622,372 640,420 Q626,500 584,520 Q548,480 560,386Z" fill="#7f9775"/><path d="M292,372 Q500,440 708,372 M330,262 Q500,310 670,262 M500,164 Q400,372 500,580 M500,164 Q600,372 500,580" fill="none" stroke="#fffdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/></g></g>
+<g filter="url(#klein)"><ellipse cx="601" cy="165" rx="16" ry="16" fill="#cfa863"/><ellipse cx="399" cy="579" rx="16" ry="16" fill="#cfa863"/></g>
+</svg>
