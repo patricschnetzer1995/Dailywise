@@ -2,8 +2,8 @@
 """Nimmt Artikel mit einer Frauenstimme auf und trägt die Aufnahme in articles.json ein.
 
 Vorbereitung:  python3 -m venv /tmp/stimme && /tmp/stimme/bin/pip -q install qwen-tts num2words espeakng-loader phonemizer-fork faster-whisper
-Aufruf:        /tmp/stimme/bin/python tools/stimme.py [--neu] [--nur-artikel | --nur-tiefer] [id ...]
-Jeder Artikel bekommt zwei Aufnahmen: Text und Vertiefung. Ohne id wird alles vertont, was noch keine Aufnahme hat, mit --neu auch schon vertonte.
+Aufruf:        /tmp/stimme/bin/python tools/stimme.py [--neu] [--nur-artikel | --nur-tiefer | --nur-kurz] [id ...]
+Jeder Artikel bekommt drei Aufnahmen: Text, Vertiefung und Kurzfassung. Ohne id wird alles vertont, was noch keine Aufnahme hat, mit --neu auch schon vertonte.
 
 Die Stimme kommt aus tools/stimme.wav (Patrics Wahl vom 26.12.2026), gesprochen wird mit Qwen3-TTS. Jedes Stück Text wird aufgenommen,
 abgehört und wiederholt, bis Aussprache, Satzmelodie und Tempo stimmen, höchstens viermal. Die beste Fassung zählt.
@@ -66,6 +66,11 @@ def vertiefung(a):
     return [(b["h"], .5) if "h" in b else (b["p"], .65) for b in a["deep"]["body"]]
 
 
+def kurzfassung(a):
+    """Titel und die 30 Sekunden."""
+    return [(a["title"], .7), (a["kurz"]["p"], .4)]
+
+
 def saetze(s):
     return re.split(r"(?<=[.!?:])\s+(?=[A-ZÄÖÜ])", s)
 
@@ -117,9 +122,10 @@ def main():
     pfad = ROOT / "articles.json"
     A = json.loads(pfad.read_text())
     if fehlt := set(ids) - {a["id"] for a in A}: sys.exit(f"Unbekannte id: {fehlt}")
-    # Pro Artikel zwei Aufnahmen: der Artikel selbst und die Vertiefung
-    alle = [(a, a, abschnitte, f"audio/{a['id']}.m4a") for a in A] + [(a, a["deep"], vertiefung, f"audio/{a['id']}-tiefer.m4a") for a in A if "deep" in a]
-    tun = [x for x in alle if (x[0]["id"] in ids or not ids) and (neu or not (ROOT / x[1].get("audio", {}).get("src", "-")).is_file()) and ("--nur-artikel" not in arg or x[0] is x[1]) and ("--nur-tiefer" not in arg or x[0] is not x[1])]
+    # Pro Artikel drei Aufnahmen: der Artikel selbst, die Vertiefung und die Kurzfassung
+    alle = [(art, a, w, t, f"audio/{a['id']}{e}.m4a") for art, feld, t, e in (("artikel", None, abschnitte, ""), ("tiefer", "deep", vertiefung, "-tiefer"), ("kurz", "kurz", kurzfassung, "-kurz")) for a in A if (w := a.get(feld) if feld else a)]
+    nur = [x[6:] for x in arg if x.startswith("--nur-")]
+    tun = [x[1:] for x in alle if (x[1]["id"] in ids or not ids) and (neu or not (ROOT / x[2].get("audio", {}).get("src", "-")).is_file()) and (not nur or x[0] in nur)]
     if not tun: return print("Alle Aufnahmen sind vorhanden.")
     import torch
     from qwen_tts import Qwen3TTSModel
@@ -134,7 +140,8 @@ def main():
 
     def ton(texte, saat):
         torch.manual_seed(saat)
-        W, sr = netz.generate_voice_clone(text=texte, language=["German"] * len(texte), voice_clone_prompt=probe)
+        W, sr = netz.generate_voice_clone(text=texte, language=["German"] * len(texte), voice_clone_prompt=probe,
+                                            max_new_tokens=int(40 + 12.5 * 1.7 * TEMPO * max(map(len, texte))))  # 12,5 Schritte pro Sekunde, sonst redet sie selten endlos weiter
         r = []
         for w in W:
             w = np.asarray(w, np.float32)
@@ -144,35 +151,45 @@ def main():
             k = min(int(.012 * sr), len(w) // 2); w[:k] *= np.linspace(0, 1, k); w[-k:] *= np.linspace(1, 0, k)
             r.append(w)
         return r, sr
-    for a, wohin, teiler, ziel in tun:
-        # Alle Stücke des Artikels sammeln, ähnlich lange zusammen aufnehmen, schwache wiederholen und das beste behalten
-        T = []
-        for nr, (text, pause) in enumerate(teiler(a)):
-            soll, roh = sprechtext(text, a.get("aussprache", {})), sprechtext(text, {})
-            if soll[-1] not in ".!?": soll += "."; roh += "."
-            A1, B1 = stuecke(soll), stuecke(roh)
-            if len(A1) != len(B1): B1 = A1
-            for k, (x, y) in enumerate(zip(A1, B1)): T.append({"soll": x, "roh": y, "nr": nr, "pause": pause if k == len(A1) - 1 else .42, "note": 1e9})
+    for g in range(0, len(tun), 8):
+        # Alle Stücke mehrerer Aufnahmen sammeln, ähnlich lange zusammen aufnehmen, schwache wiederholen und das beste behalten
+        gruppe, alle_T = [], []
+        for a, wohin, teiler, ziel in tun[g:g + 8]:
+            T = []
+            for nr, (text, pause) in enumerate(teiler(a)):
+                soll, roh = sprechtext(text, a.get("aussprache", {})), sprechtext(text, {})
+                if soll[-1] not in ".!?": soll += "."; roh += "."
+                A1, B1 = stuecke(soll), stuecke(roh)
+                if len(A1) != len(B1): B1 = A1
+                for k, (x, y) in enumerate(zip(A1, B1)): T.append({"soll": x, "roh": y, "nr": nr, "pause": pause if k == len(A1) - 1 else .42, "note": 1e9})
+            gruppe.append((wohin, ziel, T)); alle_T += T
         for v in range(VERSUCHE):
-            offen = sorted((t for t in T if t["note"] > GUT), key=lambda t: len(t["soll"]))
+            offen = sorted((t for t in alle_T if t["note"] > GUT), key=lambda t: len(t["soll"]))
             for i in range(0, len(offen), STAPEL):
                 q = offen[i:i + STAPEL]
                 W, sr = ton([t["roh"] if v % 2 == 0 else t["soll"] for t in q], 1000 * v + i)
                 for t, w in zip(q, W):
                     n, falsch = note(t["soll"], w, sr, ohr)
                     if n < t["note"]: t.update(note=n, w=w, falsch=falsch)
-        teile, zeiten, pos = [np.zeros(int(.25 * sr), np.float32)], [], int(.25 * sr)
-        for t in T:
-            if len(zeiten) == t["nr"]: zeiten.append(round(pos / sr, 2))
-            for x in (t["w"], np.zeros(int(t["pause"] * sr), np.float32)): teile.append(x); pos += len(x)
-        auffaellig = [f"{', '.join(t['falsch'])} in: {t['soll']}" for t in T if t["falsch"]]
-        spur = np.concatenate(teile)
-        with tempfile.NamedTemporaryFile(suffix=".f32") as f:
-            spur.tofile(f.name)
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", f.name, "-af", "loudnorm=I=-17:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "56k", "-movflags", "+faststart", str(ROOT / ziel)], check=True)
-        wohin["audio"] = {"src": ziel, "dur": round(len(spur) / sr, 1), "t": zeiten}
-        print(f"{ziel}: {wohin['audio']['dur']} s, {(ROOT / ziel).stat().st_size // 1024} KB", *("  auffällig: " + x for x in auffaellig), sep="\n", flush=True)
+            print(f"Durchgang {v + 1}: {len(offen)} Stücke", flush=True)
+        for wohin, ziel, T in gruppe:
+            fertig(wohin, ziel, T, sr)
         pfad.write_text(schreiben(A))
+
+
+def fertig(wohin, ziel, T, sr):
+    """Setzt die Stücke mit Pausen zusammen und schreibt die Datei."""
+    teile, zeiten, pos = [np.zeros(int(.25 * sr), np.float32)], [], int(.25 * sr)
+    for t in T:
+        if len(zeiten) == t["nr"]: zeiten.append(round(pos / sr, 2))
+        for x in (t["w"], np.zeros(int(t["pause"] * sr), np.float32)): teile.append(x); pos += len(x)
+    auffaellig = [f"{', '.join(t['falsch'])} in: {t['soll']}" for t in T if t["falsch"]]
+    spur = np.concatenate(teile)
+    with tempfile.NamedTemporaryFile(suffix=".f32") as f:
+        spur.tofile(f.name)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", f.name, "-af", "loudnorm=I=-17:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "56k", "-movflags", "+faststart", str(ROOT / ziel)], check=True)
+    wohin["audio"] = {"src": ziel, "dur": round(len(spur) / sr, 1), "t": zeiten}
+    print(f"{ziel}: {wohin['audio']['dur']} s, {(ROOT / ziel).stat().st_size // 1024} KB", *("  auffällig: " + x for x in auffaellig), sep="\n", flush=True)
 
 
 def schreiben(A):

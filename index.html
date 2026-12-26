@@ -153,8 +153,17 @@ figcaption{font:400 13.5px/1.45 Inter,-apple-system,sans-serif;color:var(--muted
 .jt b{font-size:13.5px;color:var(--acc);font-weight:600}.jt p{font-size:16.5px;line-height:1.45;font-weight:500;margin-top:5px}.jt{display:block;color:inherit;text-decoration:none}
 .wf label{display:block;background:var(--soft);border-radius:16px;padding:13px 16px 11px}.wf label:focus-within{box-shadow:0 0 0 2px var(--acc)}.wf b{display:block;font-size:17px;font-weight:650;letter-spacing:-.01em}.wf textarea{display:block;width:100%;border:0;background:none;padding:0;margin-top:2px;font:inherit;font-size:17px;line-height:1.4;color:var(--ink);outline:0;resize:none}.wf textarea::placeholder{color:var(--muted);opacity:1}.wf .btn{width:100%;margin-top:12px;padding:0 20px}
 .wq{display:flex;align-items:center;gap:14px}.wq b{display:block;font-size:16.5px;font-weight:600;line-height:1.3;letter-spacing:-.012em;overflow-wrap:anywhere}.wq span{display:block;font-size:14px;color:var(--muted);margin-top:3px}.wq i{flex:none;width:22px;height:22px;border-radius:50%;border:2.5px solid var(--line);border-top-color:var(--acc);animation:dreh 1s linear infinite}@keyframes dreh{to{transform:rotate(1turn)}}
+#sh textarea{display:block;width:100%;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font:inherit;font-size:16px;line-height:1.4;padding:13px 16px;outline:0;resize:none}#sh textarea:focus{box-shadow:0 0 0 2px var(--acc)}#sh blockquote{margin:12px 0 14px;padding-left:12px;border-left:3px solid var(--acc);font-size:15px;line-height:1.45;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.vor{display:flex;align-items:center;gap:12px;width:100%;background:var(--card);border-radius:20px;padding:15px 18px;margin-top:10px;box-shadow:var(--sh);font-size:16px;font-weight:550;line-height:1.35;letter-spacing:-.008em}.vor span{flex:1;text-wrap:pretty}.vor svg{width:20px;height:20px;color:var(--acc);flex:none}
+.sheet>.seg{margin-top:20px}.seg.v{display:flex}.seg.v button{flex:1;text-align:center}
+.fm{display:block;margin:26px auto 0;min-height:44px;padding:0 16px;font-size:14px;font-weight:550;color:var(--muted)}
+#mb{position:fixed;left:50%;translate:-50% 0;bottom:max(18px,var(--sb));z-index:9;display:flex;align-items:center;gap:14px;width:min(420px,calc(100% - 32px));background:var(--ink);color:var(--bg);border-radius:20px;padding:8px 8px 8px 18px;font-size:15px;font-weight:550}#mb span{flex:1}#mb button{min-height:44px;padding:0 16px;font-weight:600;color:inherit}
+.meld article :is(p,h1,h2,figure){cursor:pointer}.meld .txt :is(p,h2),.meld .lead{background:color-mix(in srgb,var(--acc) 9%,transparent);border-radius:8px;box-shadow:0 0 0 5px color-mix(in srgb,var(--acc) 9%,transparent)}
+.quiz .qi{width:100%;aspect-ratio:1/.8;border-radius:18px;overflow:hidden;margin:0 0 14px}
+.rh ol{list-style:none;margin:10px 0 0;padding:0}.rh li{border-top:1px solid var(--line)}.rh li:first-child{border:0}.rh li>*{display:flex;gap:14px;width:100%;padding:13px 0;font-size:16px;font-weight:550;line-height:1.35}.rh i{flex:none;font-style:normal;color:var(--muted);width:14px}.rh .zu{color:var(--muted);font-weight:450}.rh small{display:block;font-size:13px;margin-top:2px}.rh .da{color:var(--acc)}
 #sh input{width:100%;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font:inherit;font-size:16px;min-height:50px;padding:0 16px;margin-top:10px;outline:0}#sh input:focus{box-shadow:0 0 0 2px var(--acc)}
 .card .btn.w{width:100%;margin-top:14px;padding:0 20px}.btn.s{background:var(--soft);color:var(--ink)}
+.weg{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 /* Teilen und Bild gross */
 dialog{border:0;padding:0;color:var(--ink);max-width:none;max-height:none}dialog::backdrop{background:rgba(18,16,14,.55)}
 #sh{position:fixed;inset:auto 0 0;margin:0 auto;width:min(480px,100%);background:var(--bg);border-radius:30px 30px 0 0;padding:20px 22px calc(20px + var(--sb));text-align:center}
@@ -222,14 +231,15 @@ const IC={
  ok:ic('<path d="M5 12.500l4.500 4.500L19 7.500"/>'),next:`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5.600v12.800a1 1 0 0 0 1.500.86L16 13.500v4.700a1.200 1.200 0 0 0 2.400 0V5.800a1.200 1.200 0 0 0-2.400 0v4.700L6.500 4.740A1 1 0 0 0 5 5.600z"/></svg>`,
  warum:ic('<path d="M20.500 11.500a8 8 0 0 1-11.700 7.100L4 20l1.400-4.500a8 8 0 1 1 15.100-4z"/><path d="M10.200 9.600a2.300 2.300 0 1 1 3.300 2.100c-.7.3-1 .7-1 1.400"/><circle cx="12.500" cy="15.300" r=".5" fill="currentColor"/>'),
  quiz:ic('<circle cx="12" cy="12" r="8.500"/><path d="M8.300 12.300l2.600 2.600 4.900-5.200"/>'),
+ plus:ic('<path d="M12 5v14M5 12h14"/>'),
  mehr:ic('<path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.600"/><circle cx="8" cy="16" r="2.600"/>')
 };
 const TOP=[["geschichte","Geschichte"],["schweiz","Schweiz"],["politik","Politik und Recht"],["wirtschaft","Wirtschaft und Finanzen"],["geografie","Geografie"],["persoenlichkeiten","Persönlichkeiten"],["natur","Tiere und Pflanzen"],["klima","Klima und Wetter"],["koerper","Gesundheit"],["essen","Ernährung"],["psychologie","Psychologie"],["religion","Religion und Bräuche"],["technik","Technologie"],["ki","Künstliche Intelligenz"],["wissenschaft","Physik und Chemie"],["weltall","Weltraum"],["kunst","Kunst und Architektur"],["musik","Musik und Film"],["sprache","Sprache"],["sport","Sport"]];
 const topic=id=>(TOP.find(t=>t[0]===id)||[id,id])[1];
-const S={wt:"06:30",we:"08:30",fs:"m",sp:"1",th:"auto",mk:[],rd:[],lk:{},wq:[]};
+const S={wt:"06:30",we:"08:30",fs:"m",sp:"1",th:"auto",mk:[],rd:[],lk:{},wq:[],po:{},kz:"g"};
 try{Object.assign(S,JSON.parse(localStorage.getItem("dailywise")||"{}"))}catch(e){}
 for(const k of ["mk","rd","wq"])if(!Array.isArray(S[k]))S[k]=[];
-if(!S.lk||typeof S.lk!=="object"||Array.isArray(S.lk))S.lk={};
+for(const k of ["lk","po"])if(!S[k]||typeof S[k]!=="object"||Array.isArray(S[k]))S[k]={};
 const save=()=>{try{localStorage.setItem("dailywise",JSON.stringify(S))}catch(e){}};
 const FS={s:"16.5px",m:"18px",l:"20.5px"};
 const applyFs=()=>document.documentElement.style.setProperty("--fs",FS[S.fs]||FS.m);applyFs();
@@ -258,29 +268,39 @@ const tpic=id=>`<img class="art" src="art/thema-${esc(id)}.webp" width="1500" he
 /* ---------- Quiz: drei Fragen pro Artikel, später taucht jede einzeln zum Auffrischen wieder auf ---------- */
 const PAUSE=[2,7,21,60],inDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
 const plan=a=>(a.quiz||[]).forEach((_,k)=>{S.lk[a.id+"#"+k]??={s:0,d:inDays(2+k*2)}});
-const ask=x=>{const[id,k]=x.split("#"),a=ALL.find(y=>y.id===id);return a&&isOut(a)&&a.quiz&&a.quiz[k]?{a,q:a.quiz[k]}:null};
+/* Bilderfragen heissen "b|Artikel|Bild|Artikel in der Reihenfolge der Antworten". */
+const qid=x=>x[0]==="b"&&x[1]==="|"?x.split("|")[1]:x.split("#")[0];
+const bildfrage=x=>{const[,id,k,o]=x.split("|"),I=o.split(","),A=I.map(i=>ALL.find(y=>y.id===i)),a=ALL.find(y=>y.id===id);return a&&A.every(Boolean)?{a,q:{q:"Worum geht es hier?",a:A.map(y=>y.title),r:I.indexOf(id),e:a.images[+k].cap||a.short,im:a.images[+k]}}:null};
+const ask=x=>{if(x.startsWith("b|"))return bildfrage(x);const[id,k]=x.split("#"),a=ALL.find(y=>y.id===id);return a&&isOut(a)&&a.quiz&&a.quiz[k]?{a,q:a.quiz[k]}:null};
 const due=()=>{const t=iso(new Date());return Object.keys(S.lk).filter(x=>S.lk[x].d<=t&&ask(x)).sort((x,y)=>S.lk[x].d<S.lk[y].d?-1:1)};
 const QZ={};
 const quizNew=(key,L,t)=>QZ[key]={key,L,t,n:0,sel:-1,res:[]};
 function quizHtml(z){
  const N=z.L.length,solo=z.key==="frisch";
- if(z.n>=N){const g=z.res.filter(Boolean).length;return `<div class="qh"><b>${z.t}</b></div><h3>${solo?(g===N?"Sitzt!":"Gut aufgefrischt."):g===N?"Alles richtig!":g?`${g} von ${N} richtig.`:"Diesmal keine richtig."}</h3>${N>1?`<div class="pts">${z.res.map(x=>`<i class="${x?"g":"b"}"></i>`).join("")}</div>`:""}<p class="why">${solo?"Die nächste Frage kommt an einem anderen Tag.":"Einzelne Fragen tauchen später unter Heute wieder auf, damit es hängen bleibt."}</p>${z.key==="runde"?nochmals(z):""}`}
+ if(z.n>=N){const g=z.res.filter(Boolean).length;return `<div class="qh"><b>${z.t}</b></div><h3>${solo?(g===N?"Sitzt!":"Gut aufgefrischt."):g===N?"Alles richtig!":g?`${g} von ${N} richtig.`:"Diesmal keine richtig."}</h3>${N>1?`<div class="pts">${z.res.map(x=>`<i class="${x?"g":"b"}"></i>`).join("")}</div>`:""}<p class="why">${solo?"Die nächste Frage kommt an einem anderen Tag.":z.L[0]&&z.L[0].startsWith("b|")?"In jeder Runde kommen andere Bilder.":"Einzelne Fragen tauchen später unter Heute wieder auf, damit es hängen bleibt."}</p>${z.key==="runde"?nochmals(z):""}`}
  const{a,q}=ask(z.L[z.n]),done=z.sel>=0;
- return `<div class="qh"><b>${z.t}</b><span>${N>1?`Frage ${z.n+1} von ${N}`:esc(when(a.date))}</span></div><h3>${esc(q.q)}</h3>${q.a.map((x,i)=>`<button class="ans press${done?(i===q.r?" ok":i===z.sel?" no":""):""}" data-ans="${i}"${done?" disabled":""}><span>${esc(x)}</span>${done&&i===q.r?IC.ok:done&&i===z.sel?IC.x:""}</button>`).join("")}${done?`<p class="why"><b>${z.sel===q.r?"Richtig.":"Nicht ganz."}</b> ${esc(q.e)}</p><button class="btn press" data-qn>${z.n+1<N?"Nächste Frage":"Fertig"}</button>`:""}`;
+ return `<div class="qh"><b>${z.t}</b><span>${N>1?`Frage ${z.n+1} von ${N}`:esc(when(a.date))}</span></div><h3>${esc(q.q)}</h3>${q.im?`<div class="im qi">${pic({...q.im,alt:""},0)}</div>`:""}${q.a.map((x,i)=>`<button class="ans press${done?(i===q.r?" ok":i===z.sel?" no":""):""}" data-ans="${i}"${done?" disabled":""}><span>${esc(x)}</span>${done&&i===q.r?IC.ok:done&&i===z.sel?IC.x:""}</button>`).join("")}${done?`<p class="why"><b>${z.sel===q.r?"Richtig.":"Nicht ganz."}</b> ${esc(q.e)}</p><button class="btn press" data-qn>${z.n+1<N?"Nächste Frage":"Fertig"}</button>`:""}`;
 }
-/* Reiter Quiz: zehn gemischte Fragen. Falsche kommen zuerst wieder, dann neue, dann jene, die am längsten her sind. */
-const nurGelesen=()=>(S.qm||(list().filter(isRead).length>3?"gelesen":"alle"))==="gelesen";
+/* Reiter Quiz: zehn Fragen, gemischt, zu einem Thema oder zu Bildern. Falsche kommen zuerst wieder, dann neue, dann jene, die am längsten her sind. */
+const quizArt=()=>{const L=list();return ["gelesen","alle","bilder"].includes(S.qm)||L.some(a=>a.quiz&&a.topic===S.qm)?S.qm:L.filter(isRead).length>3?"gelesen":"alle"};
+const misch=L=>L.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 function runde(){
- const alt=QZ.runde?QZ.runde.L:[],W=x=>{const l=S.lk[x];return (alt.includes(x)?4:0)+(l&&l.k===0?0:!l||l.k===undefined?1:2)+Math.random()*1.5};
- const F=list().filter(a=>a.quiz&&(!nurGelesen()||isRead(a))).flatMap(a=>a.quiz.map((_,k)=>a.id+"#"+k)).map(x=>[W(x),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
- const L=[],n={},id=x=>x.split("#")[0];for(const m of [1,2,3])for(const x of F)if(L.length<10&&!L.includes(x)&&(n[id(x)]||0)<m){n[id(x)]=(n[id(x)]||0)+1;L.push(x)}
- return quizNew("runde",L,"Gemischte Runde");
+ const m=quizArt(),A=list(),alt=QZ.runde?QZ.runde.L:[];
+ if(m==="bilder"){
+  const B=A.filter(a=>!a.images[0].src.startsWith("art/thema-")),vor=new Set(alt.map(qid)),L=[...misch(B.filter(a=>!vor.has(a.id))),...misch(B.filter(a=>vor.has(a.id)))].slice(0,10);
+  return quizNew("runde",B.length<3?[]:L.map(a=>{const u=misch(B.filter(x=>x!==a&&x.topic!==a.topic)),F=(u.length>1?u:misch(B.filter(x=>x!==a))).slice(0,2);return `b|${a.id}|${Math.floor(Math.random()*a.images.length)}|${misch([a,...F]).map(x=>x.id)}`}),"Bilderquiz");
+ }
+ const W=x=>{const l=S.lk[x];return (alt.includes(x)?4:0)+(l&&l.k===0?0:!l||l.k===undefined?1:2)+Math.random()*1.5};
+ const F=A.filter(a=>a.quiz&&(m==="alle"||(m==="gelesen"?isRead(a):a.topic===m))).flatMap(a=>a.quiz.map((_,k)=>a.id+"#"+k)).map(x=>[W(x),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ const L=[],n={};for(const g of [1,2,3])for(const x of F)if(L.length<10&&!L.includes(x)&&(n[qid(x)]||0)<g){n[qid(x)]=(n[qid(x)]||0)+1;L.push(x)}
+ return quizNew("runde",L,["gelesen","alle"].includes(m)?"Gemischte Runde":topic(m));
 }
-const nochmals=z=>{const I=[...new Set(z.L.filter((_,i)=>!z.res[i]).map(x=>x.split("#")[0]))];return `<button class="btn press" data-qr>Neue Runde</button>${I.length?`<h2 class="sec">Zum Nachlesen</h2>${I.map(i=>row(ALL.find(a=>a.id===i))).join("")}`:""}`};
+const nochmals=z=>{const I=[...new Set(z.L.filter((_,i)=>!z.res[i]).map(qid))];return `<button class="btn press" data-qr>Neue Runde</button>${I.length?`<h2 class="sec">Zum Nachlesen</h2>${I.map(i=>row(ALL.find(a=>a.id===i))).join("")}`:""}`};
 const quizBox=(key,L,t)=>{const z=QZ[key]&&QZ[key].L.join()===L.join()?QZ[key]:quizNew(key,L,t);return L.length?`<section class="card quiz" data-quiz="${esc(key)}" aria-live="polite">${quizHtml(z)}</section>`:""};
 function answer(box,i){
  const z=QZ[box.dataset.quiz],x=z.L[z.n],{q}=ask(x),ok=i===q.r,l=S.lk[x]||{s:0};if(z.sel>=0)return;
- z.sel=i;z.res.push(ok);l.s=ok?Math.min(PAUSE.length-1,l.d?l.s+1:0):0;l.k=ok?1:0;l.d=inDays(ok?PAUSE[l.s]:1);S.lk[x]=l;save();box.innerHTML=quizHtml(z);
+ z.sel=i;z.res.push(ok);if(q.im){box.innerHTML=quizHtml(z);return}
+ l.s=ok?Math.min(PAUSE.length-1,l.d?l.s+1:0):0;l.k=ok?1:0;l.d=inDays(ok?PAUSE[l.s]:1);S.lk[x]=l;save();box.innerHTML=quizHtml(z);
 }
 
 /* ---------- Bausteine ---------- */
@@ -289,11 +309,13 @@ const head=(t,m="")=>`<header class="bar"><h1>${t}</h1><span class="meta">${m}</
 const row=(a,full,solo)=>`<button class="row press" data-open="${esc(a.id)}"><div class="im">${pic(a.images[0])}</div><div><div class="kick">${solo?"":`<b>${esc(topic(a.topic))}</b>`}${when(a.date,full?{weekday:"short",day:"numeric",month:"long"}:undefined)}</div><h3>${esc(a.title)}</h3></div>${isRead(a)?"":'<span class="dot" role="img" aria-label="Ungelesen"></span>'}</button>`;
 const markBtn=(a,c)=>`<button class="${c}${marked(a)?" on":""}" data-mark="${esc(a.id)}" aria-pressed="${marked(a)}" aria-label="Merken">${IC.mark}</button>`;
 const shareBtn=(a,c)=>`<button class="${c}" data-share="${esc(a.id)}" aria-label="Teilen">${IC.share}</button>`;
-const sayBtn=a=>a.audio?`<button class="btn press" data-say="${esc(a.id)}">${IC.play}<span>Anhören</span><small>${clock(a.audio.dur)}</small></button>`:"";
+const sayBtn=a=>a.audio?`<button class="btn press" data-say="${esc(a.id)}">${IC.play}<span>${sayText(a.id)}</span><small>${clock(a.audio.dur-(S.po[a.id]||0))}</small></button>`:"";
+const sayText=id=>S.po[id]?"Weiterhören":"Anhören";
 const empty=(t,p)=>`<div class="empty"><b>${t}</b>${p}</div>`;
 const byMonth=(L,solo)=>{let m="";return L.map(a=>{const k=a.date.slice(0,7),h=k===m?"":`<h2 class="mon">${fmt(a.date,{month:"long",year:"numeric"})}</h2>`;m=k;return h+row(a,1,solo)}).join("")};
 const found=()=>{
  const q=st.q.trim().toLowerCase();
+ if(st.f==="reihen"&&!q)return REIHEN.filter(x=>list().some(a=>a.reihe&&a.reihe.id===x.id)).reverse().map(x=>reiheBox(x)).join("");
  const L=list().filter(a=>(st.f==="neu"?!isRead(a):st.f==="gemerkt"?marked(a):true)&&(!q||[a.title,a.short,topic(a.topic),...a.body.map(b=>b.p||b.h||"")].join(" ").toLowerCase().includes(q)));
  return L.length?byMonth(L):q?empty("Nichts gefunden","Versuch es mit einem anderen Begriff."):st.f==="gemerkt"?empty("Noch nichts gemerkt","Tippe bei einem Artikel auf das Lesezeichen."):empty("Alles gelesen","Der nächste Artikel kommt bald.");
 };
@@ -312,7 +334,7 @@ const V={
  },
  archiv(){
   const c=(v,l)=>`<button class="chip" data-f="${v}" aria-pressed="${st.f===v}">${l}</button>`,n=list().length;
-  return head("Archiv",n+" Artikel")+`<label class="find">${IC.find}<input type="search" id="q" placeholder="Artikel suchen" aria-label="Artikel suchen" autocomplete="off" enterkeyhint="search" value="${esc(st.q)}"></label><div class="chips">${c("alle","Alle")}${c("neu","Ungelesen")}${c("gemerkt","Gemerkt")}</div><div id="res">${found()}</div>`;
+  return head("Archiv",n+" Artikel")+`<label class="find">${IC.find}<input type="search" id="q" placeholder="Artikel suchen" aria-label="Artikel suchen" autocomplete="off" enterkeyhint="search" value="${esc(st.q)}"></label><div class="chips">${c("alle","Alle")}${c("neu","Ungelesen")}${c("gemerkt","Gemerkt")}${list().some(teil)?c("reihen","Reihen"):""}</div><div id="res">${found()}</div>`;
  },
  themen(){
   const L=list();
@@ -321,19 +343,20 @@ const V={
  warum(){
   const L=list().filter(a=>a.wunsch);
   return head("Warum?")+`<section class="card wf"><label><b>Warum</b><textarea id="wf" rows="2" maxlength="180" placeholder="ist der Himmel blau?" aria-label="Deine Frage, ohne das Wort Warum" autocapitalize="none" enterkeyhint="done">${esc(S.wu||"")}</textarea></label><button class="btn press" data-wu>Artikel erstellen</button></section>`
-   +S.wq.map(w=>`<section class="card wq"><i aria-hidden="true"></i><div><b>${esc(w.t)}</b><span>${Date.now()-w.d<72e5?"Wird gerade geschrieben":"Kommt spätestens morgen"}</span></div></section>`).join("")
+   +S.wq.map(warte).join("")+vorschlaege()
    +(L.length?`<h2 class="sec">Deine Fragen</h2>${L.map(a=>row(a)).join("")}`:"");
  },
  quiz(){
-  const alle=nurGelesen()?"gelesen":"alle",c=(v,l)=>`<button class="chip" data-qm="${v}" aria-pressed="${alle===v}">${l}</button>`,z=QZ.runde||runde();
-  return head("Quiz")+`<div class="chips" style="margin-top:4px">${c("gelesen","Gelesene Artikel")}${c("alle","Alle Artikel")}</div>`
-   +(z.L.length?`<section class="card quiz" data-quiz="runde" aria-live="polite">${quizHtml(z)}</section>`:empty("Noch nichts gelesen","Lies zuerst einen Artikel oder wähle «Alle Artikel»."));
+  const m=quizArt(),c=(v,l)=>`<button class="chip" data-qm="${v}" aria-pressed="${m===v}">${l}</button>`,z=QZ.runde||runde(),L=list();
+  return head("Quiz")+`<div class="chips" style="margin-top:4px">${c("gelesen","Gelesene")}${c("alle","Alle")}${c("bilder","Bilder")}${TOP.filter(([id])=>L.some(a=>a.quiz&&a.topic===id)).map(([id,n])=>c(id,n)).join("")}</div>`
+   +(z.L.length?`<section class="card quiz" data-quiz="runde" aria-live="polite">${quizHtml(z)}</section>`:empty("Noch nichts gelesen","Lies zuerst einen Artikel oder wähle «Alle»."));
  },
  mehr(){
   const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button data-set="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${l}</button>`).join("")}</div>`;
   return head("Optionen")+`<h2 class="sub">Neuer Artikel erscheint um</h2><div class="box"><label class="set">Montag bis Freitag<input type="time" id="wt" value="${esc(S.wt)}"></label><label class="set">Samstag und Sonntag<input type="time" id="we" value="${esc(S.we)}"></label></div>
   <h2 class="sub">Lesen und Hören</h2><div class="box"><div class="set">Schrift${seg("fs",[["s","Klein"],["m","Mittel"],["l","Gross"]])}</div><div class="set">Tempo${seg("sp",[["0.9","Ruhig"],["1","Normal"],["1.15","Zügig"]])}</div></div>
-  <h2 class="sub">Darstellung</h2><div class="box"><div class="set">Modus${seg("th",[["auto","Auto"],["light","Hell"],["dark","Dunkel"]])}</div></div>`;
+  <h2 class="sub">Darstellung</h2><div class="box"><div class="set">Modus${seg("th",[["auto","Auto"],["light","Hell"],["dark","Dunkel"]])}</div></div>
+  <h2 class="sub">Gelesen, Gemerkt und Quiz</h2><button class="btn s press" style="width:100%" data-si><span>Daten sichern</span></button><label class="btn s press" style="width:100%;margin-top:10px;cursor:pointer"><span>Sicherung laden</span><input type="file" id="sil" accept=".txt,text/plain" class="weg"></label>${S.si?`<p class="note">Zuletzt gesichert: ${fmt(S.si,{day:"numeric",month:"long",year:"numeric"})}</p>`:""}`;
  }
 };
 /* ---------- Extras im Artikel und unter Heute ---------- */
@@ -348,31 +371,79 @@ function glossar(a){
 function blatt(t,p){const d=$("#sh");d.className="w";d.innerHTML=`<h3>${esc(t)}</h3><p>${esc(p)}</p><button class="btn s press" id="shX"><span>Schliessen</span></button>`;d.showModal()}
 function deepBox(a){
  const d=a.deep;if(!d)return "";const n=Math.max(1,Math.round(d.body.map(b=>b.p||b.h).join(" ").split(/\s+/).length/150));
- return `<section class="card deep"><button class="hd" data-deep aria-expanded="false"><span><b>Tiefer gehen</b><em>Noch ${n===1?"eine Minute":n===2?"zwei Minuten":n+" Minuten"} mehr dazu</em></span>${IC.back}</button><div class="in" hidden>${d.audio?`<button class="btn press" data-say="${esc(a.id)}+">${IC.play}<span>Anhören</span><small>${clock(d.audio.dur)}</small></button>`:""}<div class="txt">${d.body.map(b=>b.h?`<h2>${esc(b.h)}</h2>`:`<p>${esc(b.p)}</p>`).join("")}</div><p class="qu">Quellen: ${d.sources.map(s=>`<a href="${link(s.u)}" target="_blank" rel="noopener">${esc(s.t)}, ${esc(s.s)}</a>`).join(" · ")}</p></div></section>`;
+ return `<section class="card deep"><button class="hd" data-deep aria-expanded="false"><span><b>Tiefer gehen</b><em>Noch ${n===1?"eine Minute":n===2?"zwei Minuten":n+" Minuten"} mehr dazu</em></span>${IC.back}</button><div class="in" hidden>${sayBtn({id:a.id+"+",audio:d.audio})}<div class="txt">${d.body.map(b=>b.h?`<h2>${esc(b.h)}</h2>`:`<p>${esc(b.p)}</p>`).join("")}</div><p class="qu">Quellen: ${d.sources.map(s=>`<a href="${link(s.u)}" target="_blank" rel="noopener">${esc(s.t)}, ${esc(s.s)}</a>`).join(" · ")}</p></div></section>`;
 }
 /* Passende Artikel: zuerst die gewählten, dann jene, die auf diesen verweisen, dann das gleiche Thema */
 const passt=a=>{const L=list().filter(x=>x!==a),r=a.rel||[];return [...new Set([...r.map(i=>L.find(x=>x.id===i)),...L.filter(x=>(x.rel||[]).includes(a.id)),...L.filter(x=>x.topic===a.topic)])].filter(Boolean).slice(0,2)};
+/* Drei Fragen am Tag zum Antippen, aus fragen.json. Schon beantwortete oder gestellte fallen weg. */
+let FRAGEN=[],REIHEN=[];
+const warte=w=>`<section class="card wq"><i aria-hidden="true"></i><div><b>${esc(w.t)}</b><span>${Date.now()-w.d<72e5?"Wird gerade geschrieben":"Kommt spätestens morgen"}</span></div></section>`;
+function vorschlaege(){
+ const n=Math.floor(day(iso(new Date()))/864e5+.5),weg=new Set([...ALL,...S.wq].map(x=>x.title||x.t)),N=FRAGEN.length,L=[];
+ for(let i=0;i<N&&L.length<3;i++){const f=FRAGEN[(n*3+i)%N];if(!weg.has(f))L.push(f)}
+ return L.length?`<h2 class="sec">Keine Idee? Tipp eine an</h2>${L.map(f=>`<button class="vor press" data-vor="${esc(f)}"><span>${esc(f)}</span>${IC.plus}</button>`).join("")}`:"";
+}
+/* Reihen: mehrere Artikel zu einer Geschichte, geplant in reihen.json */
+const teil=a=>{const x=a.reihe&&REIHEN.find(r=>r.id===a.reihe.id);return x?{x,n:a.reihe.n,N:x.plan.length}:null};
+const reiheBox=(x,a)=>`<section class="card rh"><b>Reihe: ${esc(x.title)}</b><ol>${x.plan.map((f,i)=>{const t=list().find(y=>y.reihe&&y.reihe.id===x.id&&y.reihe.n===i+1);return `<li>${t===a&&a?`<div class="da"><i>${i+1}</i>${esc(a.title)}</div>`:t?`<button data-open="${esc(t.id)}"><i>${i+1}</i>${esc(t.title)}</button>`:`<div class="zu"><i>${i+1}</i><span>${esc(f)}<small>Kommt noch</small></span></div>`}</li>`}).join("")}</ol></section>`;
 /* Warum?: eigene Frage stellen. Sie geht als Issue ins Repo und startet dort sofort einen Lauf, siehe REDAKTION.md, Sofort-Artikel.
    Der Schlüssel dafür liegt nur auf diesem Gerät und darf nur Issues dieses Repos schreiben. */
-const REPO="patricschnetzer1995/Dailywise";let sendet=0;
-async function wunsch(){
- const q=$("#wf"),k=(S.wu??"").trim().replace(/\s+/g," ").replace(/^warum\b\s*/i,"").replace(/[?.!\s]+$/,"");
- if(k.length<6)return q&&q.focus(),toast("Schreib deine Frage fertig");
- if(!S.gh)return verbinden();if(sendet)return;
- const t="Warum "+k+"?",b=$("[data-wu]");sendet=1;if(b)b.disabled=true;
+const REPO="patricschnetzer1995/Dailywise";let sendet=0,offen=null;
+async function melden(title,body,fertig){
+ if(!S.gh){offen=()=>melden(title,body,fertig);return verbinden()}
+ if(sendet)return;sendet=1;const B=$$("[data-wu],[data-nf],[data-vor],#ffS");B.forEach(b=>b.disabled=true);
  try{
-  const r=await fetch(`https://api.github.com/repos/${REPO}/issues`,{method:"POST",headers:{Authorization:"Bearer "+S.gh,Accept:"application/vnd.github+json"},body:JSON.stringify({title:"Artikelwunsch: "+t})});
-  if([401,403,404].includes(r.status)){S.gh="";save();verbinden("Der Schlüssel passt nicht. Hol dir einen neuen.");return}
+  const r=await fetch(`https://api.github.com/repos/${REPO}/issues`,{method:"POST",headers:{Authorization:"Bearer "+S.gh,Accept:"application/vnd.github+json"},body:JSON.stringify({title,body})});
+  if([401,403,404].includes(r.status)){S.gh="";save();offen=()=>melden(title,body,fertig);verbinden("Der Schlüssel passt nicht. Hol dir einen neuen.");return}
   if(!r.ok)throw 0;
-  S.wq.unshift({t,n:(await r.json()).number,d:Date.now()});S.wu="";save();document.activeElement?.blur();if(st.v==="warum"&&!st.a)render(1);
+  document.activeElement?.blur();fertig((await r.json()).number);
  }catch(e){toast("Keine Verbindung. Versuch es nochmals.")}
- finally{sendet=0;const b=$("[data-wu]");if(b)b.disabled=false}
+ finally{sendet=0;B.forEach(b=>b.disabled=false)}
 }
-function verbinden(t="Damit deine Frage sofort zum Artikel wird, braucht die App einmal einen Schlüssel von GitHub."){
+const putz=t=>t.trim().replace(/\s+/g," ").replace(/[?.!\s]+$/,"");
+/* zu: Kennung des Artikels, zu dem nachgefragt wird */
+const frage=(t,zu,leeren)=>melden("Artikelwunsch: "+t,zu?"Nachfrage zu: "+zu:"",n=>{S.wq.unshift({t,n,d:Date.now(),zu});leeren&&leeren();save();if(zu?st.a===zu:st.v==="warum"&&!st.a)render(1);if(zu)toast("Dein Artikel wird geschrieben")});
+function wunsch(){
+ const k=putz(S.wu??"").replace(/^warum\b\s*/i,"");
+ if(k.length<6)return $("#wf")?.focus(),toast("Schreib deine Frage fertig");
+ frage("Warum "+k+"?",0,()=>{S.wu=""});
+}
+function nachfrage(){const q=$("#nf"),k=putz(q.value);if(k.length<6)return q.focus(),toast("Schreib deine Frage fertig");frage(k+"?",st.a)}
+/* Fehler melden: Stelle antippen, kurz beschreiben */
+const meldeModus=an=>{document.body.classList.toggle("meld",an);$("#mb")?.remove();if(an)document.body.insertAdjacentHTML("beforeend",'<div id="mb" role="status"><span>Tippe auf die Stelle, die nicht stimmt</span><button data-mbx>Abbrechen</button></div>')};
+function fehler(e){
+ const a=ALL.find(x=>x.id===st.a),q=e.closest("article :is(p,h1,h2,h3,figure,li,.im)");if(!a||!q)return;meldeModus(0);
+ const k=q.cloneNode(true);k.querySelectorAll("sup").forEach(x=>x.remove());const t=(k.textContent.trim()||"Bild: "+($("img",q)?.alt||"")).replace(/\s+/g," ").slice(0,400),d=$("#sh");
+ d.className="w";d.dataset.st=t;d.innerHTML=`<h3>Was stimmt hier nicht?</h3><blockquote>${esc(t)}</blockquote><textarea id="ff" rows="3" maxlength="500" placeholder="Zum Beispiel: falsch ausgesprochen" aria-label="Was stimmt nicht"></textarea><button class="btn press" id="ffS"><span>Melden</span></button>`;if(!d.open)d.showModal();
+}
+function fehlerSenden(){
+ const a=ALL.find(x=>x.id===st.a),h=$("#ff").value.trim(),d=$("#sh");if(!a)return;if(h.length<4)return $("#ff").focus(),toast("Beschreib den Fehler kurz");
+ melden("Korrektur: "+a.title,`Artikel: ${a.id}\nStelle: ${d.dataset.st}\nHinweis: ${h}`,()=>{d.close();toast("Danke, wird geprüft")});
+}
+function verbinden(t="Damit das klappt, braucht die App einmal einen Schlüssel von GitHub."){
  const d=$("#sh"),u="https://github.com/settings/personal-access-tokens/new?"+new URLSearchParams({name:"Warum App",target_name:REPO.split("/")[0],expires_in:"366",issues:"write"});
  d.className="w";d.innerHTML=`<h3>Einmal verbinden</h3><p>${esc(t)}</p><a class="btn s press" style="margin:0;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener"><span>Schlüssel holen</span></a><input id="ghK" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Schlüssel einfügen" aria-label="Schlüssel einfügen"><button class="btn press" id="ghS"><span>Verbinden</span></button>`;if(!d.open)d.showModal();
 }
-function schluessel(){const k=$("#ghK").value.trim();if(!/^(github_pat_|ghp_)\w{20,}$/.test(k))return toast("Das ist kein gültiger Schlüssel"),$("#ghK").focus();S.gh=k;save();$("#sh").close();wunsch()}
+function schluessel(){const k=$("#ghK").value.trim();if(!/^(github_pat_|ghp_)\w{20,}$/.test(k))return toast("Das ist kein gültiger Schlüssel"),$("#ghK").focus();S.gh=k;save();$("#sh").close();const f=offen;offen=null;if(f)f()}
+/* Daten sichern: alles ausser dem Schlüssel als Datei, die man in Dateien ablegt */
+async function sichern(){
+ const{gh,...d}=S,f=new File([JSON.stringify({warum:1,stand:new Date().toISOString(),d})],`warum-sicherung-${iso(new Date())}.txt`,{type:"text/plain"});
+ try{
+  if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f]});
+  else{const l=document.createElement("a");l.href=URL.createObjectURL(f);l.download=f.name;l.click()}
+  S.si=iso(new Date());save();render(1);toast("Gesichert");
+ }catch(e){if(e.name!=="AbortError")toast("Sichern nicht möglich")}
+}
+async function laden(f){
+ try{
+  const x=JSON.parse(await f.text()),d=x.d;if(x.warum!==1||!d||typeof d!=="object"||Array.isArray(d))throw 0;
+  for(const k of ["mk","rd"])if(Array.isArray(d[k]))S[k]=[...new Set([...S[k],...d[k].filter(i=>typeof i==="string")])];
+  for(const k of ["lk","po"])if(d[k]&&typeof d[k]==="object"&&!Array.isArray(d[k]))S[k]={...d[k],...S[k]};
+  for(const k of ["wt","we"])if(/^\d\d:\d\d$/.test(d[k]))S[k]=d[k];
+  for(const[k,w]of Object.entries({fs:["s","m","l"],sp:["0.9","1","1.15"],th:["auto","light","dark"],kz:["k","g"]}))if(w.includes(d[k]))S[k]=d[k];
+  save();applyFs();applyTheme();render(1);toast("Daten sind wieder da");
+ }catch(e){toast("Das ist keine Sicherung von «Warum?»")}
+}
 /* Ist der Artikel zu einer Frage da, verschwindet sie aus der Warteliste. */
 function eingetroffen(){const n=S.wq.length;S.wq=S.wq.filter(w=>!ALL.some(a=>a.wunsch===w.n));if(S.wq.length<n){save();toast("Dein Artikel ist da");return 1}}
 const SEITEN={woche:()=>weekPage()};
@@ -410,19 +481,22 @@ function article(a){
   if(b.p)return `<p data-t>${G(ref(b.p))}</p>`;
   const i=a.images[b.fig];return i?`<figure><button class="im" data-zoom="${b.fig}" aria-label="Bild vergrössern">${pic(i)}</button><figcaption>${esc(i.cap)}</figcaption></figure>`:"";
  }).join("");
- const pass=passt(a),next=list().filter(x=>x!==a&&!pass.includes(x)&&!isRead(x)).slice(0,2),N=a.images.length;
+ const R=teil(a),kurz=a.kurz&&S.kz==="k",pass=passt(a),next=list().filter(x=>x!==a&&!pass.includes(x)&&!isRead(x)).slice(0,2),N=a.images.length;
  return `<div class="prog"></div><article><div class="nav"><div><button class="fb press" data-back aria-label="Zurück">${IC.back}</button><span class="sp"></span>${markBtn(a,"fb press")}${shareBtn(a,"fb press")}</div></div>
  <div class="gal"><div class="strip" id="gal" tabindex="0" aria-label="Bildstrecke">${a.images.map((i,k)=>`<button class="im" data-zoom="${k}" aria-label="Bild vergrössern">${pic(i,k)}</button>`).join("")}</div>${N>1?`<div class="dots" id="dots">${a.images.map((_,k)=>`<i class="${k?"":"a"}"></i>`).join("")}</div>`:""}</div>
  <div class="sheet"><p class="gcap" id="gcap" aria-live="polite">${esc(a.images[0].cap)}</p>
- <div class="kick" style="margin-top:14px"><b>${esc(topic(a.topic))}</b>${fmt(a.date,{day:"numeric",month:"long",year:"numeric"})} · ${mins(a)}</div>
+ <div class="kick" style="margin-top:14px"><b>${esc(topic(a.topic))}</b>${R?`Teil ${R.n} von ${R.N}`:fmt(a.date,{day:"numeric",month:"long",year:"numeric"})} · ${mins(a)}</div>
  <h1><span data-t>${esc(a.title)}</span></h1>
- <p class="lead" data-t>${esc(a.short)}</p>${sayBtn(a)}
- <div class="txt">${body}</div>${deepBox(a)}
+ ${kurz?"":`<p class="lead" data-t>${esc(a.short)}</p>`}${a.kurz?`<div class="seg v">${[["k","30 Sekunden"],["g","Ganzer Artikel"]].map(([v,l])=>`<button data-kz="${v}" aria-pressed="${kurz===(v==="k")}">${l}</button>`).join("")}</div>`:""}${kurz?sayBtn({id:a.id+"~",audio:a.kurz.audio}):sayBtn(a)}
+ <div class="txt">${kurz?`<p>${esc(a.kurz.p)}</p>`:body}</div>${kurz?"":deepBox(a)}
  <section class="tell"><b>Zum Weitererzählen</b><p><span data-t>${esc(a.tell)}</span></p><button class="btn press" data-share="${esc(a.id)}">${IC.share}<span>Teilen</span></button></section>
  ${a.talk?`<section class="card"><b>Fürs Gespräch</b><p>${esc(a.talk)}</p></section>`:""}
  ${a.quiz?quizBox("a-"+a.id,a.quiz.map((_,k)=>a.id+"#"+k),"Hast du es behalten?"):""}
+ ${R?reiheBox(R.x,a):""}
+ <section class="card wf"><label><b>Was willst du noch wissen?</b><textarea id="nf" rows="2" maxlength="180" placeholder="Deine Nachfrage" aria-label="Deine Nachfrage" enterkeyhint="done"></textarea></label><button class="btn press" data-nf>Artikel erstellen</button></section>${S.wq.filter(w=>w.zu===a.id).map(warte).join("")}
  <a class="more press" href="${link(a.more.u)}" target="_blank" rel="noopener"><div><span>Zum Vertiefen</span><b>${esc(a.more.t)}</b><em>${esc(a.more.s)}</em></div>${IC.out}</a>
  <section class="src"><h2 class="sec">Quellen</h2><ol>${a.sources.map((s,k)=>`<li id="q${k+1}"><a href="${link(s.u)}" target="_blank" rel="noopener">${esc(s.t)}<span>${esc(s.s)}</span></a></li>`).join("")}</ol></section>
+ <button class="fm" data-fm>Fehler melden</button>
  ${pass.length?`<h2 class="sec">Passt dazu</h2>${pass.map(x=>row(x)).join("")}`:""}${next.length?`<h2 class="sec">Noch nicht gelesen</h2>${next.map(x=>row(x)).join("")}`:""}</div></article>`;
 }
 
@@ -431,7 +505,7 @@ const st={v:"heute",w:0,f:"alle",q:"",a:null,t:null,key:"heute"},pos={};
 const TABS=[["heute","Heute"],["archiv","Archiv"],["themen","Themen"],["warum","Warum?"],["quiz","Quiz"],["mehr","Optionen"]];
 function render(keep){
  const y=keep?scrollY:pos[st.key]||0,a=st.a&&ALL.find(x=>x.id===st.a&&isOut(x));
- document.body.classList.toggle("reading",!!a);
+ document.body.classList.toggle("reading",!!a);meldeModus(0);
  view.innerHTML=a?article(a):st.t?topicPage(st.t):st.w?`<div class="${keep?"":"fade"}">${SEITEN[st.w]()}</div>`:`<div class="${keep?"":"fade"}">${V[st.v]()}</div>`;
  document.title=a?a.title+" · Warum?":"Warum?";
  $("#tabs").innerHTML=TABS.map(([v,l])=>`<button class="tab" data-tab="${v}"${st.v===v?' aria-current="page"':""}>${IC[v]}${l}</button>`).join("");
@@ -449,7 +523,7 @@ let busy=false,touched=0;
 function onScroll(){
  if(busy)return;pos[st.key]=scrollY;const nv=$(".nav"),im=$(".gal,.thead");if(nv&&im)nv.classList.toggle("solid",im.getBoundingClientRect().bottom<96);const p=$(".prog");if(!p)return;
  const s=$(".src"),m=s?s.getBoundingClientRect().top+scrollY-innerHeight:0,v=m>0?Math.min(1,Math.max(0,scrollY/m)):0;
- p.style.transform=`scaleX(${v})`;if(v>.85&&st.a){const a=ALL.find(x=>x.id===st.a);if(a)setRead(a)}
+ p.style.transform=`scaleX(${v})`;if(v>.85&&st.a){const a=ALL.find(x=>x.id===st.a);if(a&&!(a.kurz&&S.kz==="k"))setRead(a)}
 }
 addEventListener("scroll",onScroll,{passive:true});
 for(const e of ["touchmove","wheel"])addEventListener(e,()=>{touched=Date.now()},{passive:true});
@@ -477,10 +551,15 @@ addEventListener("hashchange",route);
 
 /* ---------- Vorlesen: fertige Aufnahme mit Sprecherin ---------- */
 const au=new Audio();au.preload="none";let sayId=null,last=-1,queue=[];
-const hoer=id=>{const a=ALL.find(x=>x.id===id.replace("+",""));return a&&id.endsWith("+")?{...a,id,audio:a.deep.audio}:a};const sayA=()=>sayId&&hoer(sayId);
+/* Kennung mit + ist die Vertiefung, mit ~ die Kurzfassung */
+const stamm=id=>id.replace(/[+~]$/,""),hoer=id=>{const a=ALL.find(x=>x.id===stamm(id));return !a||a.id===id?a:{...a,id,audio:(id.endsWith("+")?a.deep:a.kurz).audio}};
+/* Weiterhören: Stelle merken, sobald man ein paar Sekunden gehört hat */
+let ab=0,gemerkt=0;
+const stelle=()=>{const a=sayA(),t=au.currentTime;if(!a||ab||!t)return;if(t>8&&t<a.audio.dur-8)S.po[a.id]=Math.round(t);else delete S.po[a.id];gemerkt=t;save()};
+const sayA=()=>sayId&&hoer(sayId);
 function start(a,q){
  if(sayId===a.id&&!q){au.paused?au.play().catch(fail):au.pause();return}
- queue=q||[];sayId=a.id;last=-1;touched=0;au.src=a.audio.src;au.playbackRate=au.defaultPlaybackRate=+S.sp||1;
+ stelle();queue=q||[];sayId=a.id;last=-1;touched=0;gemerkt=0;ab=Math.max(0,(S.po[a.id]||0)-2);au.src=a.audio.src;au.playbackRate=au.defaultPlaybackRate=+S.sp||1;
  $("#pl").innerHTML=`<div class="plr">${queue.length?"":`<div class="im">${pic({...a.images[0],alt:""},0)}</div>`}<button id="plO"><b>${esc(a.title)}</b><span id="plS"></span></button><button class="ib" id="plB" aria-label="15 Sekunden zurück">${IC.rew}</button><button class="ib" id="plP"></button>${queue.length?`<button class="ib" id="plN" aria-label="Nächster Artikel">${IC.next}</button>`:""}<button class="ib" id="plX" aria-label="Vorlesen beenden">${IC.x}</button></div><input type="range" id="plR" min="0" max="${+a.audio.dur}" step="0.1" value="0" aria-label="Position">`;
  au.play().catch(fail);
  if("mediaSession" in navigator&&window.MediaMetadata){const m=navigator.mediaSession;m.metadata=new MediaMetadata({title:a.title,artist:"Warum?",album:topic(a.topic),artwork:[{src:new URL("icon-512.png",location.href).href,sizes:"512x512",type:"image/png"}]});
@@ -491,10 +570,10 @@ const playAll=ids=>{const L=ids.map(i=>ALL.find(a=>a.id===i)).filter(Boolean);if
 const nextUp=()=>{const[a,...r]=queue;if(a)start(a,r)};
 const fail=e=>{if(e&&e.name==="AbortError")return;stop();toast(navigator.onLine?"Aufnahme konnte nicht geladen werden":"Zum Anhören brauchst du Internet")};
 const skip=d=>{au.currentTime=Math.max(0,Math.min(au.duration||1e9,au.currentTime+d))};
-function stop(){sayId=null;queue=[];au.pause();au.removeAttribute("src");au.load();paint()}
+function stop(){stelle();sayId=null;ab=0;queue=[];au.pause();au.removeAttribute("src");au.load();paint()}
 function paint(){
  const a=sayA(),on=!!a&&!au.paused;$("#pl").hidden=!a;
- $$("[data-say]").forEach(b=>{const me=b.dataset.say===sayId;$("svg",b).outerHTML=me&&on?IC.pause:IC.play;$("span",b).textContent=me?(on?"Pause":"Weiter"):"Anhören"});
+ $$("[data-say]").forEach(b=>{const me=b.dataset.say===sayId;$("svg",b).outerHTML=me&&on?IC.pause:IC.play;$("span",b).textContent=me?(on?"Pause":"Weiter"):sayText(b.dataset.say);const x=hoer(b.dataset.say),m=$("small",b);if(m&&x&&x.audio)m.textContent=clock(x.audio.dur-(S.po[x.id]||0))});
  if(a){$("#plP").innerHTML=on?IC.pause:IC.play;$("#plP").setAttribute("aria-label",on?"Pause":"Abspielen")}
  last=-1;tick();
 }
@@ -502,13 +581,15 @@ function tick(){
  const a=sayA();if(!a){$$(".say").forEach(e=>e.classList.remove("say"));return}
  const t=au.currentTime||0,D=au.duration||a.audio.dur,r=$("#plR");
  $("#plS").textContent=clock(t)+" / "+clock(D)+(queue.length?" · noch "+queue.length:"");if(!r.matches(":active")){r.value=t;r.style.setProperty("--p",100*t/D+"%")}
- if(st.a!==a.id||!a.audio.t)return;
+ if(st.a!==a.id||!a.audio.t||(a.kurz&&S.kz==="k"))return;
  let n=0;a.audio.t.forEach((s,i)=>{if(t>=s-.1)n=i});if(n===last)return;last=n;
  const E=$$("[data-t]");E.forEach((e,i)=>e.classList.toggle("say",i===n));
  if(E[n]&&!au.paused&&n&&Date.now()-touched>5000){const b=E[n].getBoundingClientRect();if(b.top<90||b.bottom>innerHeight-130)E[n].scrollIntoView({block:"center",behavior:"smooth"})}
 }
-au.addEventListener("timeupdate",tick);for(const e of ["play","pause"])au.addEventListener(e,paint);
-au.addEventListener("ended",()=>{const a=sayA();if(a&&!a.id.endsWith("+"))setRead(a);queue.length?nextUp():stop()});
+au.addEventListener("loadedmetadata",()=>{if(ab){au.currentTime=ab;ab=0}});
+au.addEventListener("timeupdate",()=>{if(!ab&&Math.abs(au.currentTime-gemerkt)>4)stelle();tick()});au.addEventListener("pause",()=>{if(!au.ended)stelle()});addEventListener("pagehide",stelle);
+for(const e of ["play","pause"])au.addEventListener(e,paint);
+au.addEventListener("ended",()=>{const a=sayA();if(a){delete S.po[a.id];save();if(stamm(a.id)===a.id)setRead(a)}sayId=null;queue.length?nextUp():stop()});
 au.addEventListener("error",()=>{if(sayId)fail()});
 
 /* ---------- Teilen ---------- */
@@ -566,9 +647,17 @@ function zoom(i){
 /* ---------- Bedienung ---------- */
 document.addEventListener("click",e=>{
  const c=s=>e.target.closest(s);let t;
+ if(c("[data-mbx]")){meldeModus(0);return}
+ if(document.body.classList.contains("meld")&&c("article")&&!c("[data-back]")){e.preventDefault();fehler(e.target);return}
+ if(c("[data-fm]")){meldeModus(1);$(".txt").scrollIntoView({block:"start",behavior:"smooth"});return}
+ if(c("#ffS")){fehlerSenden();return}
+ if(c("[data-nf]")){nachfrage();return}
+ if(t=c("[data-vor]")){frage(t.dataset.vor);return}
+ if(c("[data-si]")){sichern();return}
+ if(t=c("[data-kz]")){S.kz=t.dataset.kz;save();render(1);return}
  if(t=c("[data-q]")){e.preventDefault();const q=$("#q"+t.dataset.q);if(q){touched=Date.now();q.scrollIntoView({block:"center",behavior:"smooth"});q.classList.add("say");setTimeout(()=>q.classList.remove("say"),1800)}return}
  if(t=c("[data-ans]")){answer(c("[data-quiz]"),+t.dataset.ans);return}
- if(t=c("[data-qm]")){S.qm=t.dataset.qm;save();delete QZ.runde;render(1);return}
+ if(t=c("[data-qm]")){S.qm=t.dataset.qm;save();delete QZ.runde;const x=$(".chips").scrollLeft;render(1);$(".chips").scrollLeft=x;return}
  if(c("[data-qr]")){runde();render();scrollTo(0,0);return}
  if(c("[data-qn]")){const b=c("[data-quiz]"),z=QZ[b.dataset.quiz];z.n++;z.sel=-1;b.innerHTML=quizHtml(z);if(b.getBoundingClientRect().top<70)b.scrollIntoView({block:"center",behavior:"smooth"});return}
  if(t=c("[data-zoom]")){const a=ALL.find(x=>x.id===st.a);if(a)zoom(a.images[+t.dataset.zoom]);return}
@@ -589,7 +678,7 @@ document.addEventListener("click",e=>{
  if(c("#plB")){skip(-15);return}
  if(c("#plX")){stop();return}
  if(c("#plN")){nextUp();return}
- if(c("#plO")){const i=sayId.replace("+","");if(st.a!==i)go(i,1);return}
+ if(c("#plO")){const i=stamm(sayId);if(st.a!==i)go(i,1);return}
  if(t=c("[data-open]")){from=$(".im",t)||$("i",t)||$(".hero .im");go(t.dataset.open,1);return}
  if(t=c("[data-topic]")){from=$(".im",t);go("t-"+t.dataset.topic,1);return}
  if(c("[data-back]")){if(depth>0){depth--;history.back()}else go(st.t?"themen":st.v);return}
@@ -601,16 +690,18 @@ document.addEventListener("input",e=>{
  if(e.target.id==="wf"){S.wu=e.target.value;save()}
  if(e.target.id==="plR"){au.currentTime=+e.target.value;e.target.style.setProperty("--p",100*e.target.value/e.target.max+"%")}
 });
-document.addEventListener("change",e=>{if(["wt","we"].includes(e.target.id)&&e.target.value){S[e.target.id]=e.target.value;save()}});
+document.addEventListener("change",e=>{if(e.target.id==="sil"&&e.target.files[0]){laden(e.target.files[0]);e.target.value="";return}if(["wt","we"].includes(e.target.id)&&e.target.value){S[e.target.id]=e.target.value;save()}});
 /* Fehlt ein Bild, springt das Themenbild ein, sonst bleibt die Fläche ruhig. */
 document.addEventListener("error",e=>{const m=e.target;if(m.tagName!=="IMG")return;const a=ALL.find(x=>x.images.some(i=>i.src===m.getAttribute("src")));if(a)m.src=`art/thema-${a.topic}.webp`;else m.style.visibility="hidden"},true);
 
 /* ---------- Laden: neue Artikel kommen ohne Neustart ---------- */
-let sig="";fetch("tage.json").then(r=>r.json()).then(t=>{TAGE=t;if(!st.a&&!st.w&&!st.t&&st.v==="heute"&&ALL.length)render(1)}).catch(()=>{});
+let sig="";const neben=(u,f)=>fetch(u).then(r=>r.json()).then(x=>{f(x);if(!st.w&&!st.t&&["heute","warum"].includes(st.v)&&!["wf","nf"].includes(document.activeElement?.id)&&ALL.length&&!(st.a&&!teil(ALL.find(a=>a.id===st.a)||{})))render(1)}).catch(()=>{});
+neben("fragen.json",x=>FRAGEN=x);neben("reihen.json",x=>REIHEN=x);
+fetch("tage.json").then(r=>r.json()).then(t=>{TAGE=t;if(!st.a&&!st.w&&!st.t&&st.v==="heute"&&ALL.length)render(1)}).catch(()=>{});
 async function load(first){
  try{const r=await fetch("articles.json",{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();
   ALL=JSON.parse(t);const s=t.length+"|"+list().map(a=>a.id).join(),da=eingetroffen();
-  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route()}else if(s!==sig&&!st.a&&!st.w&&(st.v!=="warum"||da)&&!["mehr","quiz"].includes(st.v)&&!["q","wf"].includes(document.activeElement?.id))render(1);sig=s;
+  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route()}else if(s!==sig&&!st.a&&!st.w&&(st.v!=="warum"||da)&&!["mehr","quiz"].includes(st.v)&&!["q","wf","nf"].includes(document.activeElement?.id))render(1);sig=s;
  }catch(e){if(first)view.innerHTML=head("Warum?")+`<div class="empty"><b>Keine Verbindung</b>Die Artikel konnten nicht geladen werden.<br><button class="btn" style="margin:18px auto 0;padding:0 22px" onclick="location.reload()">Nochmals versuchen</button></div>`}
  if(first){const s=$("#splash");setTimeout(()=>{s.classList.add("go");setTimeout(()=>s.remove(),380)},250)}
 }

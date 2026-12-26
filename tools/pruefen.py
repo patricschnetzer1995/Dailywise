@@ -6,6 +6,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(R / "tools"))
 THEMEN = set(re.findall(r'"(\w+)"', re.search(r"THEMEN = \[(.*?)\]", (R / "tools/thema.py").read_text()).group(1)))
+REIHEN, FRAGEN = (json.loads((R / x).read_text()) for x in ("reihen.json", "fragen.json"))
 F, H, A = [], [], json.loads((R / "articles.json").read_text())
 for feld in ("id", "date"):
     w = [a[feld] for a in A if feld == "id" or "wunsch" not in a]  # Artikel zu eigenen Fragen kommen zum Tagesartikel dazu
@@ -13,8 +14,8 @@ for feld in ("id", "date"):
 for a in A:
     f = lambda t: F.append(f"{a.get('id')}: {t}")
     entwurf = "wunsch" in a and a.get("entwurf")  # erster Stand eines Sofort-Artikels: Bilder, Vertiefung und Begriffe folgen
-    if entwurf: H.append(f"{a['id']}: noch ein Entwurf"); a = {"deep": {"body": [{"p": "x " * 200}], "sources": [{"u": "https://"}]}, "words": [], "rel": [], **a}
-    if fehlt := [k for k in ("id", "date", "topic", "title", "short", "images", "body", "tell", "more", "sources", "talk", "quiz", "deep", "words", "rel") if not a.get(k) and not (entwurf and k in ("words", "rel"))]:
+    if entwurf: H.append(f"{a['id']}: noch ein Entwurf"); a = {"deep": {"body": [{"p": "x " * 200}], "sources": [{"u": "https://"}]}, "words": [], "rel": [], "kurz": {"p": "x " * 60, "audio": 1}, **a}
+    if fehlt := [k for k in ("id", "date", "topic", "title", "short", "images", "body", "tell", "more", "sources", "talk", "quiz", "deep", "words", "rel", "kurz") if not a.get(k) and not (entwurf and k in ("words", "rel", "kurz"))]:
         f(f"Felder fehlen: {fehlt}"); continue
     if not re.fullmatch(r"[a-z0-9-]+", a["id"]) or a["id"] in ("heute", "archiv", "themen", "mehr", "woche", "merk", "karte", "zeit", "wissen", "duell", "wunsch", "warum", "quiz") or re.match(r"(t-|d-|q\d+$)", a["id"]): f("id ungültig")
     date.fromisoformat(a["date"])
@@ -46,6 +47,13 @@ for a in A:
     if len(a["quiz"]) != 3: f("es braucht genau 3 Quizfragen")
     if any(len(set(q["a"])) != 3 or q["r"] not in (0, 1, 2) or not q["q"].endswith("?") for q in a["quiz"]): f("Quizfrage braucht ein Fragezeichen, 3 verschiedene Antworten und r von 0 bis 2")
     if len({q["r"] for q in a["quiz"]}) < 2: f("die richtige Quizantwort steht immer an der gleichen Stelle")
+    if not 50 <= (n := len(a["kurz"]["p"].split())) <= 80: f(f"{n} Wörter in der Kurzfassung, erlaubt sind 50 bis 80")
+    if re.search(r"[ß„“”«»]|\[\d+\]", a["kurz"]["p"]): f("Kurzfassung: ß, falsche Anführungszeichen oder Quellennummer")
+    if not (t := a["kurz"].get("audio")): H.append(f"{a['id']}: Kurzfassung noch ohne Aufnahme")
+    elif t != 1 and not (R / t["src"]).is_file(): f("Aufnahme der Kurzfassung fehlt")
+    if t := a.get("reihe"):
+        if not any(r["id"] == t["id"] and 1 <= t["n"] <= len(r["plan"]) for r in REIHEN): f("reihe steht nicht in reihen.json")
+        if any(x is not a and x.get("reihe") == t for x in A): f("dieser Teil der Reihe ist doppelt")
     if t := a.get("audio"):
         soll = 3 + sum("p" in b or "h" in b for b in a["body"])
         if not (R / t["src"]).is_file(): f("Aufnahme fehlt")
@@ -56,6 +64,9 @@ for a in A:
 for k, x in json.loads((R / "tage.json").read_text()).items():
     date.fromisoformat("2028-" + k)  # Schaltjahr, damit der 29. Februar geht
     if not isinstance(x["y"], int) or not x["u"].startswith("https://") or not 5 <= len(x["t"].split()) <= 30 or re.search("[ß„“”«»]", x["t"]): F.append(f"tage.json {k}: Jahr, Link oder Text stimmt nicht")
+if len(set(FRAGEN)) != len(FRAGEN) or any(not x.startswith("Warum ") or not x.endswith("?") for x in FRAGEN): F.append("fragen.json: doppelte Frage oder kein Warum …?")
+if (n := len(set(FRAGEN) - {a["title"] for a in A})) < 30: H.append(f"fragen.json: nur noch {n} offene Fragen, bitte auf 50 auffüllen")
+if any(not r.get("title") or not 3 <= len(r["plan"]) <= 5 for r in REIHEN): F.append("reihen.json: eine Reihe braucht einen Titel und 3 bis 5 Teile")
 if len(THEMEN) != 20: F.append("tools/thema.py: es müssen 20 Themen sein")
 print("\n".join(["Hinweis: " + x for x in H] + ["FEHLER: " + x for x in F]) or "Alles in Ordnung.")
 sys.exit(bool(F))
