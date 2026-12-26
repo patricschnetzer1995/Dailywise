@@ -8,13 +8,15 @@ sys.path.insert(0, str(R / "tools"))
 THEMEN = set(re.findall(r'"(\w+)"', re.search(r"THEMEN = \[(.*?)\]", (R / "tools/thema.py").read_text()).group(1)))
 F, H, A = [], [], json.loads((R / "articles.json").read_text())
 for feld in ("id", "date"):
-    w = [a[feld] for a in A]
+    w = [a[feld] for a in A if feld == "id" or "wunsch" not in a]  # Artikel zu eigenen Fragen kommen zum Tagesartikel dazu
     if len(set(w)) != len(w): F.append(f"{feld} doppelt")
 for a in A:
     f = lambda t: F.append(f"{a.get('id')}: {t}")
-    if fehlt := [k for k in ("id", "date", "topic", "title", "short", "images", "body", "tell", "more", "sources", "talk", "quiz", "deep", "words", "rel") if not a.get(k)]:
+    entwurf = "wunsch" in a and a.get("entwurf")  # erster Stand eines Sofort-Artikels: Bilder, Vertiefung und Begriffe folgen
+    if entwurf: H.append(f"{a['id']}: noch ein Entwurf"); a = {"deep": {"body": [{"p": "x " * 200}], "sources": [{"u": "https://"}]}, "words": [], "rel": [], **a}
+    if fehlt := [k for k in ("id", "date", "topic", "title", "short", "images", "body", "tell", "more", "sources", "talk", "quiz", "deep", "words", "rel") if not a.get(k) and not (entwurf and k in ("words", "rel"))]:
         f(f"Felder fehlen: {fehlt}"); continue
-    if not re.fullmatch(r"[a-z0-9-]+", a["id"]) or a["id"] in ("heute", "archiv", "themen", "mehr", "woche", "merk", "karte", "zeit", "wissen", "duell", "wunsch") or re.match(r"(t-|d-|q\d+$)", a["id"]): f("id ungültig")
+    if not re.fullmatch(r"[a-z0-9-]+", a["id"]) or a["id"] in ("heute", "archiv", "themen", "mehr", "woche", "merk", "karte", "zeit", "wissen", "duell", "wunsch", "warum") or re.match(r"(t-|d-|q\d+$)", a["id"]): f("id ungültig")
     date.fromisoformat(a["date"])
     if a["topic"] not in THEMEN: f("Thema unbekannt")
     text = " ".join([a["title"], a["short"], a["tell"]] + [b.get("p", b.get("h", "")) for b in a["body"]] + [i["alt"] + i["cap"] for i in a["images"]] + [a["talk"]] + [x for q in a["quiz"] for x in (q["q"], q["e"], *q["a"])])
@@ -36,7 +38,7 @@ for a in A:
     if not 200 <= len(d.split()) <= 340: f(f"{len(d.split())} Wörter in der Vertiefung, erlaubt sind 200 bis 340")
     if re.search(r"[ß„“”«»]|\[\d+\]", json.dumps(a["deep"], ensure_ascii=False) + json.dumps(a["words"], ensure_ascii=False)): f("Vertiefung oder Begriffe: ß, falsche Anführungszeichen oder Quellennummer")
     if not a["deep"].get("sources") or any(not s["u"].startswith("https://") for s in a["deep"]["sources"]): f("Vertiefung ohne Quelle mit https")
-    if len(a["images"]) < 3: f("weniger als 3 Bilder")
+    if len(a["images"]) < 3 and not entwurf: f("weniger als 3 Bilder")
     for i in a["images"]:
         if not re.fullmatch(r"art/[a-z0-9-]+\.webp", i["src"]) or not (R / i["src"]).is_file(): f(f"Bild fehlt: {i['src']}")
     fig = [b["fig"] for b in a["body"] if "fig" in b]

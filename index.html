@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#f6f5f2">
 <meta name="color-scheme" content="light dark">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
 <link rel="icon" href="icon-192.png">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -151,7 +151,9 @@ figcaption{font:400 13.5px/1.45 Inter,-apple-system,sans-serif;color:var(--muted
 .deep .txt{margin-top:16px;padding-top:0}.deep .txt h2{margin-top:26px}.deep .txt h2+p{margin-top:12px}.deep .btn{margin-top:16px;background:var(--soft);color:var(--ink)}
 .deep .qu{font-size:13px;color:var(--muted);line-height:1.6;margin-top:18px}.qu a{color:inherit}
 .jt b{font-size:13.5px;color:var(--acc);font-weight:600}.jt p{font-size:16.5px;line-height:1.45;font-weight:500;margin-top:5px}.jt{display:block;color:inherit;text-decoration:none}
-.wf textarea{display:block;width:100%;border:0;background:none;padding:2px 0;font:inherit;font-size:27px;font-weight:650;letter-spacing:-.022em;line-height:1.22;color:var(--ink);outline:0;resize:none}.wf .btn{width:100%;margin-top:12px;padding:0 20px}
+.wf label{display:block;background:var(--soft);border-radius:16px;padding:13px 16px 11px}.wf label:focus-within{box-shadow:0 0 0 2px var(--acc)}.wf b{display:block;font-size:17px;font-weight:650;letter-spacing:-.01em}.wf textarea{display:block;width:100%;border:0;background:none;padding:0;margin-top:2px;font:inherit;font-size:17px;line-height:1.4;color:var(--ink);outline:0;resize:none}.wf textarea::placeholder{color:var(--muted);opacity:1}.wf .btn{width:100%;margin-top:12px;padding:0 20px}
+.wq{display:flex;align-items:center;gap:14px}.wq b{display:block;font-size:16.5px;font-weight:600;line-height:1.3;letter-spacing:-.012em;overflow-wrap:anywhere}.wq span{display:block;font-size:14px;color:var(--muted);margin-top:3px}.wq i{flex:none;width:22px;height:22px;border-radius:50%;border:2.5px solid var(--line);border-top-color:var(--acc);animation:dreh 1s linear infinite}@keyframes dreh{to{transform:rotate(1turn)}}
+#sh input{width:100%;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font:inherit;font-size:16px;min-height:50px;padding:0 16px;margin-top:10px;outline:0}#sh input:focus{box-shadow:0 0 0 2px var(--acc)}
 .card .btn.w{width:100%;margin-top:14px;padding:0 20px}.btn.s{background:var(--soft);color:var(--ink)}
 /* Teilen und Bild gross */
 dialog{border:0;padding:0;color:var(--ink);max-width:none;max-height:none}dialog::backdrop{background:rgba(18,16,14,.55)}
@@ -223,9 +225,9 @@ const IC={
 };
 const TOP=[["geschichte","Geschichte"],["schweiz","Schweiz"],["politik","Politik und Recht"],["wirtschaft","Wirtschaft und Finanzen"],["geografie","Geografie"],["persoenlichkeiten","Persönlichkeiten"],["natur","Tiere und Pflanzen"],["klima","Klima und Wetter"],["koerper","Gesundheit"],["essen","Ernährung"],["psychologie","Psychologie"],["religion","Religion und Bräuche"],["technik","Technologie"],["ki","Künstliche Intelligenz"],["wissenschaft","Physik und Chemie"],["weltall","Weltraum"],["kunst","Kunst und Architektur"],["musik","Musik und Film"],["sprache","Sprache"],["sport","Sport"]];
 const topic=id=>(TOP.find(t=>t[0]===id)||[id,id])[1];
-const S={wt:"06:30",we:"08:30",fs:"m",sp:"1",th:"auto",mk:[],rd:[],lk:{}};
+const S={wt:"06:30",we:"08:30",fs:"m",sp:"1",th:"auto",mk:[],rd:[],lk:{},wq:[]};
 try{Object.assign(S,JSON.parse(localStorage.getItem("dailywise")||"{}"))}catch(e){}
-for(const k of ["mk","rd"])if(!Array.isArray(S[k]))S[k]=[];
+for(const k of ["mk","rd","wq"])if(!Array.isArray(S[k]))S[k]=[];
 if(!S.lk||typeof S.lk!=="object"||Array.isArray(S.lk))S.lk={};
 const save=()=>{try{localStorage.setItem("dailywise",JSON.stringify(S))}catch(e){}};
 const FS={s:"16.5px",m:"18px",l:"20.5px"};
@@ -238,8 +240,9 @@ const day=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
 const slot=d=>[0,6].includes(d.getDay())?S.we:S.wt;
 const hm=()=>new Date().toTimeString().slice(0,5);
 let ALL=[];
-const isOut=a=>{const t=iso(new Date());return a.date<t||(a.date===t&&hm()>=slot(new Date()))};
-const list=()=>ALL.filter(isOut).sort((a,b)=>a.date<b.date?1:-1);
+/* Artikel zu eigenen Fragen (wunsch) sind sofort da, der Tagesartikel ab der eingestellten Zeit. */
+const isOut=a=>{const t=iso(new Date());return a.date<t||(a.wunsch&&a.date===t)||(a.date===t&&hm()>=slot(new Date()))};
+const list=()=>ALL.filter(isOut).sort((a,b)=>a.date===b.date?(a.wunsch||0)-(b.wunsch||0):a.date<b.date?1:-1);
 const fmt=(s,o)=>(typeof s==="string"?day(s):s).toLocaleDateString("de-CH",o);
 const ago=s=>Math.round((day(iso(new Date()))-day(s))/864e5);
 const when=(s,o={day:"numeric",month:"long"})=>{const n=ago(s);return n===0?"Heute":n===1?"Gestern":fmt(s,o)};
@@ -286,15 +289,15 @@ const found=()=>{
 };
 const V={
  heute(){
-  const L=list(),a=L[0],now=new Date();
+  const L=list(),a=L.find(x=>!x.wunsch),now=new Date();
   if(!a)return head("Heute")+empty("Noch kein Artikel","Schau etwas später wieder vorbei.");
   const t=iso(now),wait=hm()<slot(now)&&a.date<t,d=new Date(now);if(!wait)d.setDate(d.getDate()+1);
-  const neu=L.slice(1).filter(x=>!isRead(x)).slice(0,4);
+  const mein=L.filter(x=>x.wunsch&&x.date===t),neu=L.filter(x=>x!==a&&!mein.includes(x)&&!isRead(x)).slice(0,4);
   return head("Heute",fmt(now,{weekday:"long",day:"numeric",month:"long"}))
    +(L.length>1?`<div class="rail" aria-label="Letzte Tage">${L.slice(0,14).map(x=>`<button class="day press${isRead(x)?"":" new"}" data-open="${esc(x.id)}" aria-label="${esc(when(x.date)+": "+x.title)}"><i>${pic({...x.images[0],alt:""})}</i>${when(x.date,{day:"numeric",month:"short"})}</button>`).join("")}</div>`:"")
    +`<section class="hero"><button class="open" data-open="${esc(a.id)}"><div class="im">${pic(a.images[0],0)}</div><div class="tx"><div class="kick"><b>${esc(topic(a.topic))}</b>${a.date===t?"":when(a.date)+" · "}${mins(a)} Lesezeit</div><h2>${esc(a.title)}</h2><p>${esc(a.short)}</p></div></button><div class="acts">${sayBtn(a)||`<button class="btn press" data-open="${esc(a.id)}">${IC.heute}<span>Lesen</span></button>`}<span class="sp"></span>${markBtn(a,"ib")}${shareBtn(a,"ib")}</div></section>
    <p class="next">Nächster Artikel ${wait?"heute":"morgen"} um ${slot(d)} Uhr</p>`
-   +jahrestag(t)+wkCard()+fresh()
+   +(mein.length?`<h2 class="sec">${mein.length>1?"Deine Fragen":"Deine Frage"}</h2>${mein.map(x=>row(x)).join("")}`:"")+jahrestag(t)+wkCard()+fresh()
    +(neu.length?`<h2 class="sec">Noch nicht gelesen${neu.length>1&&neu.some(x=>x.audio)?`<button class="all press" data-all="${neu.filter(x=>x.audio).map(x=>x.id).join()}">${IC.play}Alle anhören</button>`:""}</h2>${neu.map(x=>row(x)).join("")}`:"");
  },
  archiv(){
@@ -306,7 +309,10 @@ const V={
   return head("Themen")+`<div class="grid">${TOP.map(([id,n])=>{const k=L.filter(a=>a.topic===id).length;return `<button class="tile press" data-topic="${id}"><div class="im">${tpic(id)}</div><b>${n}</b><span>${k?k+" Artikel":"Noch kein Artikel"}</span></button>`}).join("")}</div>`;
  },
  warum(){
-  return head("Warum?")+`<section class="card wf"><textarea id="wf" rows="4" maxlength="200" aria-label="Deine Frage" enterkeyhint="done">${esc(S.wu||"Warum ")}</textarea><button class="btn press" data-wu>Artikel daraus machen</button></section><p class="note">Schreib deine Frage fertig. Am Abend entsteht daraus der Artikel für den nächsten Tag.</p><p class="note">Zum Abschicken öffnet sich GitHub, dort tippst du auf «Create». Beim ersten Mal meldest du dich an. Die Frage ist öffentlich sichtbar.</p>`;
+  const L=list().filter(a=>a.wunsch);
+  return head("Warum?")+`<section class="card wf"><label><b>Warum</b><textarea id="wf" rows="2" maxlength="180" placeholder="ist der Himmel blau?" aria-label="Deine Frage, ohne das Wort Warum" autocapitalize="none" enterkeyhint="done">${esc(S.wu||"")}</textarea></label><button class="btn press" data-wu>Artikel erstellen</button></section>`
+   +S.wq.map(w=>`<section class="card wq"><i aria-hidden="true"></i><div><b>${esc(w.t)}</b><span>${Date.now()-w.d<72e5?"Wird gerade geschrieben":"Kommt spätestens morgen"}</span></div></section>`).join("")
+   +(L.length?`<h2 class="sec">Deine Fragen</h2>${L.map(a=>row(a)).join("")}`:"");
  },
  mehr(){
   const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button data-set="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${l}</button>`).join("")}</div>`;
@@ -315,7 +321,7 @@ const V={
   <h2 class="sub">Darstellung</h2><div class="box"><div class="set">Modus${seg("th",[["auto","Auto"],["light","Hell"],["dark","Dunkel"]])}</div></div>`;
  }
 };
-/* ---------- Entdecken ---------- */
+/* ---------- Extras im Artikel und unter Heute ---------- */
 /* Heute vor Jahren */
 let TAGE={};
 const jahrestag=t=>{const x=TAGE[t.slice(5)],n=x&&+t.slice(0,4)-x.y;return n>0?`<a class="card jt press" href="${link(x.u)}" target="_blank" rel="noopener"><b>Heute vor ${n===1?"einem Jahr":n+" Jahren"}</b><p>${esc(x.t)}</p></a>`:""};
@@ -331,11 +337,29 @@ function deepBox(a){
 }
 /* Passende Artikel: zuerst die gewählten, dann jene, die auf diesen verweisen, dann das gleiche Thema */
 const passt=a=>{const L=list().filter(x=>x!==a),r=a.rel||[];return [...new Set([...r.map(i=>L.find(x=>x.id===i)),...L.filter(x=>(x.rel||[]).includes(a.id)),...L.filter(x=>x.topic===a.topic)])].filter(Boolean).slice(0,2)};
-/* Warum?: eigene Frage stellen, daraus wird ein Artikel */
-function wunsch(){
- const q=$("#wf"),t=q.value.trim().replace(/\s+/g," ").replace(/[?.!\s]+$/,"");if(t.length<12)return q.focus(),toast("Schreib deine Frage fertig");
- S.wu="";save();window.open("https://github.com/patricschnetzer1995/Dailywise/issues/new?title="+encodeURIComponent("Artikelwunsch: "+t+"?"),"_blank","noopener");
+/* Warum?: eigene Frage stellen. Sie geht als Issue ins Repo und startet dort sofort einen Lauf, siehe REDAKTION.md, Sofort-Artikel.
+   Der Schlüssel dafür liegt nur auf diesem Gerät und darf nur Issues dieses Repos schreiben. */
+const REPO="patricschnetzer1995/Dailywise";let sendet=0;
+async function wunsch(){
+ const q=$("#wf"),k=(S.wu??"").trim().replace(/\s+/g," ").replace(/^warum\b\s*/i,"").replace(/[?.!\s]+$/,"");
+ if(k.length<6)return q&&q.focus(),toast("Schreib deine Frage fertig");
+ if(!S.gh)return verbinden();if(sendet)return;
+ const t="Warum "+k+"?",b=$("[data-wu]");sendet=1;if(b)b.disabled=true;
+ try{
+  const r=await fetch(`https://api.github.com/repos/${REPO}/issues`,{method:"POST",headers:{Authorization:"Bearer "+S.gh,Accept:"application/vnd.github+json"},body:JSON.stringify({title:"Artikelwunsch: "+t})});
+  if([401,403,404].includes(r.status)){S.gh="";save();verbinden("Der Schlüssel passt nicht. Hol dir einen neuen.");return}
+  if(!r.ok)throw 0;
+  S.wq.unshift({t,n:(await r.json()).number,d:Date.now()});S.wu="";save();document.activeElement?.blur();if(st.v==="warum"&&!st.a)render(1);
+ }catch(e){toast("Keine Verbindung. Versuch es nochmals.")}
+ finally{sendet=0;const b=$("[data-wu]");if(b)b.disabled=false}
 }
+function verbinden(t="Damit deine Frage sofort zum Artikel wird, braucht die App einmal einen Schlüssel von GitHub."){
+ const d=$("#sh"),u="https://github.com/settings/personal-access-tokens/new?"+new URLSearchParams({name:"Warum App",target_name:REPO.split("/")[0],expires_in:"366",issues:"write"});
+ d.className="w";d.innerHTML=`<h3>Einmal verbinden</h3><p>${esc(t)}</p><a class="btn s press" style="margin:0;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener"><span>Schlüssel holen</span></a><input id="ghK" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Schlüssel einfügen" aria-label="Schlüssel einfügen"><button class="btn press" id="ghS"><span>Verbinden</span></button>`;if(!d.open)d.showModal();
+}
+function schluessel(){const k=$("#ghK").value.trim();if(!/^(github_pat_|ghp_)\w{20,}$/.test(k))return toast("Das ist kein gültiger Schlüssel"),$("#ghK").focus();S.gh=k;save();$("#sh").close();wunsch()}
+/* Ist der Artikel zu einer Frage da, verschwindet sie aus der Warteliste. */
+function eingetroffen(){const n=S.wq.length;S.wq=S.wq.filter(w=>!ALL.some(a=>a.wunsch===w.n));if(S.wq.length<n){save();toast("Dein Artikel ist da");return 1}}
 const SEITEN={woche:()=>weekPage()};
 
 /* Auffrischen: höchstens eine Frage am Tag */
@@ -537,6 +561,7 @@ document.addEventListener("click",e=>{
  if(c("[data-deep]")){const d=c(".deep"),on=d.classList.toggle("a");$(".hd",d).setAttribute("aria-expanded",on);$(".in",d).hidden=!on;return}
  if(t=c("[data-go]")){go(t.dataset.go,1);return}
  if(c("[data-wu]")){wunsch();return}
+ if(c("#ghS")){schluessel();return}
  if(c("#shB")){sharePic();return}
  if(c("#shL")){const a=ALL.find(x=>x.id===$("#sh").dataset.id);if(a)shareLink(a);return}
  if(t=c("[data-tab]")){const v=t.dataset.tab;if(location.hash.slice(1)===v||(!location.hash&&v==="heute"))scrollTo({top:0,behavior:"smooth"});else{if(v==="archiv"){st.f="alle";st.q=""}go(v,1)}return}
@@ -567,8 +592,8 @@ document.addEventListener("error",e=>{const m=e.target;if(m.tagName!=="IMG")retu
 let sig="";fetch("tage.json").then(r=>r.json()).then(t=>{TAGE=t;if(!st.a&&!st.w&&!st.t&&st.v==="heute"&&ALL.length)render(1)}).catch(()=>{});
 async function load(first){
  try{const r=await fetch("articles.json",{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();
-  ALL=JSON.parse(t);const s=t.length+"|"+list().map(a=>a.id).join();
-  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route()}else if(s!==sig&&!st.a&&!st.w&&!["mehr","warum"].includes(st.v)&&document.activeElement?.id!=="q")render(1);sig=s;
+  ALL=JSON.parse(t);const s=t.length+"|"+list().map(a=>a.id).join(),da=eingetroffen();
+  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route()}else if(s!==sig&&!st.a&&!st.w&&(st.v!=="warum"||da)&&st.v!=="mehr"&&!["q","wf"].includes(document.activeElement?.id))render(1);sig=s;
  }catch(e){if(first)view.innerHTML=head("Warum?")+`<div class="empty"><b>Keine Verbindung</b>Die Artikel konnten nicht geladen werden.<br><button class="btn" style="margin:18px auto 0;padding:0 22px" onclick="location.reload()">Nochmals versuchen</button></div>`}
  if(first){const s=$("#splash");setTimeout(()=>{s.classList.add("go");setTimeout(()=>s.remove(),380)},250)}
 }
