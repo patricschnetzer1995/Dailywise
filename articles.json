@@ -2,28 +2,34 @@
 {"id":"japan-arbeit",
 "date":"2026-12-26",
 "wunsch":12,
-"entwurf":true,
 "topic":"wirtschaft",
 "title":"Warum arbeiten Japaner so viel?",
 "short":"Weil Überstunden in Japan lange der Preis für eine sichere Stelle waren. Im Durchschnitt arbeiten Japaner heute aber weniger als Amerikaner.",
 "images":[
-{"src": "art/thema-wirtschaft.webp", "alt": "Themenbild Wirtschaft und Finanzen", "cap": "Der Artikel gehört zum Thema Wirtschaft und Finanzen."}
-],
+{"src": "art/japan-arbeit-1.webp", "alt": "Ein Angestellter mit Hemd und Krawatte sitzt abends zwischen Papierstapeln am Laptop, im Fenster leuchtet Tokio", "cap": "Abends um sieben im Büro: In Japan bleiben manche sitzen, weil die anderen auch noch da sind."},
+{"src": "art/japan-arbeit-2.webp", "alt": "Eine Waage im Gleichgewicht mit einer Uhr auf der linken und einem Vertrag auf der rechten Schale", "cap": "Der alte Tausch: Wer Überstunden leistet, bekommt dafür eine sichere Stelle."},
+{"src": "art/japan-arbeit-3.webp", "alt": "Drei Säulen: Japan 1985 mit 2093, Japan 2024 mit 1617 und die USA 2024 mit 1796 Stunden", "cap": "Arbeitsstunden pro Person und Jahr: Japan liegt heute im Durchschnitt unter den USA."}],
 "body":[
 {"p": "Stell dir ein Büro in Tokio vor, abends um sieben. Die Arbeit wäre eigentlich erledigt, doch der Chef sitzt noch am Pult. Also bleiben alle sitzen. In Japan gibt es dafür ein eigenes Wort: Tsukiai Zangyo, Überstunden aus Rücksicht auf die anderen.[1]"},
 {"h": "Der Tausch: Sicherheit gegen Zeit"},
 {"p": "Der wichtigste Grund ist aber kein Gefühl, sondern ein System. In den 1950er-Jahren verbreitete sich in Japan die langfristige Anstellung.[2] Firmen vermeiden es, in schlechten Zeiten Leute zu entlassen. Dafür stellen sie in guten Zeiten nicht einfach neue ein, sondern lassen die eigenen länger arbeiten. Die Überstunden sind ein Puffer. Wer sie leistet, bekommt dafür eine sichere Stelle.[1]"},
+{"fig": 1},
 {"h": "Nie richtig fertig"},
 {"p": "Dazu kommt, wie die Arbeit verteilt ist. Viele Angestellte haben keine klar begrenzte Aufgabe, sondern sollen vieles können. Darum ist schwer zu sagen, wann man fertig ist. Bei der Beurteilung zählt oft nicht nur das Ergebnis, sondern auch Fleiss und Einsatz.[1]"},
 {"p": "In einer Umfrage von 2011 nannten 64 Prozent der Befragten einfach zu viel Arbeit als Grund für Überstunden. Nur rund 10 Prozent sagten, sie könnten schlecht gehen, solange andere noch arbeiten.[1]"},
 {"p": "Auch das Gesetz half lange wenig. Schloss eine Firma eine Vereinbarung mit den Angestellten ab, blieben Überstunden ohne Strafe. Verbindliche Obergrenzen mit Strafen gelten erst seit 2019, für einige Berufe sogar erst seit 2024.[3]"},
 {"h": "Stimmt das Bild überhaupt noch?"},
 {"p": "Nur zum Teil. 1985 arbeiteten Erwerbstätige in Japan im Schnitt 2093 Stunden pro Jahr. 2024 waren es noch 1617, in den USA dagegen 1796. Ganz genau vergleichen lassen sich die Länder mit diesen Zahlen allerdings nicht.[4]"},
+{"fig": 2},
 {"p": "Der Durchschnitt täuscht aber. Er sank zu einem grossen Teil, weil mehr Menschen Teilzeit arbeiten.[3] Vollzeitangestellte kamen 2023 immer noch auf 1962 Stunden.[5] Im gleichen Jahr arbeiteten 15 Prozent der Japaner mindestens 49 Stunden pro Woche. In Deutschland waren es knapp 5 Prozent.[3]"},
 {"h": "Ein Wort für den Tod"},
-{"p": "Wie ernst das Problem ist, zeigt ein anderes Wort: Karoshi, Tod durch Überarbeitung. Forscher verwendeten es 1978 zum ersten Mal. Das Risiko für einen Hirnschlag steigt, wenn jemand mehr als 45 Überstunden im Monat macht.[6] Trotzdem lockerte die Regierung im September 2026 die Aufsicht über Überstunden, auch weil Arbeitskräfte fehlen.[7]"}
-],
+{"p": "Wie ernst das Problem ist, zeigt ein anderes Wort: Karoshi, Tod durch Überarbeitung. Forscher verwendeten es 1978 zum ersten Mal. Das Risiko für einen Hirnschlag steigt, wenn jemand mehr als 45 Überstunden im Monat macht.[6] Trotzdem lockerte die Regierung im September 2026 die Aufsicht über Überstunden, auch weil Arbeitskräfte fehlen.[7]"}],
 "tell":"In Japan gibt es ein eigenes Wort für Überstunden, die man nur macht, weil der Chef noch da ist.",
+"deep":{"body": [{"h": "Schlafen im Dienst"}, {"p": "Wer in Japan in einer Sitzung einnickt, muss sich nicht unbedingt schämen. Dafür gibt es das Wort Inemuri. Es bedeutet ungefähr anwesend sein und dabei schlafen. Ein Nickerchen kann sogar als Zeichen gelten, dass sich jemand besonders einsetzt."}, {"p": "Die Forscherin Brigitte Steger hat das untersucht und nennt feste Regeln. Man sitzt aufrecht, senkt den Kopf und muss sofort wieder mitreden können. Unter den Tisch legen darf man sich nicht. Auch der Rang zählt. Ältere und Vorgesetzte dürfen es eher als Neulinge, denn diese müssen zeigen, dass sie wach und dabei sind."}, {"h": "Der Freitag, den kaum jemand nahm"}, {"p": "Im Februar 2017 führte Japan den Premium Friday ein. Einmal im Monat sollten Angestellte am Freitag schon um 15 Uhr gehen, sich erholen und Geld ausgeben. Beim ersten Mal gingen laut einer Umfrage nur 3,7 Prozent früher. Von den anderen sagten fast neun von zehn, sie hätten noch Arbeit."}, {"h": "Der Fall, der das Land aufrüttelte"}, {"p": "Am Weihnachtstag 2015 nahm sich Matsuri Takahashi das Leben. Sie war 24 Jahre alt und arbeitete bei Dentsu, einer grossen Werbeagentur. Im Oktober hatte sie 105 Überstunden gemacht. Der Staat anerkannte ihren Tod als Folge von Überarbeitung."}, {"p": "Ein Gericht in Tokio verurteilte die Firma 2017 wegen illegaler Überstunden. Die Busse betrug umgerechnet rund 4400 Dollar. Der Fall löste im ganzen Land eine Debatte aus. Ein Jahr nach dem Urteil beschloss Japan die ersten verbindlichen Obergrenzen für Überstunden."}], "sources": [{"t": "Inemuri, The Japanese Art of Sleeping at Work", "s": "Amusing Planet, 2018", "u": "https://www.amusingplanet.com/2018/09/inemuri-japanese-art-of-sleeping-at-work.html"}, {"t": "Napping in public? In Japan, that's a sign of diligence", "s": "Malay Mail, 2016", "u": "https://www.malaymail.com/news/life/2016/12/26/napping-in-public-in-japan-thats-a-sign-of-diligence/1279759"}, {"t": "Japan tries to get workers to duck out of work early", "s": "Global Voices, 2017", "u": "https://globalvoices.org/2017/03/06/japan-tries-to-get-workers-to-duck-out-of-work-early-with-poor-results/"}, {"t": "Japan ad agency Dentsu fined for making employees do too much overtime", "s": "The Star, 2017", "u": "https://www.thestar.com.my/business/business-news/2017/10/06/japan-ad-agency-dentsu-fined-for-making-employees-do-too-much-overtime/"}, {"t": "Karoshi", "s": "Wikipedia", "u": "https://en.wikipedia.org/wiki/Karoshi"}, {"t": "Current State of Working Hours and Work Style Reform in Japan", "s": "Japanisches Institut für Arbeitsforschung JILPT, 2025", "u": "https://www.jil.go.jp/english/jli/documents/2025/054-05.pdf"}]},
+"words":[
+{"w": "Erwerbstätige", "e": "Alle, die für Lohn oder Gewinn arbeiten, also Angestellte und Selbständige, Vollzeit und Teilzeit."},
+{"w": "Obergrenzen", "e": "In Japan sind in der Regel höchstens 45 Überstunden im Monat und 360 im Jahr erlaubt. Mit einer Sondervereinbarung sind es bis zu 720 im Jahr."},
+{"w": "Hirnschlag", "e": "Ein Teil des Gehirns bekommt plötzlich kein Blut mehr oder es blutet hinein. Anderes Wort: Schlaganfall."}],
 "more":{"t": "Japan: Arbeiten bis zum Umfallen", "s": "DGB Bildungswerk", "u": "https://bildung.dgb-bildungswerk.de/weltweit/japan-arbeiten-bis-zum-umfallen"},
 "sources":[
 {"t": "Why do the Japanese Work Long Hours?", "s": "Japanisches Institut für Arbeitsforschung JILPT, 2019", "u": "https://www.jil.go.jp/english/jli/documents/2019/018-04.pdf"},
@@ -32,15 +38,17 @@
 {"t": "Arbeitsstunden pro Person im Ländervergleich, nach Daten der OECD", "s": "Japanisches Institut für Arbeitsforschung JILPT, 2026", "u": "https://www.jil.go.jp/kokunai/statistics/databook/2026/06/d2026_6T-01.pdf"},
 {"t": "White Paper on Overwork in Japan", "s": "Nippon.com, 2024", "u": "https://www.nippon.com/en/japan-data/h02171/white-paper-on-overwork-in-japan-shows-record-rise-in-recognized-work-related-mental-healt.html"},
 {"t": "Prevention and future issues of karoshi and suicide by overwork in Japan", "s": "Nationales Institut für öffentliche Gesundheit, Japan, 2024", "u": "https://www.niph.go.jp/journal/data/73-1/202473010003.pdf"},
-{"t": "Japan to relax overtime regulation", "s": "AFP in The Korea Times, 2026", "u": "https://www.koreatimes.co.kr/world/20260901/japan-to-relax-overtime-regulation-under-workaholic-pm"}
-],
-"aussprache":{"Tsukiai Zangyo": "Zuki-ai Sangjo", "Karoshi": "Karoschi", "USA": "U Es A"},
+{"t": "Japan to relax overtime regulation", "s": "AFP in The Korea Times, 2026", "u": "https://www.koreatimes.co.kr/world/20260901/japan-to-relax-overtime-regulation-under-workaholic-pm"}],
+"rel":[
+"zuschauer",
+"inflation"],
+"aussprache":{"Tsukiai Zangyo": "Zuki-ai Sangjo", "Karoshi": "Karoschi", "USA": "U Es A", "Premium Friday": "Premium Fraidei", "Matsuri Takahashi": "Matsuri Takahaschi"},
 "talk":"Was wäre dir lieber: eine sichere Stelle mit vielen Überstunden oder mehr Freizeit mit mehr Risiko, und warum?",
 "quiz":[
 {"q": "Warum waren Überstunden für japanische Firmen lange so praktisch?", "a": ["Sie waren von der Steuer befreit", "Sie ersetzten neue Stellen in guten Zeiten", "Sie waren vom Gesetz vorgeschrieben"], "r": 1, "e": "Die Firmen liessen die eigenen Leute länger arbeiten und mussten dafür in schlechten Zeiten weniger entlassen."},
 {"q": "Warum sank die durchschnittliche Arbeitszeit in Japan so stark?", "a": ["Weil Vollzeitstellen verboten wurden", "Weil alle nur noch vier Tage arbeiten", "Weil mehr Menschen Teilzeit arbeiten"], "r": 2, "e": "Teilzeit drückt den Durchschnitt, die Arbeitszeit der Festangestellten änderte sich seit den 2000er-Jahren wenig."},
-{"q": "Was bedeutet das japanische Wort Karoshi?", "a": ["Tod durch Überarbeitung", "Anstellung auf Lebenszeit", "Ausflug mit der Firma"], "r": 0, "e": "Das Wort steht für Menschen, die an den Folgen von zu viel Arbeit sterben."}
-]},
+{"q": "Was bedeutet das japanische Wort Karoshi?", "a": ["Tod durch Überarbeitung", "Anstellung auf Lebenszeit", "Ausflug mit der Firma"], "r": 0, "e": "Das Wort steht für Menschen, die an den Folgen von zu viel Arbeit sterben."}]},
+
 {"id":"ruanda",
 "date":"2026-12-28",
 "topic":"geschichte",

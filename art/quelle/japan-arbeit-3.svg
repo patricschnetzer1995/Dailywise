@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="wirtschaft">
+<ellipse cx="500" cy="640" rx="350" ry="16" fill="#5f4837" opacity=".18" filter="url(#weich)"/>
+<g filter="url(#gross)"><rect x="182" y="149.5" width="156" height="460.5" rx="12" fill="#a3604a"/><rect x="422" y="254.3" width="156" height="355.7" rx="12" fill="#c78468"/><rect x="662" y="214.9" width="156" height="395.1" rx="12" fill="#5b879b"/></g>
+<g filter="url(#klein)"><rect x="150" y="606" width="700" height="14" rx="7" fill="#95745a"/></g>
+<text x="260" y="130" text-anchor="middle" font-size="46" fill="#2f3133">2093</text><text x="260" y="664" text-anchor="middle" font-size="34" fill="#2f3133">Japan</text><text x="260" y="704" text-anchor="middle" font-size="30" fill="#777a7d">1985</text><text x="500" y="234" text-anchor="middle" font-size="46" fill="#2f3133">1617</text><text x="500" y="664" text-anchor="middle" font-size="34" fill="#2f3133">Japan</text><text x="500" y="704" text-anchor="middle" font-size="30" fill="#777a7d">2024</text><text x="740" y="195" text-anchor="middle" font-size="46" fill="#2f3133">1796</text><text x="740" y="664" text-anchor="middle" font-size="34" fill="#2f3133">USA</text><text x="740" y="704" text-anchor="middle" font-size="30" fill="#777a7d">2024</text>
+</svg>
