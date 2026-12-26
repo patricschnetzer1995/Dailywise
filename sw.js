@@ -1,7 +1,7 @@
-const C="dailywise-2";
+const C="dailywise-3";
 const THEMEN=["geschichte","schweiz","geografie","persoenlichkeiten","natur","koerper","psychologie","technik","weltall","wirtschaft","alltag","kunst","essen","sprache"];
 const CORE=["./","articles.json","icon-192.png","fonts/inter.woff2","fonts/serif.woff2",...THEMEN.map(t=>`art/thema-${t}.webp`)].map(p=>new URL(p,self.registration.scope).href);
-self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)).catch(()=>{}))});
+self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:"reload"})))).catch(()=>{}))});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("dailywise-")&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const put=(k,s)=>{if(s.ok){const c=s.clone();caches.open(C).then(x=>x.put(k,c))}return s};
 self.addEventListener("fetch",e=>{

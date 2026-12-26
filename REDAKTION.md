@@ -11,7 +11,7 @@ Der Lauf findet am Abend statt und schreibt den Artikel für den nächsten Tag. 
 6. Aufnahme machen: `python3 -m venv /tmp/stimme && /tmp/stimme/bin/pip -q install supertonic==1.3.1 num2words`, dann `/tmp/stimme/bin/python tools/stimme.py`. Dauert ein paar Minuten und vertont alle Artikel ohne Aufnahme. Klappt es nicht, den Artikel ohne Aufnahme veröffentlichen und das am Schluss melden; der nächste Lauf holt sie nach.
 7. `python3 tools/pruefen.py` muss ohne Fehler durchlaufen. Dann direkt auf `main` pushen: `articles.json`, die neuen Dateien in `art/`, `art/quelle/` und `audio/`.
 
-Bestehende Artikel nie löschen.
+Bestehende Artikel nie löschen, ausser es wird ausdrücklich verlangt.
 
 ## Thema
 Das Thema ist zufällig, damit man nie weiss, was kommt. Kein Wochenplan.
@@ -22,23 +22,40 @@ Das Thema ist zufällig, damit man nie weiss, was kommt. Kein Wochenplan.
 - `wirtschaft`: Wirtschaft und Finanzen, zum Beispiel wie Zinsen, Marken oder Preise funktionieren
 - `alltag`: Dinge, die man jeden Tag sieht oder braucht und nie hinterfragt hat
 
-Massstab: Wissen, das im Gespräch interessant macht. Eine überraschende, konkrete Frage. Keine Standardbeispiele, kein Sport, keine Tagespolitik, nichts, was schon in `articles.json` steht. Nicht jeder Titel muss mit "Warum" beginnen.
+`thema.py` lost nur das Themengebiet aus. Die Frage dazu wählt der Lauf selbst, und zwar sorgfältig. Zuerst fünf Fragen notieren, dann die beste nehmen.
+
+Es gibt zwei Sorten, die sich abwechseln sollen:
+1. **Sollte man eigentlich wissen:** Alle kennen den Begriff oder die Sache, aber kaum jemand kann sie erklären. Beispiele: Warum hat der Februar 28 Tage? Warum ist die Schweiz neutral? Was passiert, wenn es keine Bienen mehr gibt? Nicht zu simpel: Die Antwort muss mehr enthalten, als die meisten aus der Schule kennen.
+2. **Fun Fact:** eine wahre Geschichte, die man sofort weitererzählen will. Beispiel: Warum macht eine Staatsgrenze einen Haken um einen Leuchtturm? Nicht zu beliebig: Sie muss sich mit etwas Bekanntem verbinden (Länder, Grenzen, Geld, Essen, berühmte Menschen, Alltag) und etwas über die Welt erklären.
+
+Eine Frage taugt, wenn alle vier Punkte stimmen:
+- Man versteht sie sofort, ohne Vorwissen und ohne Erklärung.
+- Man will die Antwort wissen und denkt danach "das wusste ich nicht" oder "das hätte ich wissen müssen".
+- Man kann beim Znacht darüber reden oder diskutieren.
+- Sie hat mit dem eigenen Leben oder mit etwas zu tun, das alle kennen.
+
+Nicht geeignet sind Kuriositäten ohne Bezug und Fragen, die sich niemand stellt. Beispiele, die nicht gut ankamen: Warum malen Forscher Kühen Zebrastreifen auf? Warum meldete man den Bienen den Tod des Imkers? Warum mietete man im 18. Jahrhundert eine Ananas?
+
+Kein Sport, nichts, was schon in `articles.json` steht. Tagespolitik nur als kurzer Bezug, sachlich und ohne Partei zu ergreifen. Nicht jeder Titel muss mit "Warum" beginnen.
 
 ## Text
 - Deutsch in Schweizer Schreibweise (ss statt ß), gerade Anführungszeichen, nicht gendern, keine Namen des Lesers.
 - 300 bis 450 Wörter, höchstens 3 Minuten. Kurze Absätze, 3 bis 4 Zwischentitel, ganze Sätze (der Text wird auch gesprochen). Keine Emojis, keine Aufzählungen.
 - Nur Aussagen, die in einer geöffneten Quelle stehen. Widersprechen sich Quellen, die Unsicherheit nennen oder die Aussage weglassen.
 - Jede Tatsache bekommt eine Quellennummer, z. B. `[1]`. Mindestens 3 Quellen, darunter möglichst eine Fachquelle (Studie, Museum, Behörde).
+- Zahlen, die sich ändern (Teuerung, Einwohner, Rekorde, Abstimmungen), auf den neusten Stand prüfen und das Datum nennen.
 - `more`: genau ein Link zum Vertiefen, möglichst auf Deutsch.
 
 ## Bilder
-Keine Fotos und keine Bilder aus dem Internet. Jeder Artikel bekommt drei eigene Zeichnungen im gleichen sanften Stil wie die Themenbilder. Vor dem Zeichnen zwei, drei Quellen in `art/quelle/` lesen und die fertigen Bilder dazu ansehen, zum Beispiel `ananas-1`, `bienen-trauer-1` und `thema-natur`.
+Keine Fotos und keine Bilder aus dem Internet. Jeder Artikel bekommt drei eigene Zeichnungen im gleichen sanften Stil wie die Themenbilder. Vor dem Zeichnen zwei, drei Quellen in `art/quelle/` lesen und die fertigen Bilder dazu ansehen, zum Beispiel `bienen-1`, `bienen-2`, `neutralitaet-1`, `maerket-4` und `thema-kunst`.
 
 - Bild 1 zeigt den Gegenstand des Artikels gross und auf einen Blick. Bild 2 und 3 zeigen je einen anderen Moment aus dem Text, nicht nochmals dasselbe.
 - Grundgerüst: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="natur">…</svg>`. Hintergrund, Licht und Schatten setzt `tools/bilder.mjs`, also keinen Hintergrund zeichnen.
-- Flache, runde, einfache Formen ohne Umrisslinien. Ein Hauptmotiv, wenig Beiwerk, viel Luft. Das Motiv liegt zwischen x 150 und 850 sowie y 80 und 720, weil Listen und Kacheln quadratisch zuschneiden.
+- **So, wie es wirklich aussieht.** Der Stil ist sanft, der Inhalt stimmt: richtige Proportionen, richtige Anzahl Beine, Blätter oder Säulen, typische Farben und die Einzelheiten, an denen man die Sache erkennt. Vor dem Zeichnen nachlesen, wie sie aussieht. Bekannte Bauten und Orte müssen erkennbar sein. Lieber ein einfacheres Motiv genau als ein schwieriges falsch. Grössenvergleiche massstäblich zeichnen, sonst in der Bildlegende sagen, dass sie es nicht sind.
+- **Karten und Globen nie von Hand zeichnen,** immer mit `tools/karte.mjs` aus echten Geodaten (Aufruf im Kopf der Datei). Namen auf Deutsch mit `--name` oder `--punkt`. Gibt es für einen sehr kleinen Ort keine Daten, eine gemeinfreie Karte als Vorlage nehmen oder keine Karte zeigen.
+- Flache, runde Formen ohne Umrisslinien. Ein Hauptmotiv, wenig Beiwerk, viel Luft. Das Motiv liegt zwischen x 150 und 850 sowie y 80 und 720, weil Listen und Kacheln quadratisch zuschneiden.
 - Zusammengehörige Teile in eine Gruppe mit `filter="url(#gross)"`, Kleinteile mit `filter="url(#klein)"`. Das gibt ihnen Volumen und Schatten. Verschieben und Drehen immer in einer inneren Gruppe, nicht auf der Gruppe mit dem Filter. Steht etwas am Boden: eine Ellipse in `#5f4837` mit `opacity=".22"` und `filter="url(#weich)"` darunter.
-- Nur Farben aus `FARBEN` in `tools/bilder.mjs`. Kein Text im Bild. Menschen ohne Gesichtszüge, echte Personen nur über Kleidung, Haltung und Gegenstände andeuten.
+- Nur Farben aus `FARBEN` in `tools/bilder.mjs`. Text im Bild nur für Namen auf Karten, Zahlen und kurze Beschriftungen, mindestens 28 gross (`class="serif"` für die Buchschrift), innerhalb von x 150 bis 850. Menschen ohne Gesichtszüge, echte Personen nur über Kleidung, Haltung und Gegenstände andeuten.
 - `cap` erklärt, was man sieht, in einem Satz. Nichts zeigen, was dem Text widerspricht.
 
 ## Aufnahme

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="schweiz">
+<ellipse cx="500" cy="712" rx="290" ry="24" fill="#5f4837" opacity="0.22" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M396,80 L640,104 L604,440 L360,416Z" fill="#fffdf8"/></g>
+<g transform="translate(418,144) rotate(5.6)"><text x="0" y="0" font-size="30" fill="#2f3133">Stimmzettel</text><rect x="0" y="30" width="190" height="9" rx="4" fill="#bcb6aa"/><rect x="0" y="54" width="160" height="9" rx="4" fill="#bcb6aa"/><rect x="0" y="78" width="176" height="9" rx="4" fill="#bcb6aa"/><rect x="0" y="120" width="186" height="76" rx="6" fill="none" stroke="#777a7d" stroke-width="5"/></g>
+<g filter="url(#gross)"><path d="M250,400 L750,400 L800,440 L200,440Z" fill="#bcb6aa"/></g>
+<path d="M330,412 L670,412 L684,428 L316,428Z" fill="#2f3133"/>
+<clipPath id="sl"><path d="M0,0 H1000 V422 H0Z"/></clipPath>
+<g clip-path="url(#sl)"><path d="M396,80 L640,104 L604,440 L360,416Z" fill="#fffdf8" opacity="0"/></g>
+<g filter="url(#gross)"><path d="M200,436 L800,436 L784,700 Q782,712 768,712 L232,712 Q218,712 216,700Z" fill="#5b879b"/></g>
+<g filter="url(#klein)"><path d="M440,500 h120 v84 q0,62 -60,88 q-60,-26 -60,-88Z" fill="#a3604a"/><path d="M487,522 h26 v34 h34 v26 h-34 v42 h-26 v-42 h-34 v-26 h34Z" fill="#fffdf8"/></g>
+</svg>
