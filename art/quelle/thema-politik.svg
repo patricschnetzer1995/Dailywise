@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="politik">
+<ellipse cx="500" cy="694" rx="270" ry="24" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><g transform="rotate(-5 500 260)"><rect x="390" y="100" width="220" height="300" rx="10" fill="#fffdf8"/></g></g>
+<g transform="rotate(-5 500 260)" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="424" y="150" width="46" height="46" rx="8" stroke="#28527a" stroke-width="9"/><path d="M434,172 L446,184 L474,146" stroke="#a3604a" stroke-width="13"/><path d="M496,173 H576" stroke="#bcb6aa" stroke-width="12"/><rect x="424" y="222" width="46" height="46" rx="8" stroke="#28527a" stroke-width="9"/><path d="M496,245 H560" stroke="#bcb6aa" stroke-width="12"/></g>
+<g filter="url(#gross)"><path d="M270,376 H730 L710,684 H290Z" fill="#5b879b"/></g>
+<g filter="url(#klein)"><path d="M256,326 H372 V344 H628 V326 H744 Q752,326 752,334 V384 Q752,392 744,392 H256 Q248,392 248,384 V334 Q248,326 256,326Z" fill="#28527a"/></g>
+<g filter="url(#klein)"><circle cx="500" cy="536" r="74" fill="#f6f1e7"/></g><path d="M466,538 L492,564 L538,508" fill="none" stroke="#28527a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

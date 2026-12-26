@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#f6f5f2">
 <meta name="color-scheme" content="light dark">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 <link rel="icon" href="icon-192.png">
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -74,7 +74,7 @@ h1,h2,h3,p,figure,ol{margin:0;padding:0}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
 /* Themen */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:20px 14px;margin-top:8px}
-.tile{display:block}.tile .im{aspect-ratio:1;border-radius:24px}
+.tile{align-self:start;display:block}.tile .im{aspect-ratio:1;border-radius:24px}
 .tile b{display:block;font-size:15px;font-weight:600;letter-spacing:-.008em;margin:10px 3px 0;line-height:1.3}
 .tile span{display:block;font-size:13px;color:var(--muted);margin:1px 3px 0}
 .thead{margin:0 -18px;position:relative}.thead .im{aspect-ratio:16/11}
@@ -211,7 +211,7 @@ const IC={
  ok:ic('<path d="M5 12.500l4.500 4.500L19 7.500"/>'),next:`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5.600v12.800a1 1 0 0 0 1.500.86L16 13.500v4.700a1.200 1.200 0 0 0 2.400 0V5.800a1.200 1.200 0 0 0-2.400 0v4.700L6.500 4.740A1 1 0 0 0 5 5.600z"/></svg>`,
  mehr:ic('<path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.600"/><circle cx="8" cy="16" r="2.600"/>')
 };
-const TOP=[["geschichte","Geschichte"],["schweiz","Schweiz"],["geografie","Welt und Länder"],["persoenlichkeiten","Persönlichkeiten"],["natur","Natur und Tiere"],["koerper","Körper und Medizin"],["psychologie","Psychologie"],["technik","Technik und Erfindungen"],["weltall","Weltall"],["wirtschaft","Wirtschaft und Finanzen"],["alltag","Alltag"],["kunst","Kunst und Architektur"],["essen","Essen und Trinken"],["sprache","Sprache und Bräuche"]];
+const TOP=[["geschichte","Geschichte"],["schweiz","Schweiz"],["politik","Politik und Recht"],["wirtschaft","Wirtschaft und Finanzen"],["geografie","Geografie"],["persoenlichkeiten","Persönlichkeiten"],["natur","Tiere und Pflanzen"],["klima","Klima und Wetter"],["koerper","Gesundheit"],["essen","Ernährung"],["psychologie","Psychologie"],["religion","Religion und Bräuche"],["technik","Technologie"],["ki","Künstliche Intelligenz"],["wissenschaft","Physik und Chemie"],["weltall","Weltraum"],["kunst","Kunst und Architektur"],["musik","Musik und Film"],["sprache","Sprache"],["sport","Sport"]];
 const topic=id=>(TOP.find(t=>t[0]===id)||[id,id])[1];
 const S={wt:"06:30",we:"08:30",fs:"m",sp:"1",th:"auto",mk:[],rd:[],lk:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem("dailywise")||"{}"))}catch(e){}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="religion">
+<ellipse cx="500" cy="700" rx="220" ry="24" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#weich)"><circle cx="500" cy="196" r="110" fill="#cfa863" opacity=".3"/></g>
+<g filter="url(#gross)"><path d="M640,590 a62,62 0 1 1 0,90" fill="none" stroke="#95745a" stroke-width="26"/><path d="M300,612 H700 Q690,690 610,690 H390 Q310,690 300,612Z" fill="#95745a"/><rect x="410" y="556" width="180" height="64" rx="14" fill="#cfa863"/></g>
+<g filter="url(#gross)"><path d="M426,322 Q500,296 574,322 V572 Q500,592 426,572Z" fill="#f6f1e7"/><path d="M426,322 Q500,350 574,322 V410 q-14,34 -26,0 V372 q-14,-22 -28,0 V350 H426Z" fill="#fffdf8"/></g>
+<path d="M500,330 V276" stroke="#2f3133" stroke-width="9" stroke-linecap="round"/>
+<g filter="url(#klein)"><path d="M500,108 Q566,206 552,250 Q538,296 500,296 Q462,296 448,250 Q434,206 500,108Z" fill="#cfa863"/><path d="M500,190 Q530,240 524,262 Q516,284 500,284 Q484,284 476,262 Q470,240 500,190Z" fill="#fffdf8"/></g>
+</svg>

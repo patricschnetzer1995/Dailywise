@@ -19,7 +19,7 @@ for a in A:
     if a["topic"] not in THEMEN: f("Thema unbekannt")
     text = " ".join([a["title"], a["short"], a["tell"]] + [b.get("p", b.get("h", "")) for b in a["body"]] + [i["alt"] + i["cap"] for i in a["images"]] + [a["talk"]] + [x for q in a["quiz"] for x in (q["q"], q["e"], *q["a"])])
     n = len(re.sub(r"\[\d+\]", "", " ".join(b.get("p", "") for b in a["body"])).split())
-    unten = 290 if a["date"] > "2026-12-27" else 200  # die ersten Artikel sind kürzer
+    unten = 200 if a["id"] in ("bienen", "februar", "maerket") else 290  # die ersten Artikel sind kürzer
     if not unten <= n <= 460: f(f"{n} Wörter im Haupttext, erlaubt sind {unten} bis 460")
     if re.search("[ß„“”«»]", text): f("ß oder falsche Anführungszeichen")
     q = {int(x) for x in re.findall(r"\[(\d+)\]", text)}
