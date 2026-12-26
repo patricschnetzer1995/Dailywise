@@ -84,8 +84,12 @@ class Gehoer:
         x = np.interp(np.linspace(0, len(w) - 1, n), np.arange(len(w)), w).astype(np.float32)
         gehoert, zeit = [], []
         for s in self.schreiber.transcribe(x, language="de", beam_size=3, word_timestamps=True, condition_on_previous_text=False)[0]:
+            W = []  # "90" und "%" oder "42" und ",195" kommen getrennt, gehören aber zusammen
             for u in s.words:
-                for y in re.findall(r"[^\W\d_]+", ausschreiben(u.word.strip())): gehoert.append(y); zeit.append((u.start, u.end))
+                if W and not u.word.startswith(" "): W[-1][0] += u.word; W[-1][2] = u.end
+                else: W.append([u.word.strip(), u.start, u.end])
+            for wort, von, bis in W:
+                for y in re.findall(r"[^\W\d_]+", ausschreiben(wort)): gehoert.append(y); zeit.append((von, bis))
         soll = re.findall(r"[^\W\d_]+", text)
         if not gehoert: return soll, []
         A, B = self.lautschrift(soll, laute), self.lautschrift(gehoert)
