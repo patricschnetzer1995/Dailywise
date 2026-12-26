@@ -131,4 +131,4 @@ Ein Eintrag vorne in `articles.json` (Artikel zu eigenen Fragen haben zusätzlic
      "talk":"Frage fürs Gespräch?",
      "quiz":[{"q":"Frage?","a":["Antwort A","Antwort B","Antwort C"],"r":0,"e":"Erklärung in einem Satz."}]}
 
-`fig` zeigt auf die Position in `images`; 0 ist das Titelbild und kommt im Text nicht vor. `audio` trägt `tools/stimme.py` selbst ein. `id` nur Kleinbuchstaben, Ziffern und Bindestriche, nicht `heute`, `archiv`, `themen`, `warum`, `mehr`, `woche` und nicht mit `t-` oder `d-` am Anfang.
+`fig` zeigt auf die Position in `images`; 0 ist das Titelbild und kommt im Text nicht vor. `audio` trägt `tools/stimme.py` selbst ein. `id` nur Kleinbuchstaben, Ziffern und Bindestriche, nicht `heute`, `archiv`, `themen`, `warum`, `quiz`, `mehr`, `woche` und nicht mit `t-` oder `d-` am Anfang.

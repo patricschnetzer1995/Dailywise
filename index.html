@@ -133,7 +133,7 @@ figcaption{font:400 13.5px/1.45 Inter,-apple-system,sans-serif;color:var(--muted
 .card>b,.wk b{font-size:13.5px;color:var(--acc);font-weight:600}
 .card>p{font-size:17px;line-height:1.45;font-weight:500;letter-spacing:-.006em;margin-top:6px}
 .qh{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--muted)}.qh b{color:var(--acc);font-weight:600}
-.quiz h3{font-size:18.5px;line-height:1.35;font-weight:600;letter-spacing:-.012em;margin:8px 0 14px;text-wrap:pretty}
+.quiz>h3{font-size:18.5px;line-height:1.35;font-weight:600;letter-spacing:-.012em;margin:8px 0 14px;text-wrap:pretty}
 .ans{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;padding:10px 16px;border-radius:16px;background:var(--soft);font-size:15.5px;font-weight:500;line-height:1.35;margin-top:8px;transition:background .2s,opacity .2s}
 .ans svg{width:20px;height:20px;flex:none}.ans[disabled]{cursor:default;opacity:.55}
 .ans.ok{background:color-mix(in srgb,var(--good) 20%,var(--card));opacity:1}.ans.no{background:color-mix(in srgb,var(--bad) 18%,var(--card));opacity:1}.ans.ok svg{color:var(--good)}.ans.no svg{color:var(--bad)}
@@ -170,7 +170,7 @@ dialog{border:0;padding:0;color:var(--ink);max-width:none;max-height:none}dialog
 button.im{display:block;width:100%}
 /* Navigation unten */
 nav.tabs{position:fixed;left:50%;translate:-50% 0;bottom:max(14px,calc(var(--sb) - 8px));z-index:6;display:flex;width:min(420px,calc(100% - 32px));padding:5px;border-radius:999px;background:color-mix(in srgb,var(--card) 90%,transparent);-webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);box-shadow:0 0 0 .5px rgba(0,0,0,.07),0 10px 30px rgba(40,34,26,.16)}
-.tab{flex:1;border-radius:999px;font-size:11.5px;font-weight:550;color:var(--muted);min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:background .2s,color .2s}
+.tab{flex:1;min-width:0;border-radius:999px;font-size:11px;letter-spacing:-.01em;font-weight:550;color:var(--muted);min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:background .2s,color .2s}
 .tab[aria-current=page]{background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}.tab svg{width:22px;height:22px}
 .reading nav.tabs{display:none}
 /* Player */
@@ -221,6 +221,7 @@ const IC={
  themen:ic('<rect x="3.500" y="3.500" width="7.200" height="7.200" rx="2.200"/><rect x="13.300" y="3.500" width="7.200" height="7.200" rx="2.200"/><rect x="3.500" y="13.300" width="7.200" height="7.200" rx="2.200"/><rect x="13.300" y="13.300" width="7.200" height="7.200" rx="2.200"/>'),
  ok:ic('<path d="M5 12.500l4.500 4.500L19 7.500"/>'),next:`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5.600v12.800a1 1 0 0 0 1.500.86L16 13.500v4.700a1.200 1.200 0 0 0 2.400 0V5.800a1.200 1.200 0 0 0-2.400 0v4.700L6.500 4.740A1 1 0 0 0 5 5.600z"/></svg>`,
  warum:ic('<path d="M20.500 11.500a8 8 0 0 1-11.700 7.100L4 20l1.400-4.500a8 8 0 1 1 15.100-4z"/><path d="M10.200 9.600a2.300 2.300 0 1 1 3.300 2.100c-.7.3-1 .7-1 1.400"/><circle cx="12.500" cy="15.300" r=".5" fill="currentColor"/>'),
+ quiz:ic('<circle cx="12" cy="12" r="8.500"/><path d="M8.300 12.300l2.600 2.600 4.900-5.200"/>'),
  mehr:ic('<path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.600"/><circle cx="8" cy="16" r="2.600"/>')
 };
 const TOP=[["geschichte","Geschichte"],["schweiz","Schweiz"],["politik","Politik und Recht"],["wirtschaft","Wirtschaft und Finanzen"],["geografie","Geografie"],["persoenlichkeiten","Persönlichkeiten"],["natur","Tiere und Pflanzen"],["klima","Klima und Wetter"],["koerper","Gesundheit"],["essen","Ernährung"],["psychologie","Psychologie"],["religion","Religion und Bräuche"],["technik","Technologie"],["ki","Künstliche Intelligenz"],["wissenschaft","Physik und Chemie"],["weltall","Weltraum"],["kunst","Kunst und Architektur"],["musik","Musik und Film"],["sprache","Sprache"],["sport","Sport"]];
@@ -263,10 +264,19 @@ const QZ={};
 const quizNew=(key,L,t)=>QZ[key]={key,L,t,n:0,sel:-1,res:[]};
 function quizHtml(z){
  const N=z.L.length,solo=z.key==="frisch";
- if(z.n>=N){const g=z.res.filter(Boolean).length;return `<div class="qh"><b>${z.t}</b></div><h3>${solo?(g===N?"Sitzt!":"Gut aufgefrischt."):g===N?"Alles richtig!":g?`${g} von ${N} richtig.`:"Diesmal keine richtig."}</h3>${N>1?`<div class="pts">${z.res.map(x=>`<i class="${x?"g":"b"}"></i>`).join("")}</div>`:""}<p class="why">${solo?"Die nächste Frage kommt an einem anderen Tag.":"Einzelne Fragen tauchen später unter Heute wieder auf, damit es hängen bleibt."}</p>`}
+ if(z.n>=N){const g=z.res.filter(Boolean).length;return `<div class="qh"><b>${z.t}</b></div><h3>${solo?(g===N?"Sitzt!":"Gut aufgefrischt."):g===N?"Alles richtig!":g?`${g} von ${N} richtig.`:"Diesmal keine richtig."}</h3>${N>1?`<div class="pts">${z.res.map(x=>`<i class="${x?"g":"b"}"></i>`).join("")}</div>`:""}<p class="why">${solo?"Die nächste Frage kommt an einem anderen Tag.":"Einzelne Fragen tauchen später unter Heute wieder auf, damit es hängen bleibt."}</p>${z.key==="runde"?nochmals(z):""}`}
  const{a,q}=ask(z.L[z.n]),done=z.sel>=0;
  return `<div class="qh"><b>${z.t}</b><span>${N>1?`Frage ${z.n+1} von ${N}`:esc(when(a.date))}</span></div><h3>${esc(q.q)}</h3>${q.a.map((x,i)=>`<button class="ans press${done?(i===q.r?" ok":i===z.sel?" no":""):""}" data-ans="${i}"${done?" disabled":""}><span>${esc(x)}</span>${done&&i===q.r?IC.ok:done&&i===z.sel?IC.x:""}</button>`).join("")}${done?`<p class="why"><b>${z.sel===q.r?"Richtig.":"Nicht ganz."}</b> ${esc(q.e)}</p><button class="btn press" data-qn>${z.n+1<N?"Nächste Frage":"Fertig"}</button>`:""}`;
 }
+/* Reiter Quiz: zehn gemischte Fragen. Falsche kommen zuerst wieder, dann neue, dann jene, die am längsten her sind. */
+const nurGelesen=()=>(S.qm||(list().filter(isRead).length>3?"gelesen":"alle"))==="gelesen";
+function runde(){
+ const alt=QZ.runde?QZ.runde.L:[],W=x=>{const l=S.lk[x];return (alt.includes(x)?4:0)+(l&&l.k===0?0:!l||l.k===undefined?1:2)+Math.random()*1.5};
+ const F=list().filter(a=>a.quiz&&(!nurGelesen()||isRead(a))).flatMap(a=>a.quiz.map((_,k)=>a.id+"#"+k)).map(x=>[W(x),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ const L=[],n={},id=x=>x.split("#")[0];for(const m of [1,2,3])for(const x of F)if(L.length<10&&!L.includes(x)&&(n[id(x)]||0)<m){n[id(x)]=(n[id(x)]||0)+1;L.push(x)}
+ return quizNew("runde",L,"Gemischte Runde");
+}
+const nochmals=z=>{const I=[...new Set(z.L.filter((_,i)=>!z.res[i]).map(x=>x.split("#")[0]))];return `<button class="btn press" data-qr>Neue Runde</button>${I.length?`<h2 class="sec">Zum Nachlesen</h2>${I.map(i=>row(ALL.find(a=>a.id===i))).join("")}`:""}`};
 const quizBox=(key,L,t)=>{const z=QZ[key]&&QZ[key].L.join()===L.join()?QZ[key]:quizNew(key,L,t);return L.length?`<section class="card quiz" data-quiz="${esc(key)}" aria-live="polite">${quizHtml(z)}</section>`:""};
 function answer(box,i){
  const z=QZ[box.dataset.quiz],x=z.L[z.n],{q}=ask(x),ok=i===q.r,l=S.lk[x]||{s:0};if(z.sel>=0)return;
@@ -313,6 +323,11 @@ const V={
   return head("Warum?")+`<section class="card wf"><label><b>Warum</b><textarea id="wf" rows="2" maxlength="180" placeholder="ist der Himmel blau?" aria-label="Deine Frage, ohne das Wort Warum" autocapitalize="none" enterkeyhint="done">${esc(S.wu||"")}</textarea></label><button class="btn press" data-wu>Artikel erstellen</button></section>`
    +S.wq.map(w=>`<section class="card wq"><i aria-hidden="true"></i><div><b>${esc(w.t)}</b><span>${Date.now()-w.d<72e5?"Wird gerade geschrieben":"Kommt spätestens morgen"}</span></div></section>`).join("")
    +(L.length?`<h2 class="sec">Deine Fragen</h2>${L.map(a=>row(a)).join("")}`:"");
+ },
+ quiz(){
+  const alle=nurGelesen()?"gelesen":"alle",c=(v,l)=>`<button class="chip" data-qm="${v}" aria-pressed="${alle===v}">${l}</button>`,z=QZ.runde||runde();
+  return head("Quiz")+`<div class="chips" style="margin-top:4px">${c("gelesen","Gelesene Artikel")}${c("alle","Alle Artikel")}</div>`
+   +(z.L.length?`<section class="card quiz" data-quiz="runde" aria-live="polite">${quizHtml(z)}</section>`:empty("Noch nichts gelesen","Lies zuerst einen Artikel oder wähle «Alle Artikel»."));
  },
  mehr(){
   const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button data-set="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${l}</button>`).join("")}</div>`;
@@ -413,7 +428,7 @@ function article(a){
 
 /* ---------- Anzeige und Navigation ---------- */
 const st={v:"heute",w:0,f:"alle",q:"",a:null,t:null,key:"heute"},pos={};
-const TABS=[["heute","Heute"],["archiv","Archiv"],["themen","Themen"],["warum","Warum?"],["mehr","Optionen"]];
+const TABS=[["heute","Heute"],["archiv","Archiv"],["themen","Themen"],["warum","Warum?"],["quiz","Quiz"],["mehr","Optionen"]];
 function render(keep){
  const y=keep?scrollY:pos[st.key]||0,a=st.a&&ALL.find(x=>x.id===st.a&&isOut(x));
  document.body.classList.toggle("reading",!!a);
@@ -553,6 +568,8 @@ document.addEventListener("click",e=>{
  const c=s=>e.target.closest(s);let t;
  if(t=c("[data-q]")){e.preventDefault();const q=$("#q"+t.dataset.q);if(q){touched=Date.now();q.scrollIntoView({block:"center",behavior:"smooth"});q.classList.add("say");setTimeout(()=>q.classList.remove("say"),1800)}return}
  if(t=c("[data-ans]")){answer(c("[data-quiz]"),+t.dataset.ans);return}
+ if(t=c("[data-qm]")){S.qm=t.dataset.qm;save();delete QZ.runde;render(1);return}
+ if(c("[data-qr]")){runde();render();scrollTo(0,0);return}
  if(c("[data-qn]")){const b=c("[data-quiz]"),z=QZ[b.dataset.quiz];z.n++;z.sel=-1;b.innerHTML=quizHtml(z);if(b.getBoundingClientRect().top<70)b.scrollIntoView({block:"center",behavior:"smooth"});return}
  if(t=c("[data-zoom]")){const a=ALL.find(x=>x.id===st.a);if(a)zoom(a.images[+t.dataset.zoom]);return}
  if(t=c("[data-all]")){playAll(t.dataset.all.split(","));return}
@@ -593,7 +610,7 @@ let sig="";fetch("tage.json").then(r=>r.json()).then(t=>{TAGE=t;if(!st.a&&!st.w&
 async function load(first){
  try{const r=await fetch("articles.json",{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();
   ALL=JSON.parse(t);const s=t.length+"|"+list().map(a=>a.id).join(),da=eingetroffen();
-  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route()}else if(s!==sig&&!st.a&&!st.w&&(st.v!=="warum"||da)&&st.v!=="mehr"&&!["q","wf"].includes(document.activeElement?.id))render(1);sig=s;
+  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route()}else if(s!==sig&&!st.a&&!st.w&&(st.v!=="warum"||da)&&!["mehr","quiz"].includes(st.v)&&!["q","wf"].includes(document.activeElement?.id))render(1);sig=s;
  }catch(e){if(first)view.innerHTML=head("Warum?")+`<div class="empty"><b>Keine Verbindung</b>Die Artikel konnten nicht geladen werden.<br><button class="btn" style="margin:18px auto 0;padding:0 22px" onclick="location.reload()">Nochmals versuchen</button></div>`}
  if(first){const s=$("#splash");setTimeout(()=>{s.classList.add("go");setTimeout(()=>s.remove(),380)},250)}
 }
