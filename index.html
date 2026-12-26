@@ -116,10 +116,18 @@ span.say{background:none;box-shadow:none;color:var(--acc)}
 sup{font:550 .62em/0 Inter,-apple-system,sans-serif}sup a{color:var(--acc);text-decoration:none;padding:12px 2px}
 figure{margin:28px 0 12px}figure .im{aspect-ratio:5/4;border-radius:24px}
 figcaption{font:400 13.5px/1.45 Inter,-apple-system,sans-serif;color:var(--muted);margin:10px 2px 0;hyphens:none}
-.tell{background:var(--card);border-radius:26px;padding:20px;margin-top:38px;box-shadow:var(--sh)}
-.tell b{font-size:13.5px;color:var(--acc);font-weight:600}
-.tell p{font-size:18px;line-height:1.45;font-weight:500;letter-spacing:-.008em;margin:6px 0 14px}
-.tell .btn{background:var(--soft);color:var(--ink)}
+/* Nach dem Artikel: Schlusszeichen, dann ein eigener Bereich mit klaren Titeln */
+.ende{display:flex;align-items:center;gap:14px;margin:34px 0 30px;color:var(--muted);font-size:13px;font-weight:550}.ende::before,.ende::after{content:"";flex:1;height:1px;background:var(--line)}
+.nach{--nb:#eae6de;margin:0 -22px;padding:2px 22px 30px;background:var(--nb);border-radius:30px 30px 0 0}
+html.dark .nach{--nb:#1d1d1b;--card:#2a2926;--soft:#383632;--line:#3a3834}
+.nach>.sec{font-size:22px;letter-spacing:-.02em;margin:36px 2px 12px}.nach>.sec:first-child{margin-top:28px}.nach .sec+.card{margin-top:0}
+.reading .app{padding-bottom:0}.reading .nach{padding-bottom:calc(120px + var(--sb))}
+/* Merkzettel */
+.mz{background:var(--card);border-radius:26px;padding:6px 20px;box-shadow:var(--sh)}
+.mz ol{list-style:none;counter-reset:m}.mz li{counter-increment:m;display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.45;font-weight:500;letter-spacing:-.006em}.mz li:first-child{border-top:0}
+.mz li::before{content:counter(m);flex:none;width:26px;height:26px;margin-top:-1px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc);font-size:13.5px;font-weight:650}
+.mzk{display:block;width:100%;margin-top:14px}.mzk .kopf{display:flex;align-items:center;gap:14px;padding:12px 0 14px;border-bottom:1px solid var(--line)}.mzk .kopf .im{flex:0 0 56px;height:56px;border-radius:16px}.mzk h3{font-size:16.5px;line-height:1.3;font-weight:650;letter-spacing:-.012em;margin-top:2px;text-wrap:pretty}.mzk .kopf>svg{flex:none;width:20px;height:20px;color:var(--muted);transform:rotate(180deg)}
+.mzk li{font-size:15.5px;padding:11px 0}.mzk li::before{width:22px;height:22px;font-size:12px}
 .more{display:flex;align-items:center;justify-content:space-between;gap:14px;color:inherit;background:var(--card);border-radius:26px;padding:18px 20px;margin-top:12px;text-decoration:none;box-shadow:var(--sh)}
 .more span{display:block;font-size:13.5px;color:var(--acc);font-weight:600}.more b{display:block;font-size:16.5px;font-weight:600;margin-top:3px;line-height:1.3}.more em{font-style:normal;font-size:13.5px;color:var(--muted)}
 .more svg{width:22px;height:22px;flex:none;color:var(--muted)}
@@ -179,7 +187,7 @@ dialog{border:0;padding:0;color:var(--ink);max-width:none;max-height:none}dialog
 button.im{display:block;width:100%}
 /* Navigation unten */
 nav.tabs{position:fixed;left:50%;translate:-50% 0;bottom:max(14px,calc(var(--sb) - 8px));z-index:6;display:flex;width:min(420px,calc(100% - 32px));padding:5px;border-radius:999px;background:color-mix(in srgb,var(--card) 90%,transparent);-webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);box-shadow:0 0 0 .5px rgba(0,0,0,.07),0 10px 30px rgba(40,34,26,.16)}
-.tab{flex:1;min-width:0;border-radius:999px;font-size:11px;letter-spacing:-.01em;font-weight:550;color:var(--muted);min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:background .2s,color .2s}
+.tab{flex:1 1 auto;min-width:0;border-radius:999px;font-size:11px;letter-spacing:-.01em;font-weight:550;color:var(--muted);min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:background .2s,color .2s}
 .tab[aria-current=page]{background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink)}.tab svg{width:22px;height:22px}
 .reading nav.tabs{display:none}
 /* Player */
@@ -232,6 +240,7 @@ const IC={
  warum:ic('<path d="M20.500 11.500a8 8 0 0 1-11.700 7.100L4 20l1.400-4.500a8 8 0 1 1 15.100-4z"/><path d="M10.200 9.600a2.300 2.300 0 1 1 3.300 2.100c-.7.3-1 .7-1 1.400"/><circle cx="12.500" cy="15.300" r=".5" fill="currentColor"/>'),
  quiz:ic('<circle cx="12" cy="12" r="8.500"/><path d="M8.300 12.300l2.600 2.600 4.900-5.200"/>'),
  plus:ic('<path d="M12 5v14M5 12h14"/>'),
+ merk:ic('<path d="M6.500 3.500h11a2 2 0 0 1 2 2v9l-6 6h-7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z"/><path d="M19.300 14.500h-3.800a2 2 0 0 0-2 2v3.800M8.300 8.300h7.400M8.300 12h4.500"/>'),
  mehr:ic('<path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.600"/><circle cx="8" cy="16" r="2.600"/>')
 };
 const TOP=[["geschichte","Geschichte"],["schweiz","Schweiz"],["politik","Politik und Recht"],["wirtschaft","Wirtschaft und Finanzen"],["geografie","Geografie"],["persoenlichkeiten","Persönlichkeiten"],["natur","Tiere und Pflanzen"],["klima","Klima und Wetter"],["koerper","Gesundheit"],["essen","Ernährung"],["psychologie","Psychologie"],["religion","Religion und Bräuche"],["technik","Technologie"],["ki","Künstliche Intelligenz"],["wissenschaft","Physik und Chemie"],["weltall","Weltraum"],["kunst","Kunst und Architektur"],["musik","Musik und Film"],["sprache","Sprache"],["sport","Sport"]];
@@ -258,7 +267,7 @@ const fmt=(s,o)=>(typeof s==="string"?day(s):s).toLocaleDateString("de-CH",o);
 const ago=s=>Math.round((day(iso(new Date()))-day(s))/864e5);
 const when=(s,o={day:"numeric",month:"long"})=>{const n=ago(s);return n===0?"Heute":n===1?"Gestern":fmt(s,o)};
 const plain=t=>t.replace(/\[\d+\]/g,"");
-const mins=a=>Math.max(1,Math.round([a.short,...a.body.map(b=>b.p||b.h||""),a.tell].map(plain).join(" ").split(/\s+/).length/170))+" Min.";
+const mins=a=>Math.max(1,Math.round([a.short,...a.body.map(b=>b.p||b.h||"")].map(plain).join(" ").split(/\s+/).length/170))+" Min.";
 const clock=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
 const marked=a=>S.mk.includes(a.id),isRead=a=>S.rd.includes(a.id);
 const setRead=a=>{if(!isRead(a)){S.rd.push(a.id);plan(a);save()}};
@@ -306,6 +315,8 @@ function answer(box,i){
 /* ---------- Bausteine ---------- */
 const view=$("#view");
 const head=(t,m="")=>`<header class="bar"><h1>${t}</h1><span class="meta">${m}</span></header>`;
+const headZu=t=>`<header class="bar" style="align-items:center;justify-content:flex-start"><button class="fb press" data-back aria-label="Zurück">${IC.back}</button><h1>${t}</h1></header>`;
+const heuteKopf=(m="")=>`<header class="bar" style="align-items:center"><h1>Heute</h1><span class="meta" style="padding:0;margin-left:auto">${m}</span><button class="fb press" data-tab="mehr" aria-label="Optionen">${IC.mehr}</button></header>`;
 const row=(a,full,solo)=>`<button class="row press" data-open="${esc(a.id)}"><div class="im">${pic(a.images[0])}</div><div><div class="kick">${solo?"":`<b>${esc(topic(a.topic))}</b>`}${when(a.date,full?{weekday:"short",day:"numeric",month:"long"}:undefined)}</div><h3>${esc(a.title)}</h3></div>${isRead(a)?"":'<span class="dot" role="img" aria-label="Ungelesen"></span>'}</button>`;
 const markBtn=(a,c)=>`<button class="${c}${marked(a)?" on":""}" data-mark="${esc(a.id)}" aria-pressed="${marked(a)}" aria-label="Merken">${IC.mark}</button>`;
 const shareBtn=(a,c)=>`<button class="${c}" data-share="${esc(a.id)}" aria-label="Teilen">${IC.share}</button>`;
@@ -315,17 +326,17 @@ const empty=(t,p)=>`<div class="empty"><b>${t}</b>${p}</div>`;
 const byMonth=(L,solo)=>{let m="";return L.map(a=>{const k=a.date.slice(0,7),h=k===m?"":`<h2 class="mon">${fmt(a.date,{month:"long",year:"numeric"})}</h2>`;m=k;return h+row(a,1,solo)}).join("")};
 const found=()=>{
  const q=st.q.trim().toLowerCase();
- if(st.f==="reihen"&&!q)return REIHEN.filter(x=>list().some(a=>a.reihe&&a.reihe.id===x.id)).reverse().map(x=>reiheBox(x)).join("");
+ if(st.f==="reihen"&&!q){const da=x=>list().some(a=>a.reihe&&a.reihe.id===x.id),neu=REIHEN.filter(x=>!da(x));return REIHEN.filter(da).reverse().map(x=>reiheBox(x)).join("")+(neu.length?`<h2 class="sec">Demnächst</h2>${neu.map(x=>reiheBox(x)).join("")}`:"")}
  const L=list().filter(a=>(st.f==="neu"?!isRead(a):st.f==="gemerkt"?marked(a):true)&&(!q||[a.title,a.short,topic(a.topic),...a.body.map(b=>b.p||b.h||"")].join(" ").toLowerCase().includes(q)));
  return L.length?byMonth(L):q?empty("Nichts gefunden","Versuch es mit einem anderen Begriff."):st.f==="gemerkt"?empty("Noch nichts gemerkt","Tippe bei einem Artikel auf das Lesezeichen."):empty("Alles gelesen","Der nächste Artikel kommt bald.");
 };
 const V={
  heute(){
   const L=list(),a=L.find(x=>!x.wunsch),now=new Date();
-  if(!a)return head("Heute")+empty("Noch kein Artikel","Schau etwas später wieder vorbei.");
+  if(!a)return heuteKopf()+empty("Noch kein Artikel","Schau etwas später wieder vorbei.");
   const t=iso(now),wait=hm()<slot(now)&&a.date<t,d=new Date(now);if(!wait)d.setDate(d.getDate()+1);
   const mein=L.filter(x=>x.wunsch&&x.date===t),neu=L.filter(x=>x!==a&&!mein.includes(x)&&!isRead(x)).slice(0,4);
-  return head("Heute",fmt(now,{weekday:"long",day:"numeric",month:"long"}))
+  return heuteKopf(fmt(now,{weekday:"long",day:"numeric",month:"long"}))
    +(L.length>1?`<div class="rail" aria-label="Letzte Tage">${L.slice(0,14).map(x=>`<button class="day press${isRead(x)?"":" new"}" data-open="${esc(x.id)}" aria-label="${esc(when(x.date)+": "+x.title)}"><i>${pic({...x.images[0],alt:""})}</i>${when(x.date,{day:"numeric",month:"short"})}</button>`).join("")}</div>`:"")
    +`<section class="hero"><button class="open" data-open="${esc(a.id)}"><div class="im">${pic(a.images[0],0)}</div><div class="tx"><div class="kick"><b>${esc(topic(a.topic))}</b>${a.date===t?"":when(a.date)+" · "}${mins(a)} Lesezeit</div><h2>${esc(a.title)}</h2><p>${esc(a.short)}</p></div></button><div class="acts">${sayBtn(a)||`<button class="btn press" data-open="${esc(a.id)}">${IC.heute}<span>Lesen</span></button>`}<span class="sp"></span>${markBtn(a,"ib")}${shareBtn(a,"ib")}</div></section>
    <p class="next">Nächster Artikel ${wait?"heute":"morgen"} um ${slot(d)} Uhr</p>`
@@ -334,7 +345,7 @@ const V={
  },
  archiv(){
   const c=(v,l)=>`<button class="chip" data-f="${v}" aria-pressed="${st.f===v}">${l}</button>`,n=list().length;
-  return head("Archiv",n+" Artikel")+`<label class="find">${IC.find}<input type="search" id="q" placeholder="Artikel suchen" aria-label="Artikel suchen" autocomplete="off" enterkeyhint="search" value="${esc(st.q)}"></label><div class="chips">${c("alle","Alle")}${c("neu","Ungelesen")}${c("gemerkt","Gemerkt")}${list().some(teil)?c("reihen","Reihen"):""}</div><div id="res">${found()}</div>`;
+  return head("Archiv",n+" Artikel")+`<label class="find">${IC.find}<input type="search" id="q" placeholder="Artikel suchen" aria-label="Artikel suchen" autocomplete="off" enterkeyhint="search" value="${esc(st.q)}"></label><div class="chips">${c("alle","Alle")}${c("neu","Ungelesen")}${c("gemerkt","Gemerkt")}${REIHEN.length?c("reihen","Reihen"):""}</div><div id="res">${found()}</div>`;
  },
  themen(){
   const L=list();
@@ -351,15 +362,22 @@ const V={
   return head("Quiz")+`<div class="chips" style="margin-top:4px">${c("gelesen","Gelesene")}${c("alle","Alle")}${c("bilder","Bilder")}${TOP.filter(([id])=>L.some(a=>a.quiz&&a.topic===id)).map(([id,n])=>c(id,n)).join("")}</div>`
    +(z.L.length?`<section class="card quiz" data-quiz="runde" aria-live="polite">${quizHtml(z)}</section>`:empty("Noch nichts gelesen","Lies zuerst einen Artikel oder wähle «Alle»."));
  },
+ merkzettel(){
+  const L=list().filter(a=>a.merk),T=TOP.filter(([id])=>L.some(a=>a.topic===id)),f=T.some(([id])=>id===st.m)?st.m:"alle",c=(v,l)=>`<button class="chip" data-mz="${v}" aria-pressed="${f===v}">${l}</button>`;
+  return head("Merkzettel")+`<div class="chips" style="margin-top:4px">${c("alle","Alle")}${T.map(([id,n])=>c(id,n)).join("")}</div>`
+   +(L.length?L.filter(a=>f==="alle"||a.topic===f).map(a=>`<button class="mz mzk press" data-open="${esc(a.id)}"><div class="kopf"><div class="im">${pic({...a.images[0],alt:""})}</div><div style="flex:1"><div class="kick"><b>${esc(topic(a.topic))}</b>${when(a.date)}</div><h3>${esc(a.title)}</h3></div>${IC.back}</div>${merkL(a)}</button>`).join(""):empty("Noch leer","Nach jedem Artikel stehen hier drei Sätze."));
+ },
  mehr(){
   const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button data-set="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${l}</button>`).join("")}</div>`;
-  return head("Optionen")+`<h2 class="sub">Neuer Artikel erscheint um</h2><div class="box"><label class="set">Montag bis Freitag<input type="time" id="wt" value="${esc(S.wt)}"></label><label class="set">Samstag und Sonntag<input type="time" id="we" value="${esc(S.we)}"></label></div>
+  return headZu("Optionen")+`<h2 class="sub">Neuer Artikel erscheint um</h2><div class="box"><label class="set">Montag bis Freitag<input type="time" id="wt" value="${esc(S.wt)}"></label><label class="set">Samstag und Sonntag<input type="time" id="we" value="${esc(S.we)}"></label></div>
   <h2 class="sub">Lesen und Hören</h2><div class="box"><div class="set">Schrift${seg("fs",[["s","Klein"],["m","Mittel"],["l","Gross"]])}</div><div class="set">Tempo${seg("sp",[["0.9","Ruhig"],["1","Normal"],["1.15","Zügig"]])}</div></div>
   <h2 class="sub">Darstellung</h2><div class="box"><div class="set">Modus${seg("th",[["auto","Auto"],["light","Hell"],["dark","Dunkel"]])}</div></div>
   <h2 class="sub">Gelesen, Gemerkt und Quiz</h2><button class="btn s press" style="width:100%" data-si><span>Daten sichern</span></button><label class="btn s press" style="width:100%;margin-top:10px;cursor:pointer"><span>Sicherung laden</span><input type="file" id="sil" accept=".txt,text/plain" class="weg"></label>${S.si?`<p class="note">Zuletzt gesichert: ${fmt(S.si,{day:"numeric",month:"long",year:"numeric"})}</p>`:""}`;
  }
 };
 /* ---------- Extras im Artikel und unter Heute ---------- */
+/* Merkzettel: drei Sätze pro Artikel */
+const merkL=a=>`<ol>${a.merk.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`;
 /* Heute vor Jahren */
 let TAGE={};
 const jahrestag=t=>{const x=TAGE[t.slice(5)],n=x&&+t.slice(0,4)-x.y;return n>0?`<a class="card jt press" href="${link(x.u)}" target="_blank" rel="noopener"><b>Heute vor ${n===1?"einem Jahr":n+" Jahren"}</b><p>${esc(x.t)}</p></a>`:""};
@@ -385,7 +403,7 @@ function vorschlaege(){
 }
 /* Reihen: mehrere Artikel zu einer Geschichte, geplant in reihen.json */
 const teil=a=>{const x=a.reihe&&REIHEN.find(r=>r.id===a.reihe.id);return x?{x,n:a.reihe.n,N:x.plan.length}:null};
-const reiheBox=(x,a)=>`<section class="card rh"><b>Reihe: ${esc(x.title)}</b><ol>${x.plan.map((f,i)=>{const t=list().find(y=>y.reihe&&y.reihe.id===x.id&&y.reihe.n===i+1);return `<li>${t===a&&a?`<div class="da"><i>${i+1}</i>${esc(a.title)}</div>`:t?`<button data-open="${esc(t.id)}"><i>${i+1}</i>${esc(t.title)}</button>`:`<div class="zu"><i>${i+1}</i><span>${esc(f)}<small>Kommt noch</small></span></div>`}</li>`}).join("")}</ol></section>`;
+const reiheBox=(x,a)=>`<section class="card rh"><b>${esc(x.title)}</b><ol>${x.plan.map((f,i)=>{const t=list().find(y=>y.reihe&&y.reihe.id===x.id&&y.reihe.n===i+1);return `<li>${t===a&&a?`<div class="da"><i>${i+1}</i>${esc(a.title)}</div>`:t?`<button data-open="${esc(t.id)}"><i>${i+1}</i>${esc(t.title)}</button>`:`<div class="zu"><i>${i+1}</i><span>${esc(f)}</span></div>`}</li>`}).join("")}</ol></section>`;
 /* Warum?: eigene Frage stellen. Sie geht als Issue ins Repo und startet dort sofort einen Lauf, siehe REDAKTION.md, Sofort-Artikel.
    Der Schlüssel dafür liegt nur auf diesem Gerät und darf nur Issues dieses Repos schreiben. */
 const REPO="patricschnetzer1995/Dailywise";let sendet=0,offen=null;
@@ -463,7 +481,7 @@ function week(){
 const wkCard=()=>{const d=new Date().getDay(),L=week();return d>1||L.length<3?"":`<button class="wk press" data-tab="woche"><div class="im">${L.slice(0,3).map(a=>pic({...a.images[0],alt:""})).join("")}</div><div><b>Deine Woche</b><span>Das Wichtigste in einer Minute</span></div></button>`};
 function weekPage(){
  const L=week(),Q=L.filter(a=>a.quiz).slice(0,5).map((a,i)=>a.id+"#"+(i%a.quiz.length)),H=L.filter(a=>a.audio);
- return `<header class="bar" style="align-items:center;justify-content:flex-start"><button class="fb press" data-back aria-label="Zurück">${IC.back}</button><h1>Deine Woche</h1></header>
+ return `${headZu("Deine Woche")}
  <p class="meta">Zu jedem Artikel der eine Satz, den du behalten solltest.</p>
  <div class="card" style="padding:4px 18px">${L.map(a=>`<button class="wt" data-open="${esc(a.id)}"><div class="im">${pic({...a.images[0],alt:""})}</div><div><div class="kick"><b>${esc(topic(a.topic))}</b></div><p>${esc(a.tell)}</p></div></button>`).join("")}</div>
  ${H.length>1?`<button class="btn press" style="width:100%;margin-top:14px" data-all="${H.map(a=>a.id).join()}">${IC.play}<span>Alle Artikel anhören</span></button>`:""}${quizBox("woche",Q,"Quiz der Woche")}`;
@@ -487,28 +505,30 @@ function article(a){
  <div class="sheet"><p class="gcap" id="gcap" aria-live="polite">${esc(a.images[0].cap)}</p>
  <div class="kick" style="margin-top:14px"><b>${esc(topic(a.topic))}</b>${R?`Teil ${R.n} von ${R.N}`:fmt(a.date,{day:"numeric",month:"long",year:"numeric"})} · ${mins(a)}</div>
  <h1><span data-t>${esc(a.title)}</span></h1>
- ${kurz?"":`<p class="lead" data-t>${esc(a.short)}</p>`}${a.kurz?`<div class="seg v">${[["k","30 Sekunden"],["g","Ganzer Artikel"]].map(([v,l])=>`<button data-kz="${v}" aria-pressed="${kurz===(v==="k")}">${l}</button>`).join("")}</div>`:""}${kurz?sayBtn({id:a.id+"~",audio:a.kurz.audio}):sayBtn(a)}
- <div class="txt">${kurz?`<p>${esc(a.kurz.p)}</p>`:body}</div>${kurz?"":deepBox(a)}
- <section class="tell"><b>Zum Weitererzählen</b><p><span data-t>${esc(a.tell)}</span></p><button class="btn press" data-share="${esc(a.id)}">${IC.share}<span>Teilen</span></button></section>
- ${a.talk?`<section class="card"><b>Fürs Gespräch</b><p>${esc(a.talk)}</p></section>`:""}
- ${a.quiz?quizBox("a-"+a.id,a.quiz.map((_,k)=>a.id+"#"+k),"Hast du es behalten?"):""}
- ${R?reiheBox(R.x,a):""}
+ <p class="lead"${kurz?"":" data-t"}>${esc(a.short)}</p>${a.kurz?`<div class="seg v">${[["g","Ganzer Artikel"],["k","Kurzfassung"]].map(([v,l])=>`<button data-kz="${v}" aria-pressed="${kurz===(v==="k")}">${l}</button>`).join("")}</div>`:""}${kurz?sayBtn({id:a.id+"~",audio:a.kurz.audio}):sayBtn(a)}
+ <div class="txt">${kurz?`<p>${esc(a.kurz.p)}</p>`:body}</div>
+ <div class="ende" aria-hidden="true">Ende des Artikels</div>
+ <div class="nach">
+ ${a.merk?`<h2 class="sec">Merkzettel</h2><section class="mz">${merkL(a)}</section>`:""}
+ ${a.quiz?`<h2 class="sec">Quiz</h2>${quizBox("a-"+a.id,a.quiz.map((_,k)=>a.id+"#"+k),"Hast du es behalten?")}`:""}
+ ${a.talk?`<h2 class="sec">Diskussion</h2><section class="card"><p style="margin:0">${esc(a.talk)}</p></section>`:""}
+ <h2 class="sec">Tiefer ins Thema</h2>${R?reiheBox(R.x,a):""}${deepBox(a)}
+ <a class="more press" href="${link(a.more.u)}" target="_blank" rel="noopener"><div><span>Zum Weiterlesen</span><b>${esc(a.more.t)}</b><em>${esc(a.more.s)}</em></div>${IC.out}</a>
  <section class="card wf"><label><b>Was willst du noch wissen?</b><textarea id="nf" rows="2" maxlength="180" placeholder="Deine Nachfrage" aria-label="Deine Nachfrage" enterkeyhint="done"></textarea></label><button class="btn press" data-nf>Artikel erstellen</button></section>${S.wq.filter(w=>w.zu===a.id).map(warte).join("")}
- <a class="more press" href="${link(a.more.u)}" target="_blank" rel="noopener"><div><span>Zum Vertiefen</span><b>${esc(a.more.t)}</b><em>${esc(a.more.s)}</em></div>${IC.out}</a>
+ ${pass.length?`<h2 class="sec">Passt dazu</h2>${pass.map(x=>row(x)).join("")}`:""}${next.length?`<h2 class="sec">Noch nicht gelesen</h2>${next.map(x=>row(x)).join("")}`:""}
  <section class="src"><h2 class="sec">Quellen</h2><ol>${a.sources.map((s,k)=>`<li id="q${k+1}"><a href="${link(s.u)}" target="_blank" rel="noopener">${esc(s.t)}<span>${esc(s.s)}</span></a></li>`).join("")}</ol></section>
- <button class="fm" data-fm>Fehler melden</button>
- ${pass.length?`<h2 class="sec">Passt dazu</h2>${pass.map(x=>row(x)).join("")}`:""}${next.length?`<h2 class="sec">Noch nicht gelesen</h2>${next.map(x=>row(x)).join("")}`:""}</div></article>`;
+ <button class="fm" data-fm>Fehler melden</button></div></div></article>`;
 }
 
 /* ---------- Anzeige und Navigation ---------- */
-const st={v:"heute",w:0,f:"alle",q:"",a:null,t:null,key:"heute"},pos={};
-const TABS=[["heute","Heute"],["archiv","Archiv"],["themen","Themen"],["warum","Warum?"],["quiz","Quiz"],["mehr","Optionen"]];
+const st={m:"alle",v:"heute",w:0,f:"alle",q:"",a:null,t:null,key:"heute"},pos={};
+const TABS=[["heute","Heute"],["archiv","Archiv"],["themen","Themen"],["warum","Warum?"],["quiz","Quiz"],["merkzettel","Merkzettel"]];
 function render(keep){
  const y=keep?scrollY:pos[st.key]||0,a=st.a&&ALL.find(x=>x.id===st.a&&isOut(x));
  document.body.classList.toggle("reading",!!a);meldeModus(0);
  view.innerHTML=a?article(a):st.t?topicPage(st.t):st.w?`<div class="${keep?"":"fade"}">${SEITEN[st.w]()}</div>`:`<div class="${keep?"":"fade"}">${V[st.v]()}</div>`;
  document.title=a?a.title+" · Warum?":"Warum?";
- $("#tabs").innerHTML=TABS.map(([v,l])=>`<button class="tab" data-tab="${v}"${st.v===v?' aria-current="page"':""}>${IC[v]}${l}</button>`).join("");
+ $("#tabs").innerHTML=TABS.map(([v,l])=>`<button class="tab" data-tab="${v}"${st.v===v?' aria-current="page"':""}>${IC[v]||IC.merk}${l}</button>`).join("");
  if(a)gallery(a);
  scrollTo(0,y);onScroll();paint();
 }
@@ -522,7 +542,7 @@ function gallery(a){
 let busy=false,touched=0;
 function onScroll(){
  if(busy)return;pos[st.key]=scrollY;const nv=$(".nav"),im=$(".gal,.thead");if(nv&&im)nv.classList.toggle("solid",im.getBoundingClientRect().bottom<96);const p=$(".prog");if(!p)return;
- const s=$(".src"),m=s?s.getBoundingClientRect().top+scrollY-innerHeight:0,v=m>0?Math.min(1,Math.max(0,scrollY/m)):0;
+ const s=$(".ende"),m=s?s.getBoundingClientRect().top+scrollY-innerHeight:0,v=m>0?Math.min(1,Math.max(0,scrollY/m)):0;
  p.style.transform=`scaleX(${v})`;if(v>.85&&st.a){const a=ALL.find(x=>x.id===st.a);if(a&&!(a.kurz&&S.kz==="k"))setRead(a)}
 }
 addEventListener("scroll",onScroll,{passive:true});
@@ -658,6 +678,7 @@ document.addEventListener("click",e=>{
  if(t=c("[data-q]")){e.preventDefault();const q=$("#q"+t.dataset.q);if(q){touched=Date.now();q.scrollIntoView({block:"center",behavior:"smooth"});q.classList.add("say");setTimeout(()=>q.classList.remove("say"),1800)}return}
  if(t=c("[data-ans]")){answer(c("[data-quiz]"),+t.dataset.ans);return}
  if(t=c("[data-qm]")){S.qm=t.dataset.qm;save();delete QZ.runde;const x=$(".chips").scrollLeft;render(1);$(".chips").scrollLeft=x;return}
+ if(t=c("[data-mz]")){st.m=t.dataset.mz;const x=$(".chips").scrollLeft;scrollTo(0,0);pos.merkzettel=0;render();$(".chips").scrollLeft=x;return}
  if(c("[data-qr]")){runde();render();scrollTo(0,0);return}
  if(c("[data-qn]")){const b=c("[data-quiz]"),z=QZ[b.dataset.quiz];z.n++;z.sel=-1;b.innerHTML=quizHtml(z);if(b.getBoundingClientRect().top<70)b.scrollIntoView({block:"center",behavior:"smooth"});return}
  if(t=c("[data-zoom]")){const a=ALL.find(x=>x.id===st.a);if(a)zoom(a.images[+t.dataset.zoom]);return}
@@ -695,7 +716,7 @@ document.addEventListener("change",e=>{if(e.target.id==="sil"&&e.target.files[0]
 document.addEventListener("error",e=>{const m=e.target;if(m.tagName!=="IMG")return;const a=ALL.find(x=>x.images.some(i=>i.src===m.getAttribute("src")));if(a)m.src=`art/thema-${a.topic}.webp`;else m.style.visibility="hidden"},true);
 
 /* ---------- Laden: neue Artikel kommen ohne Neustart ---------- */
-let sig="";const neben=(u,f)=>fetch(u).then(r=>r.json()).then(x=>{f(x);if(!st.w&&!st.t&&["heute","warum"].includes(st.v)&&!["wf","nf"].includes(document.activeElement?.id)&&ALL.length&&!(st.a&&!teil(ALL.find(a=>a.id===st.a)||{})))render(1)}).catch(()=>{});
+let sig="";const neben=(u,f)=>fetch(u).then(r=>r.json()).then(x=>{f(x);if(!st.w&&!st.t&&["heute","warum","archiv"].includes(st.v)&&!["q","wf","nf"].includes(document.activeElement?.id)&&ALL.length&&!(st.a&&!teil(ALL.find(a=>a.id===st.a)||{})))render(1)}).catch(()=>{});
 neben("fragen.json",x=>FRAGEN=x);neben("reihen.json",x=>REIHEN=x);
 fetch("tage.json").then(r=>r.json()).then(t=>{TAGE=t;if(!st.a&&!st.w&&!st.t&&st.v==="heute"&&ALL.length)render(1)}).catch(()=>{});
 async function load(first){
