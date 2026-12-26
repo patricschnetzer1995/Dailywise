@@ -2,8 +2,8 @@
 """Nimmt Artikel mit einer Frauenstimme auf und trägt die Aufnahme in articles.json ein.
 
 Vorbereitung:  python3 -m venv /tmp/stimme && /tmp/stimme/bin/pip -q install supertonic==1.3.1 num2words espeakng-loader phonemizer-fork
-Aufruf:        /tmp/stimme/bin/python tools/stimme.py [--neu] [id ...]
-Ohne id werden alle Artikel ohne Aufnahme vertont, mit --neu auch schon vertonte.
+Aufruf:        /tmp/stimme/bin/python tools/stimme.py [--neu] [--nur-artikel | --nur-tiefer] [id ...]
+Jeder Artikel bekommt zwei Aufnahmen: Text und Vertiefung. Ohne id wird alles vertont, was noch keine Aufnahme hat, mit --neu auch schon vertonte.
 
 Jeder Satz wird aufgenommen, abgehört und bei Aussprachefehlern bis zu fünfmal wiederholt. Die beste Fassung zählt.
 Was trotzdem auffällig bleibt, steht am Schluss in der Ausgabe.
@@ -60,6 +60,11 @@ def abschnitte(a):
     return r
 
 
+def vertiefung(a):
+    """Der Text unter Tiefer gehen."""
+    return [(b["h"], .5) if "h" in b else (b["p"], .65) for b in a["deep"]["body"]]
+
+
 def saetze(s):
     return re.split(r"(?<=[.!?:])\s+(?=[A-ZÄÖÜ])", s)
 
@@ -95,7 +100,9 @@ def main():
     pfad = ROOT / "articles.json"
     A = json.loads(pfad.read_text())
     if fehlt := set(ids) - {a["id"] for a in A}: sys.exit(f"Unbekannte id: {fehlt}")
-    tun = [a for a in A if (a["id"] in ids or not ids) and (neu or not (ROOT / a.get("audio", {}).get("src", "-")).is_file())]
+    # Pro Artikel zwei Aufnahmen: der Artikel selbst und die Vertiefung
+    alle = [(a, a, abschnitte, f"audio/{a['id']}.m4a") for a in A] + [(a, a["deep"], vertiefung, f"audio/{a['id']}-tiefer.m4a") for a in A if "deep" in a]
+    tun = [x for x in alle if (x[0]["id"] in ids or not ids) and (neu or not (ROOT / x[1].get("audio", {}).get("src", "-")).is_file()) and ("--nur-artikel" not in arg or x[0] is x[1]) and ("--nur-tiefer" not in arg or x[0] is not x[1])]
     if not tun: return print("Alle Aufnahmen sind vorhanden.")
     from supertonic import TTS
     tts = TTS(auto_download=True)
@@ -114,13 +121,13 @@ def main():
         w = w[max(0, laut[0] - int(.04 * sr)):laut[-1] + int(.09 * sr)].copy()
         r = min(int(.012 * sr), len(w) // 2); w[:r] *= np.linspace(0, 1, r); w[-r:] *= np.linspace(1, 0, r)
         return w
-    for a in tun:
+    for a, wohin, teiler, ziel in tun:
         teile, zeiten, pos, auffaellig = [], [], 0, []
         def dazu(x):
             nonlocal pos
             teile.append(x); pos += len(x)
         dazu(np.zeros(int(.25 * sr), np.float32))
-        for text, pause in abschnitte(a):
+        for text, pause in teiler(a):
             s = sprechtext(text, a.get("aussprache", {}))
             if s[-1] not in ".!?": s += "."
             zeiten.append(round(pos / sr, 2))
@@ -130,12 +137,11 @@ def main():
                 if falsch: auffaellig.append(f"{', '.join(falsch)} in: {satz}")
                 dazu(w); dazu(np.zeros(int((pause if n == len(teil) - 1 else .34) * sr), np.float32))
         spur = np.concatenate(teile)
-        ziel = f"audio/{a['id']}.m4a"
         with tempfile.NamedTemporaryFile(suffix=".f32") as f:
             spur.tofile(f.name)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", f.name, "-af", "loudnorm=I=-17:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "56k", "-movflags", "+faststart", str(ROOT / ziel)], check=True)
-        a["audio"] = {"src": ziel, "dur": round(len(spur) / sr, 1), "t": zeiten}
-        print(f"{ziel}: {a['audio']['dur']} s, {(ROOT / ziel).stat().st_size // 1024} KB", *("  auffällig: " + x for x in auffaellig), sep="\n", flush=True)
+        wohin["audio"] = {"src": ziel, "dur": round(len(spur) / sr, 1), "t": zeiten}
+        print(f"{ziel}: {wohin['audio']['dur']} s, {(ROOT / ziel).stat().st_size // 1024} KB", *("  auffällig: " + x for x in auffaellig), sep="\n", flush=True)
     pfad.write_text(schreiben(A))
 
 
