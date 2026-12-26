@@ -32,7 +32,12 @@
 {"t": "Wildbienen", "s": "Bundesamt für Umwelt", "u": "https://www.bafu.admin.ch/de/wildbienen"},
 {"t": "Medienmitteilung zur Roten Liste der Bienen", "s": "Bundesamt für Umwelt, 2024", "u": "https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-101058.html"}],
 "aussprache":{"Agroscope": "Agroskop"},
-"audio":{"src": "audio/bienen.m4a", "dur": 166.8, "t": [0.25, 3.41, 8.52, 26.98, 28.74, 38.69, 56.27, 78.48, 80.62, 101.16, 103.12, 115.18, 136.83, 138.06, 158.19]}},
+"talk":"Sollten Gärten und Balkone in der Schweiz mehr für Wildbienen tun müssen, oder soll das jeder selbst entscheiden?",
+"quiz":[
+{"q": "Welche Pflanze kommt ganz ohne Bienen aus?", "a": ["Mandelbaum", "Weizen", "Kirschbaum"], "r": 1, "e": "Weizen wird wie Reis und Mais vom Wind bestäubt."},
+{"q": "Wer ist in der Schweiz wirklich gefährdet?", "a": ["Vor allem die Wildbienen", "Vor allem die Honigbiene", "Beide gleich stark"], "r": 0, "e": "Rund 45 Prozent der heimischen Wildbienenarten sind gefährdet. Honigbienen werden von Imkern gehalten."},
+{"q": "Was hilft Wildbienen am meisten?", "a": ["Ein eigener Bienenstock", "Zuckerwasser", "Blüten und Nistplätze"], "r": 2, "e": "Einheimische Blumen, offener Boden und hohle Stängel reichen schon."}],
+"audio":{"src": "audio/bienen.m4a", "dur": 154.2, "t": [0.25, 3.6, 8.92, 25.71, 27.35, 36.45, 52.89, 73.25, 75.44, 94.32, 96.44, 107.43, 126.62, 128.03, 146.21]}},
 
 {"id":"februar",
 "date":"2026-12-26",
@@ -64,7 +69,12 @@
 {"t": "Why Are There 28 Days in February?", "s": "Slate, 2007", "u": "https://slate.com/news-and-politics/2007/02/why-are-there-28-days-in-february.html"},
 {"t": "Warum ist der Februar so kurz?", "s": "TÜV Nord", "u": "https://www.tuev-nord.de/de/wissen/explore/warum-ist-der-februar-so-kurz/"}],
 "aussprache":{"Numa Pompilius": "Nuhma Pompilius"},
-"audio":{"src": "audio/februar.m4a", "dur": 154.7, "t": [0.25, 3.19, 8.93, 18.59, 20.17, 45.14, 61.69, 63.47, 78.48, 89.71, 91.14, 130.42, 132.08, 145.25]}},
+"talk":"Wenn du den Kalender neu erfinden dürftest: Was würdest du ändern?",
+"quiz":[
+{"q": "Welcher Monat stand bei den Römern zuerst am Anfang des Jahres?", "a": ["Januar", "September", "März"], "r": 2, "e": "Darum tragen September bis Dezember die Zahlen sieben bis zehn im Namen."},
+{"q": "Warum bekam der Februar eine gerade Zahl an Tagen?", "a": ["Weil ein Monat gerade sein musste", "Weil gerade Zahlen Glück brachten", "Weil Kaiser Augustus es so wollte"], "r": 0, "e": "Gerade Zahlen galten als Unglück. Es ging aber nicht auf, und es traf den Monat der Toten."},
+{"q": "Wer führte das Jahr mit 365 Tagen und den Schalttag ein?", "a": ["König Numa", "Julius Cäsar", "Kaiser Augustus"], "r": 1, "e": "Cäsar stellte 45 vor Christus vom Mond auf die Sonne um."}],
+"audio":{"src": "audio/februar.m4a", "dur": 144.1, "t": [0.25, 3.26, 8.97, 18.48, 19.95, 42.72, 57.71, 59.5, 73.84, 84.53, 85.92, 120.94, 122.49, 135.11]}},
 
 {"id":"neutralitaet",
 "date":"2026-12-25",
@@ -98,7 +108,12 @@
 {"t": "Neutrality", "s": "Eidgenössisches Departement für auswärtige Angelegenheiten", "u": "https://www.aboutswitzerland.eda.admin.ch/en/neutrality"},
 {"t": "Nein zur Neutralitätsinitiative", "s": "Swissinfo, 2026", "u": "https://www.swissinfo.ch/ger/abstimmungen/nein-zur-neutralit%C3%A4tsinitiative/92114086"}],
 "aussprache":{"Marignano": "Marinjano", "Olivier Meuwly": "Olivjeh Mövli"},
-"audio":{"src": "audio/neutralitaet.m4a", "dur": 185.0, "t": [0.25, 3.17, 10.64, 20.74, 22.05, 49.32, 51.0, 61.62, 91.53, 93.44, 112.59, 126.24, 148.1, 149.87, 174.9]}},
+"talk":"Darf ein neutrales Land Sanktionen gegen einen Staat verhängen, der einen Krieg beginnt?",
+"quiz":[
+{"q": "Wann anerkannten die Grossmächte die Schweizer Neutralität?", "a": ["1515", "1815", "1945"], "r": 1, "e": "Am 20. November 1815 in Paris, nach Napoleons Niederlage."},
+{"q": "Warum war ihnen eine neutrale Schweiz recht?", "a": ["Als Puffer zwischen Frankreich und Österreich", "Wegen der Schweizer Banken", "Wegen der Berge als Festung"], "r": 0, "e": "Zwischen den beiden Mächten lag so ein Land, das keiner Seite half."},
+{"q": "Was ist einem neutralen Staat verboten?", "a": ["Mitglied der UNO zu sein", "Eine Armee zu haben", "Kriegsparteien mit Truppen zu helfen"], "r": 2, "e": "Auch staatliche Waffen, Kredite und der Durchmarsch sind seit 1907 verboten."}],
+"audio":{"src": "audio/neutralitaet.m4a", "dur": 171.3, "t": [0.25, 3.03, 10.62, 19.98, 21.36, 45.97, 47.7, 57.58, 85.12, 87.21, 104.9, 117.54, 137.24, 138.99, 161.22]}},
 
 {"id":"inflation",
 "date":"2026-12-24",
@@ -130,7 +145,12 @@
 {"t": "Teuerung 2026: Inflation geht im November leicht auf 1,4 Prozent zurück", "s": "SRF", "u": "https://www.srf.ch/news/schweiz/teuerung-2026-inflation-geht-im-november-leicht-auf-1-4-prozent-zurueck"},
 {"t": "Fragen und Antworten zur Geldpolitik", "s": "Schweizerische Nationalbank", "u": "https://www.snb.ch/de/services-events/digital-services/faq-overview/qas_gp_strat"}],
 "aussprache":{},
-"audio":{"src": "audio/inflation.m4a", "dur": 156.6, "t": [0.25, 3.4, 9.07, 28.74, 30.69, 55.46, 73.8, 75.83, 99.29, 108.86, 110.41, 127.16, 147.25]}},
+"talk":"Würdest du lieber dein ganzes Geld auf dem Konto lassen oder einen Teil anlegen? Warum?",
+"quiz":[
+{"q": "Wie lange dauert es bei zwei Prozent Inflation, bis Geld nur noch halb so viel wert ist?", "a": ["10 Jahre", "35 Jahre", "100 Jahre"], "r": 1, "e": "Bei fünf Prozent sind es 15 Jahre, bei zehn Prozent nur sieben."},
+{"q": "Warum sind dauernd sinkende Preise schlecht?", "a": ["Weil Bargeld ungültig wird", "Weil die Löhne zu stark steigen", "Weil alle mit dem Kaufen warten"], "r": 2, "e": "Firmen verkaufen weniger, und die Wirtschaft kann in eine Krise rutschen."},
+{"q": "Was macht die Nationalbank, wenn die Preise zu stark steigen?", "a": ["Sie erhöht den Leitzins", "Sie senkt den Leitzins", "Sie legt die Preise fest"], "r": 0, "e": "Kredite werden teurer, die Leute geben weniger aus, und die Preise beruhigen sich."}],
+"audio":{"src": "audio/inflation.m4a", "dur": 144.2, "t": [0.25, 3.29, 8.55, 26.48, 28.5, 50.54, 67.57, 69.44, 91.12, 100.42, 101.94, 116.73, 135.34]}},
 
 {"id":"maerket",
 "date":"2026-12-23",
@@ -163,5 +183,10 @@
 {"t": "The State Border of Märket", "s": "Rajamme Vartijat 5/1987, Zeitschrift des finnischen Grenzschutzes", "u": "https://www.qsl.net/pa8km/borderland/europa/fi-se-market_bestanden/Rajamme-Vartijat_5-1987-gecorrigeerd.pdf"},
 {"t": "Märket", "s": "Wikipedia, englisch", "u": "https://en.wikipedia.org/wiki/M%C3%A4rket"}],
 "aussprache":{"Märket": "Märkett", "Åland": "Oland"},
-"audio":{"src": "audio/maerket.m4a", "dur": 133.8, "t": [0.25, 5.4, 13.3, 29.21, 31.01, 46.65, 48.65, 67.99, 75.79, 77.58, 95.94, 113.8, 123.9]}}
+"talk":"Wo sollte man heute noch Grenzen verschieben, weil sie unpraktisch sind?",
+"quiz":[
+{"q": "Welche zwei Länder teilen sich die Insel Märket?", "a": ["Schweden und Finnland", "Norwegen und Schweden", "Finnland und Estland"], "r": 0, "e": "Die Grenze führt mitten über den Felsen."},
+{"q": "Was war das Problem mit dem Leuchtturm?", "a": ["Er war zu niedrig", "Er stand auf der falschen Seite", "Er gehörte niemandem"], "r": 1, "e": "Er wurde für Finnland gebaut, stand aber in Schweden."},
+{"q": "Warum gibt es auf Märket kaum Grenzsteine?", "a": ["Weil der Fels zu hart ist", "Weil sie verboten sind", "Weil Treibeis sie abscheren würde"], "r": 2, "e": "Darum sind die meisten Grenzpunkte einfach Löcher im Fels."}],
+"audio":{"src": "audio/maerket.m4a", "dur": 127.7, "t": [0.25, 5.44, 13.46, 28.75, 30.4, 45.18, 47.37, 65.66, 72.91, 74.48, 91.55, 108.56, 117.72]}}
 ]
