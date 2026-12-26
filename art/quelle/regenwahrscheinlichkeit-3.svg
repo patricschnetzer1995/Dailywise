@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="klima">
+<ellipse cx="500" cy="660" rx="270" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><path d="M500,150 L770,272 L500,396 L230,272Z" fill="#fffdf8" stroke="#fffdf8" stroke-width="24" stroke-linejoin="round"/></g>
+<g filter="url(#gross)"><path d="M230,290 L492,410 V682 L230,552Z" fill="#eadfca" stroke="#eadfca" stroke-width="24" stroke-linejoin="round"/></g>
+<g filter="url(#gross)"><path d="M770,290 L508,410 V682 L770,552Z" fill="#d9c7a5" stroke="#d9c7a5" stroke-width="24" stroke-linejoin="round"/></g>
+<g transform="matrix(.9 -.41 0 1 0 0)"></g>
+<ellipse cx="500" cy="199" rx="27" ry="16" fill="#24384d"/>
+<ellipse cx="418" cy="236" rx="27" ry="16" fill="#24384d"/>
+<ellipse cx="336" cy="273" rx="27" ry="16" fill="#24384d"/>
+<ellipse cx="664" cy="273" rx="27" ry="16" fill="#24384d"/>
+<ellipse cx="582" cy="310" rx="27" ry="16" fill="#24384d"/>
+<ellipse cx="500" cy="347" rx="27" ry="16" fill="#24384d"/>
+<ellipse cx="289" cy="369" rx="17" ry="26" fill="#24384d" transform="rotate(-14 289 369)"/>
+<ellipse cx="361" cy="476" rx="17" ry="26" fill="#24384d" transform="rotate(-14 361 476)"/>
+<ellipse cx="433" cy="583" rx="17" ry="26" fill="#24384d" transform="rotate(-14 433 583)"/>
+<ellipse cx="573" cy="436" rx="17" ry="26" fill="#24384d" transform="rotate(14 573 436)"/>
+<ellipse cx="705" cy="516" rx="17" ry="26" fill="#24384d" transform="rotate(14 705 516)"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="politik">
+<g filter="url(#gross)"><path d="M150,640 V470 A350,330 0 0 1 850,470 V640 H740 V480 A240,220 0 0 0 260,480 V640Z" fill="#95745a"/></g>
+<g filter="url(#klein)"><circle cx="200" cy="480" r="25" fill="#7f9775"/></g><path d="M190,480 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="208" cy="424" r="25" fill="#7f9775"/></g><path d="M198,424 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="230" cy="372" r="25" fill="#7f9775"/></g><path d="M220,372 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="265" cy="324" r="25" fill="#7f9775"/></g><path d="M255,324 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="313" cy="285" r="25" fill="#7f9775"/></g><path d="M303,285 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="370" cy="255" r="25" fill="#7f9775"/></g><path d="M360,255 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="433" cy="236" r="25" fill="#7f9775"/></g><path d="M423,236 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="500" cy="230" r="25" fill="#7f9775"/></g><path d="M490,230 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="567" cy="236" r="25" fill="#7f9775"/></g><path d="M557,236 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="630" cy="255" r="25" fill="#7f9775"/></g><path d="M620,255 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="687" cy="285" r="25" fill="#a3604a"/></g><path d="M678,276 l18,18 m0,-18 l-18,18" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="735" cy="324" r="25" fill="#7f9775"/></g><path d="M725,324 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="770" cy="372" r="25" fill="#7f9775"/></g><path d="M760,372 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="792" cy="424" r="25" fill="#7f9775"/></g><path d="M782,424 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="800" cy="480" r="25" fill="#7f9775"/></g><path d="M790,480 l7,8 l13,-15" fill="none" stroke="#fffdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="490" text-anchor="middle" font-size="58" fill="#506752">14 Ja</text>
+<text x="500" y="560" text-anchor="middle" font-size="58" fill="#a3604a">1 Nein</text>
+</svg>

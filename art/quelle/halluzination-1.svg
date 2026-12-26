@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="ki">
+<ellipse cx="400" cy="724" rx="170" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g filter="url(#gross)"><rect x="260" y="90" width="290" height="620" rx="46" fill="#24384d"/></g><rect x="278" y="108" width="254" height="584" rx="32" fill="#f6f1e7"/><rect x="365.0" y="120" width="80" height="16" rx="8" fill="#24384d"/>
+<g filter="url(#klein)"><rect x="360" y="180" width="164" height="64" rx="24" fill="#5b879b"/></g>
+<path d="M384,212 H496" fill="none" stroke="#fffdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#gross)"><path d="M330,300 H770 Q806,300 806,336 V500 Q806,536 770,536 H400 L340,590 L350,536 H330 Q294,536 294,500 V336 Q294,300 330,300Z" fill="#cbbfd3"/></g>
+<path d="M340,356 H640" fill="none" stroke="#8d7796" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,400 H600" fill="none" stroke="#8d7796" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,444 H650" fill="none" stroke="#8d7796" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340,488 H540" fill="none" stroke="#8d7796" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><circle cx="716" cy="418" r="58" fill="#fffdf8"/></g>
+<text x="716" y="446" text-anchor="middle" font-size="82" fill="#a3604a">?</text>
+</svg>

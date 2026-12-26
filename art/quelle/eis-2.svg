@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="wissenschaft">
+<rect x="-10" y="-10" width="1020" height="230" rx="0" fill="#cddce2"/>
+<path d="M-10,170 Q120,120 260,180 H740 Q880,120 1010,170 V230 H-10Z" fill="#fffdf8"/>
+<clipPath id="see"><rect x="-10" y="220" width="1020" height="600" rx="0" fill="#fffdf8"/></clipPath><g clip-path="url(#see)"><rect x="-10" y="220" width="1020" height="600" rx="0" fill="#a5c3d1"/><rect x="-10" y="360" width="1020" height="460" rx="0" fill="#5b879b" opacity=".55"/><rect x="-10" y="520" width="1020" height="300" rx="0" fill="#28527a" opacity=".5"/><path d="M-10,220 Q60,560 260,680 Q500,760 740,680 Q940,560 1010,220 V820 H-10Z" fill="#95745a"/><path d="M-10,300 Q80,620 270,720 Q500,790 730,720 Q920,620 1010,300 V820 H-10Z" fill="#5f4837" opacity=".5"/></g>
+<g filter="url(#gross)"><rect x="30" y="200" width="940" height="52" rx="12" fill="#fffdf8"/></g>
+<path d="M120,226 l60,-8 l30,14 M420,230 l50,-14 l40,10 M690,222 l70,12" fill="none" stroke="#a5c3d1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,662 q-14,-36 0,-66 q12,-30 0,-60" fill="none" stroke="#7f9775" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280,684 q-14,-36 0,-66 q12,-30 0,-60" fill="none" stroke="#7f9775" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M730,684 q-14,-36 0,-66 q12,-30 0,-60" fill="none" stroke="#7f9775" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M765,660 q-14,-36 0,-66 q12,-30 0,-60" fill="none" stroke="#7f9775" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(380,640) scale(0.9)"><g transform="translate(-500,-400)"><g filter="url(#klein)"><g transform="translate(500,400)"><path d="M-70,0 Q-20,-46 50,-10 L92,-36 L84,0 L92,36 L50,10 Q-20,46 -70,0Z" fill="#c78468"/></g></g></g><circle cx="-42" cy="-6" r="6" fill="#24384d"/><path d="M-20,-16 q12,16 0,32" fill="none" stroke="#fffdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></g>
+<g transform="translate(640,620) scale(0.66)"><g transform="translate(-500,-400)"><g filter="url(#klein)"><g transform="translate(500,400)"><path d="M-70,0 Q-20,-46 50,-10 L92,-36 L84,0 L92,36 L50,10 Q-20,46 -70,0Z" fill="#cfa863"/></g></g></g><circle cx="-42" cy="-6" r="6" fill="#24384d"/><path d="M-20,-16 q12,16 0,32" fill="none" stroke="#fffdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></g>
+<g transform="translate(540,680) scale(0.72)"><g transform="translate(-500,-400)"><g filter="url(#klein)"><g transform="translate(500,400)"><path d="M-70,0 Q-20,-46 50,-10 L92,-36 L84,0 L92,36 L50,10 Q-20,46 -70,0Z" fill="#a3604a"/></g></g></g><circle cx="-42" cy="-6" r="6" fill="#24384d"/><path d="M-20,-16 q12,16 0,32" fill="none" stroke="#fffdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></g>
+<text x="500" y="304" text-anchor="middle" font-size="38" fill="#24384d">0 Grad</text>
+<text x="500" y="410" text-anchor="middle" font-size="38" fill="#fffdf8">2 Grad</text>
+<text x="500" y="575" text-anchor="middle" font-size="38" fill="#fffdf8">rund 4 Grad</text>
+</svg>

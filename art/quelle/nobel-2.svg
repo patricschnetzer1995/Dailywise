@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="persoenlichkeiten">
+<ellipse cx="500" cy="684" rx="250" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<path d="M500,250 Q500,130 610,140 Q730,150 700,80" fill="none" stroke="#2f3133" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#klein)"><path d="M700,20 L712,60 L752,56 L722,82 L742,118 L704,98 L676,128 L682,88 L646,72 L686,62Z" fill="#cfa863"/></g>
+<g filter="url(#gross)"><rect x="352" y="270" width="96" height="380" rx="18" fill="#a3604a"/></g><ellipse cx="400" cy="284" rx="47" ry="15" fill="#dfb6a7"/><circle cx="400" cy="283" r="10" fill="#24384d"/>
+<g filter="url(#gross)"><rect x="552" y="270" width="96" height="380" rx="18" fill="#a3604a"/></g><ellipse cx="600" cy="284" rx="47" ry="15" fill="#dfb6a7"/><circle cx="600" cy="283" r="10" fill="#24384d"/>
+<g filter="url(#gross)"><rect x="452" y="250" width="96" height="420" rx="18" fill="#a3604a"/></g><ellipse cx="500" cy="264" rx="47" ry="15" fill="#dfb6a7"/><circle cx="500" cy="263" r="10" fill="#24384d"/>
+<g filter="url(#gross)"><rect x="334" y="400" width="332" height="44" rx="10" fill="#95745a"/></g>
+<g filter="url(#gross)"><rect x="334" y="540" width="332" height="44" rx="10" fill="#95745a"/></g>
+<g filter="url(#klein)"><rect x="420" y="456" width="160" height="72" rx="6" fill="#eadfca"/></g>
+<text x="500" y="502" text-anchor="middle" font-size="44" fill="#5f4837" class="serif">1867</text>
+</svg>

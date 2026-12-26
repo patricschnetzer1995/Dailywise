@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="psychologie">
+<ellipse cx="500" cy="650" rx="340" ry="22" fill="#5f4837" opacity=".22" filter="url(#weich)"/>
+<g transform="translate(590,390) scale(1.15)"><g transform="translate(-500,-400)"><g filter="url(#klein)"><g transform="translate(500,400)"><path d="M-46,150 V40 Q-46,-20 0,-20 Q46,-20 46,40 V150 Q0,166 -46,150Z" fill="#bcb6aa"/><circle cx="0" cy="-62" r="36" fill="#e2c3a5"/></g></g></g></g>
+<g transform="translate(860,390) scale(1.15)"><g transform="translate(-500,-400)"><g filter="url(#klein)"><g transform="translate(500,400)"><path d="M-46,150 V40 Q-46,-20 0,-20 Q46,-20 46,40 V150 Q0,166 -46,150Z" fill="#bcb6aa"/><circle cx="0" cy="-62" r="36" fill="#e2c3a5"/></g></g></g></g>
+<g transform="translate(725,420) scale(1.35)"><g transform="translate(-500,-400)"><g filter="url(#klein)"><g transform="translate(500,400)"><path d="M-46,150 V40 Q-46,-20 0,-20 Q46,-20 46,40 V150 Q0,166 -46,150Z" fill="#28527a"/><circle cx="0" cy="-62" r="36" fill="#e2c3a5"/></g></g></g></g>
+<g transform="translate(250,430) scale(1.35)"><g transform="translate(-500,-400)"><g filter="url(#klein)"><g transform="translate(500,400)"><path d="M-46,150 V40 Q-46,-20 0,-20 Q46,-20 46,40 V150 Q0,166 -46,150Z" fill="#c78468"/><circle cx="0" cy="-62" r="36" fill="#e2c3a5"/></g></g></g></g>
+<g filter="url(#gross)"><path d="M296,470 L420,440" fill="none" stroke="#c78468" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><circle cx="438" cy="436" r="22" fill="#e2c3a5"/></g>
+<g filter="url(#gross)"><path d="M190,90 H640 Q670,90 670,120 V216 Q670,246 640,246 H350 L300,300 L300,246 H190 Q160,246 160,216 V120 Q160,90 190,90Z" fill="#fffdf8"/></g>
+<text x="415" y="152" text-anchor="middle" font-size="36" fill="#2f3133">Sie in der blauen Jacke,</text>
+<text x="415" y="204" text-anchor="middle" font-size="36" fill="#a3604a">rufen Sie die 144 an!</text>
+</svg>

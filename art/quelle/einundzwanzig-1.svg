@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="sprache">
+<g filter="url(#gross)"><text x="400" y="560" text-anchor="middle" font-size="400" fill="#5b879b" class="serif">2</text><text x="610" y="560" text-anchor="middle" font-size="400" fill="#c78468" class="serif">1</text></g>
+<path d="M610,200 Q506,90 404,186" fill="none" stroke="#24384d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M404,140 V190 L454,186" fill="none" stroke="#24384d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="610" y="650" text-anchor="middle" font-size="48" fill="#a3604a">ein</text>
+<text x="400" y="650" text-anchor="middle" font-size="48" fill="#28527a">zwanzig</text>
+</svg>

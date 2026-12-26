@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" data-thema="religion">
+<g filter="url(#gross)"><rect x="130" y="230" width="220" height="270" rx="28" fill="#fffdf8"/></g><g filter="url(#klein)"><ellipse cx="240" cy="321" rx="14" ry="24" fill="#dfb6a7" transform="rotate(0 240 346)"/><ellipse cx="240" cy="321" rx="14" ry="24" fill="#dfb6a7" transform="rotate(72 240 346)"/><ellipse cx="240" cy="321" rx="14" ry="24" fill="#dfb6a7" transform="rotate(144 240 346)"/><ellipse cx="240" cy="321" rx="14" ry="24" fill="#dfb6a7" transform="rotate(216 240 346)"/><ellipse cx="240" cy="321" rx="14" ry="24" fill="#dfb6a7" transform="rotate(288 240 346)"/><circle cx="240" cy="346" r="12" fill="#cfa863"/></g><path d="M240,382 V440" fill="none" stroke="#7f9775" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M240,430 q26,-4 34,-28" fill="none" stroke="#7f9775" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#gross)"><rect x="390" y="230" width="220" height="270" rx="28" fill="#fffdf8"/></g><rect x="410" y="250" width="180" height="230" rx="18" fill="#24384d"/><g filter="url(#klein)"><circle cx="500" cy="365" r="62" fill="#eadfca"/></g><circle cx="482" cy="350" r="10" fill="#d9c7a5"/><circle cx="520" cy="384" r="13" fill="#d9c7a5"/><circle cx="512" cy="340" r="7" fill="#d9c7a5"/>
+<g filter="url(#gross)"><rect x="650" y="230" width="220" height="270" rx="28" fill="#fffdf8"/></g><rect x="650" y="230" width="220" height="70" rx="28" fill="#a3604a"/><rect x="650" y="270" width="220" height="30" rx="0" fill="#a3604a"/><text x="760" y="280" text-anchor="middle" font-size="38" fill="#fffdf8">SO</text><text x="760" y="420" text-anchor="middle" font-size="110" fill="#24384d" class="serif">?</text>
+<text x="240" y="570" text-anchor="middle" font-size="30" fill="#2f3133">Frühlingsanfang</text>
+<text x="500" y="570" text-anchor="middle" font-size="30" fill="#2f3133">Vollmond</text>
+<text x="760" y="570" text-anchor="middle" font-size="30" fill="#2f3133">Sonntag</text>
+<text x="240" y="190" text-anchor="middle" font-size="44" fill="#a3604a">1</text>
+<text x="500" y="190" text-anchor="middle" font-size="44" fill="#a3604a">2</text>
+<text x="760" y="190" text-anchor="middle" font-size="44" fill="#a3604a">3</text>
+<path d="M360,365 h18 M620,365 h18" fill="none" stroke="#a3604a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
