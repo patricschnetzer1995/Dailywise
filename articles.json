@@ -1,4 +1,46 @@
 [
+{"id":"japan-arbeit",
+"date":"2026-12-26",
+"wunsch":12,
+"entwurf":true,
+"topic":"wirtschaft",
+"title":"Warum arbeiten Japaner so viel?",
+"short":"Weil Überstunden in Japan lange der Preis für eine sichere Stelle waren. Im Durchschnitt arbeiten Japaner heute aber weniger als Amerikaner.",
+"images":[
+{"src": "art/thema-wirtschaft.webp", "alt": "Themenbild Wirtschaft und Finanzen", "cap": "Der Artikel gehört zum Thema Wirtschaft und Finanzen."}
+],
+"body":[
+{"p": "Stell dir ein Büro in Tokio vor, abends um sieben. Die Arbeit wäre eigentlich erledigt, doch der Chef sitzt noch am Pult. Also bleiben alle sitzen. In Japan gibt es dafür ein eigenes Wort: Tsukiai Zangyo, Überstunden aus Rücksicht auf die anderen.[1]"},
+{"h": "Der Tausch: Sicherheit gegen Zeit"},
+{"p": "Der wichtigste Grund ist aber kein Gefühl, sondern ein System. In den 1950er-Jahren verbreitete sich in Japan die langfristige Anstellung.[2] Firmen vermeiden es, in schlechten Zeiten Leute zu entlassen. Dafür stellen sie in guten Zeiten nicht einfach neue ein, sondern lassen die eigenen länger arbeiten. Die Überstunden sind ein Puffer. Wer sie leistet, bekommt dafür eine sichere Stelle.[1]"},
+{"h": "Nie richtig fertig"},
+{"p": "Dazu kommt, wie die Arbeit verteilt ist. Viele Angestellte haben keine klar begrenzte Aufgabe, sondern sollen vieles können. Darum ist schwer zu sagen, wann man fertig ist. Bei der Beurteilung zählt oft nicht nur das Ergebnis, sondern auch Fleiss und Einsatz.[1]"},
+{"p": "In einer Umfrage von 2011 nannten 64 Prozent der Befragten einfach zu viel Arbeit als Grund für Überstunden. Nur rund 10 Prozent sagten, sie könnten schlecht gehen, solange andere noch arbeiten.[1]"},
+{"p": "Auch das Gesetz half lange wenig. Schloss eine Firma eine Vereinbarung mit den Angestellten ab, blieben Überstunden ohne Strafe. Verbindliche Obergrenzen mit Strafen gelten erst seit 2019, für einige Berufe sogar erst seit 2024.[3]"},
+{"h": "Stimmt das Bild überhaupt noch?"},
+{"p": "Nur zum Teil. 1985 arbeiteten Erwerbstätige in Japan im Schnitt 2093 Stunden pro Jahr. 2024 waren es noch 1617, in den USA dagegen 1796. Ganz genau vergleichen lassen sich die Länder mit diesen Zahlen allerdings nicht.[4]"},
+{"p": "Der Durchschnitt täuscht aber. Er sank zu einem grossen Teil, weil mehr Menschen Teilzeit arbeiten.[3] Vollzeitangestellte kamen 2023 immer noch auf 1962 Stunden.[5] Im gleichen Jahr arbeiteten 15 Prozent der Japaner mindestens 49 Stunden pro Woche. In Deutschland waren es knapp 5 Prozent.[3]"},
+{"h": "Ein Wort für den Tod"},
+{"p": "Wie ernst das Problem ist, zeigt ein anderes Wort: Karoshi, Tod durch Überarbeitung. Forscher verwendeten es 1978 zum ersten Mal. Das Risiko für einen Hirnschlag steigt, wenn jemand mehr als 45 Überstunden im Monat macht.[6] Trotzdem lockerte die Regierung im September 2026 die Aufsicht über Überstunden, auch weil Arbeitskräfte fehlen.[7]"}
+],
+"tell":"In Japan gibt es ein eigenes Wort für Überstunden, die man nur macht, weil der Chef noch da ist.",
+"more":{"t": "Japan: Arbeiten bis zum Umfallen", "s": "DGB Bildungswerk", "u": "https://bildung.dgb-bildungswerk.de/weltweit/japan-arbeiten-bis-zum-umfallen"},
+"sources":[
+{"t": "Why do the Japanese Work Long Hours?", "s": "Japanisches Institut für Arbeitsforschung JILPT, 2019", "u": "https://www.jil.go.jp/english/jli/documents/2019/018-04.pdf"},
+{"t": "JILPT Research Eye: Japanese-style employment", "s": "Japanisches Institut für Arbeitsforschung JILPT", "u": "https://www.jil.go.jp/english/researcheye/bn/RE028.html"},
+{"t": "Current State of Working Hours and Work Style Reform in Japan", "s": "Japanisches Institut für Arbeitsforschung JILPT, 2025", "u": "https://www.jil.go.jp/english/jli/documents/2025/054-05.pdf"},
+{"t": "Arbeitsstunden pro Person im Ländervergleich, nach Daten der OECD", "s": "Japanisches Institut für Arbeitsforschung JILPT, 2026", "u": "https://www.jil.go.jp/kokunai/statistics/databook/2026/06/d2026_6T-01.pdf"},
+{"t": "White Paper on Overwork in Japan", "s": "Nippon.com, 2024", "u": "https://www.nippon.com/en/japan-data/h02171/white-paper-on-overwork-in-japan-shows-record-rise-in-recognized-work-related-mental-healt.html"},
+{"t": "Prevention and future issues of karoshi and suicide by overwork in Japan", "s": "Nationales Institut für öffentliche Gesundheit, Japan, 2024", "u": "https://www.niph.go.jp/journal/data/73-1/202473010003.pdf"},
+{"t": "Japan to relax overtime regulation", "s": "AFP in The Korea Times, 2026", "u": "https://www.koreatimes.co.kr/world/20260901/japan-to-relax-overtime-regulation-under-workaholic-pm"}
+],
+"aussprache":{"Tsukiai Zangyo": "Zuki-ai Sangjo", "Karoshi": "Karoschi", "USA": "U Es A"},
+"talk":"Was wäre dir lieber: eine sichere Stelle mit vielen Überstunden oder mehr Freizeit mit mehr Risiko, und warum?",
+"quiz":[
+{"q": "Warum waren Überstunden für japanische Firmen lange so praktisch?", "a": ["Sie waren von der Steuer befreit", "Sie ersetzten neue Stellen in guten Zeiten", "Sie waren vom Gesetz vorgeschrieben"], "r": 1, "e": "Die Firmen liessen die eigenen Leute länger arbeiten und mussten dafür in schlechten Zeiten weniger entlassen."},
+{"q": "Warum sank die durchschnittliche Arbeitszeit in Japan so stark?", "a": ["Weil Vollzeitstellen verboten wurden", "Weil alle nur noch vier Tage arbeiten", "Weil mehr Menschen Teilzeit arbeiten"], "r": 2, "e": "Teilzeit drückt den Durchschnitt, die Arbeitszeit der Festangestellten änderte sich seit den 2000er-Jahren wenig."},
+{"q": "Was bedeutet das japanische Wort Karoshi?", "a": ["Tod durch Überarbeitung", "Anstellung auf Lebenszeit", "Ausflug mit der Firma"], "r": 0, "e": "Das Wort steht für Menschen, die an den Folgen von zu viel Arbeit sterben."}
+]},
 {"id":"ruanda",
 "date":"2026-12-28",
 "topic":"geschichte",
