@@ -1,0 +1,22 @@
+# Schickt jeden Morgen die Mitteilung zum Artikel des Tages aufs Handy, siehe tools/mitteilung.mjs.
+# GitHub startet Zeitpläne oft verspätet. Darum startet jeder Lauf früh und wartet bis zur eingestellten Minute.
+name: Mitteilung
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  issues:
+    types: [opened]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  senden:
+    if: github.event_name == 'schedule' || (github.event.issue.title == 'Mitteilung' && github.event.issue.user.login == github.repository_owner)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - run: curl -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/tools/mitteilung.mjs" -o mitteilung.mjs && node mitteilung.mjs
+        env:
+          WARUM: ${{ secrets.WARUM }}
+          GITHUB_TOKEN: ${{ github.token }}
+          SEITE: https://patricschnetzer1995.github.io/Dailywise/

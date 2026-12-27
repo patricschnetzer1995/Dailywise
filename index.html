@@ -171,6 +171,7 @@ html.dark .nach{--nb:#1d1d1b;--card:#2a2926;--soft:#383632;--line:#3a3834}
 .rh ol{list-style:none;margin:10px 0 0;padding:0}.rh li{border-top:1px solid var(--line)}.rh li:first-child{border:0}.rh li>*{display:flex;gap:14px;width:100%;padding:13px 0;font-size:16px;font-weight:550;line-height:1.35}.rh i{flex:none;font-style:normal;color:var(--muted);width:14px}.rh .zu{color:var(--muted);font-weight:450}.rh small{display:block;font-size:13px;margin-top:2px}.rh .da{color:var(--acc)}
 #sh input{width:100%;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font:inherit;font-size:16px;min-height:50px;padding:0 16px;margin-top:10px;outline:0}#sh input:focus{box-shadow:0 0 0 2px var(--acc)}
 .card .btn.w{width:100%;margin-top:14px;padding:0 20px}.btn.s{background:var(--soft);color:var(--ink)}
+.mis{list-style:none;counter-reset:m;padding:0;margin:14px 0 0}.mis li{counter-increment:m;display:grid;grid-template-columns:26px 1fr;gap:0 12px;align-items:center;margin-top:12px}.mis li::before{content:counter(m);font-weight:650;color:var(--acc);text-align:center}#sh .mis .btn{margin:0;text-decoration:none}#sh .mis p{grid-column:2;margin:8px 4px 2px;font-size:15px}
 .weg{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 /* Teilen und Bild gross */
 dialog{border:0;padding:0;color:var(--ink);max-width:none;max-height:none}dialog::backdrop{background:rgba(18,16,14,.55)}
@@ -368,7 +369,7 @@ const V={
  },
  mehr(){
   const seg=(k,o)=>`<div class="seg">${o.map(([v,l])=>`<button data-set="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${l}</button>`).join("")}</div>`;
-  return headZu("Optionen")+`<h2 class="sub">Neuer Artikel erscheint um</h2><div class="box"><label class="set">Montag bis Freitag<input type="time" id="wt" value="${esc(S.wt)}"></label><label class="set">Samstag und Sonntag<input type="time" id="we" value="${esc(S.we)}"></label></div>
+  return headZu("Optionen")+`<h2 class="sub">Neuer Artikel erscheint um</h2><div class="box"><label class="set">Montag bis Freitag<input type="time" id="wt" value="${esc(S.wt)}"></label><label class="set">Samstag und Sonntag<input type="time" id="we" value="${esc(S.we)}"></label><div class="set">Mitteilung<div class="seg">${[["0","Aus"],["1","Ein"]].map(([v,l])=>`<button data-mi="${v}" aria-pressed="${(S.mi&&S.mi.an?"1":"0")===v}">${l}</button>`).join("")}</div></div></div>
   <h2 class="sub">Lesen und Hören</h2><div class="box"><div class="set">Schrift${seg("fs",[["s","Klein"],["m","Mittel"],["l","Gross"]])}</div><div class="set">Tempo${seg("sp",[["0.9","Ruhig"],["1","Normal"],["1.15","Zügig"]])}</div></div>
   <h2 class="sub">Darstellung</h2><div class="box"><div class="set">Modus${seg("th",[["auto","Auto"],["light","Hell"],["dark","Dunkel"]])}</div></div>
   <h2 class="sub">Gelesen, Gemerkt und Quiz</h2><button class="btn s press" style="width:100%" data-si><span>Daten sichern</span></button><label class="btn s press" style="width:100%;margin-top:10px;cursor:pointer"><span>Sicherung laden</span><input type="file" id="sil" accept=".txt,text/plain" class="weg"></label>${S.si?`<p class="note">Zuletzt gesichert: ${fmt(S.si,{day:"numeric",month:"long",year:"numeric"})}</p>`:""}`;
@@ -442,9 +443,54 @@ function verbinden(t="Damit das klappt, braucht die App einmal einen Schlüssel 
  d.className="w";d.innerHTML=`<h3>Einmal verbinden</h3><p>${esc(t)}</p><a class="btn s press" style="margin:0;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener"><span>Schlüssel holen</span></a><input id="ghK" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Schlüssel einfügen" aria-label="Schlüssel einfügen"><button class="btn press" id="ghS"><span>Verbinden</span></button>`;if(!d.open)d.showModal();
 }
 function schluessel(){const k=$("#ghK").value.trim();if(!/^(github_pat_|ghp_)\w{20,}$/.test(k))return toast("Das ist kein gültiger Schlüssel"),$("#ghK").focus();S.gh=k;save();$("#sh").close();const f=offen;offen=null;if(f)f()}
+/* Mitteilungen: Die App bestellt sie mit einem verschlüsselten Issue, gesendet werden sie von tools/mitteilung.mjs in GitHub Actions.
+   S.mi: öffentliche Schlüssel (v fürs Senden, e zum Verschlüsseln), an, z: zuletzt bestellter Stand. S.mg: privater Teil, nur bis er bei GitHub hinterlegt ist. */
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""),unb=t=>Uint8Array.from(atob(t.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0));
+const EC={name:"ECDH",namedCurve:"P-256"},paar=()=>crypto.subtle.generateKey(EC,true,["deriveBits"]),roh=k=>crypto.subtle.exportKey("raw",k.publicKey);
+async function schliessen(o){
+ const k=await paar(),pub=new Uint8Array(await roh(k)),iv=crypto.getRandomValues(new Uint8Array(12)),z=await crypto.subtle.importKey("raw",unb(S.mi.e),EC,false,[]);
+ const h=await crypto.subtle.importKey("raw",await crypto.subtle.deriveBits({name:"ECDH",public:z},k.privateKey,256),"HKDF",false,["deriveKey"]),T=new TextEncoder();
+ const g=await crypto.subtle.deriveKey({name:"HKDF",hash:"SHA-256",salt:pub,info:T.encode("warum")},h,{name:"AES-GCM",length:256},false,["encrypt"]);
+ return b64(await new Blob([pub,iv,await crypto.subtle.encrypt({name:"AES-GCM",iv},g,T.encode(JSON.stringify(o)))]).arrayBuffer());
+}
+async function abo(){
+ const r=await navigator.serviceWorker.ready;let a=await r.pushManager.getSubscription();
+ if(a&&S.mi.k!==S.mi.v){await a.unsubscribe();a=null}
+ if(!a){a=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:unb(S.mi.v)});S.mi.k=S.mi.v;save()}
+ return a;
+}
+const stand=a=>[S.wt,S.we,a.endpoint].join("|");
+async function bestellen(test){
+ try{const a=await abo(),z=stand(a);await melden("Mitteilung",await schliessen({sub:a.toJSON(),wt:S.wt,we:S.we,test}),n=>{S.mi.z=z;save();if(test)warten(n)})}
+ catch(e){if(test)toast("Mitteilungen sind nicht möglich")}
+}
+async function warten(n){
+ $("#sh").close();toast("Die erste Mitteilung kommt gleich");
+ for(let i=0;i<40;i++){
+  await new Promise(ok=>setTimeout(ok,5000));let x;
+  try{x=await(await fetch(`https://api.github.com/repos/${REPO}/issues/${n}`,{cache:"no-store",headers:{Authorization:"Bearer "+S.gh}})).json()}catch(e){continue}
+  if(x.state!=="closed")continue;
+  if(x.state_reason==="completed"){S.mi.an=1;delete S.mg;save();if(st.v==="mehr"&&!st.a)render(1);return}
+  return S.mg?einrichten("Der Schlüssel passt nicht. Versuch es nochmals."):toast("Das hat nicht geklappt");
+ }
+ toast("Das hat nicht geklappt");
+}
+function einrichten(t){
+ const d=$("#sh");d.className="w";d.innerHTML=`<h3>Einmal einrichten</h3>${t?`<p>${esc(t)}</p>`:""}<ol class="mis"><li><button class="btn s press" id="miK"><span>Schlüssel kopieren</span></button></li><li><a class="btn s press" href="https://github.com/${REPO}/settings/secrets/actions/new" target="_blank" rel="noopener"><span>GitHub öffnen</span></a><p>Name: <b>WARUM</b><br>Secret: Schlüssel einfügen<br>Dann «Add secret»</p></li><li><button class="btn press" id="miF"><span>Fertig</span></button></li></ol>`;if(!d.open)d.showModal();
+}
+async function mitteilung(an){
+ if(!an){if(S.mi)S.mi.an=0;save();render(1);try{const a=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(a)await a.unsubscribe()}catch(e){}return}
+ if(S.mi&&S.mi.an)return;
+ if(!("Notification" in window&&"PushManager" in window))return toast("Öffne «Warum?» vom Homescreen");
+ if(await Notification.requestPermission()!=="granted")return toast("In den iPhone-Einstellungen erlauben");
+ if(!S.mi){const P=await Promise.all([paar(),paar()]),J=await Promise.all(P.map(k=>crypto.subtle.exportKey("jwk",k.privateKey))),O=await Promise.all(P.map(roh));S.mi={v:b64(O[0]),e:b64(O[1])};S.mg=J[0].d+"."+J[1].d;save()}
+ S.mg?einrichten():bestellen(1);
+}
+/* Neue Uhrzeit oder neue Push-Adresse weitergeben */
+let abT;const abgleich=(w=0)=>{clearTimeout(abT);if(S.mi&&S.mi.an&&S.gh)abT=setTimeout(async()=>{try{if(Notification.permission==="granted"&&stand(await abo())!==S.mi.z)bestellen(0)}catch(e){}},w)};
 /* Daten sichern: alles ausser dem Schlüssel als Datei, die man in Dateien ablegt */
 async function sichern(){
- const{gh,...d}=S,f=new File([JSON.stringify({warum:1,stand:new Date().toISOString(),d})],`warum-sicherung-${iso(new Date())}.txt`,{type:"text/plain"});
+ const{gh,mi,mg,...d}=S,f=new File([JSON.stringify({warum:1,stand:new Date().toISOString(),d})],`warum-sicherung-${iso(new Date())}.txt`,{type:"text/plain"});
  try{
   if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f]});
   else{const l=document.createElement("a");l.href=URL.createObjectURL(f);l.download=f.name;l.click()}
@@ -687,6 +733,9 @@ document.addEventListener("click",e=>{
  if(t=c("[data-go]")){go(t.dataset.go,1);return}
  if(c("[data-wu]")){wunsch();return}
  if(c("#ghS")){schluessel();return}
+ if(t=c("[data-mi]")){mitteilung(+t.dataset.mi);return}
+ if(c("#miK")){navigator.clipboard.writeText(S.mg).then(()=>$("#miK span").textContent="Kopiert",()=>$("#miK span").textContent=S.mg);return}
+ if(c("#miF")){bestellen(1);return}
  if(c("#shB")){sharePic();return}
  if(c("#shL")){const a=ALL.find(x=>x.id===$("#sh").dataset.id);if(a)shareLink(a);return}
  if(t=c("[data-tab]")){const v=t.dataset.tab;if(location.hash.slice(1)===v||(!location.hash&&v==="heute"))scrollTo({top:0,behavior:"smooth"});else{if(v==="archiv"){st.f="alle";st.q=""}go(v,1)}return}
@@ -709,7 +758,7 @@ document.addEventListener("input",e=>{
  if(e.target.id==="wf"){S.wu=e.target.value;save()}
  if(e.target.id==="plR"){au.currentTime=+e.target.value;e.target.style.setProperty("--p",100*e.target.value/e.target.max+"%")}
 });
-document.addEventListener("change",e=>{if(e.target.id==="sil"&&e.target.files[0]){laden(e.target.files[0]);e.target.value="";return}if(["wt","we"].includes(e.target.id)&&e.target.value){S[e.target.id]=e.target.value;save()}});
+document.addEventListener("change",e=>{if(e.target.id==="sil"&&e.target.files[0]){laden(e.target.files[0]);e.target.value="";return}if(["wt","we"].includes(e.target.id)&&e.target.value){S[e.target.id]=e.target.value;save();abgleich(5000)}});
 /* Fehlt ein Bild, springt das Themenbild ein, sonst bleibt die Fläche ruhig. */
 document.addEventListener("error",e=>{const m=e.target;if(m.tagName!=="IMG")return;const a=ALL.find(x=>x.images.some(i=>i.src===m.getAttribute("src")));if(a)m.src=`art/thema-${a.topic}.webp`;else m.style.visibility="hidden"},true);
 
@@ -720,7 +769,8 @@ fetch("tage.json").then(r=>r.json()).then(t=>{TAGE=t;if(!st.a&&!st.w&&!st.t&&st.
 async function load(first){
  try{const r=await fetch("articles.json",{cache:"no-store"});if(!r.ok)throw 0;const t=await r.text();
   ALL=JSON.parse(t);const s=t.length+"|"+list().map(a=>a.id).join(),da=eingetroffen();
-  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route()}else if(s!==sig&&!st.a&&!st.w&&(st.v!=="warum"||da)&&!["mehr","quiz"].includes(st.v)&&!["q","wf","nf"].includes(document.activeElement?.id))render(1);sig=s;
+  const h=location.hash.slice(1);
+  if(first){ALL.forEach(a=>{if(isRead(a)&&isOut(a))plan(a)});route();abgleich(3000)}else if(!st.a&&h!==st.key&&ALL.some(a=>a.id===h&&isOut(a)))route();else if(s!==sig&&!st.a&&!st.w&&(st.v!=="warum"||da)&&!["mehr","quiz"].includes(st.v)&&!["q","wf","nf"].includes(document.activeElement?.id))render(1);sig=s;
  }catch(e){if(first)view.innerHTML=head("Warum?")+`<div class="empty"><b>Keine Verbindung</b>Die Artikel konnten nicht geladen werden.<br><button class="btn" style="margin:18px auto 0;padding:0 22px" onclick="location.reload()">Nochmals versuchen</button></div>`}
  if(first){const s=$("#splash");setTimeout(()=>{s.classList.add("go");setTimeout(()=>s.remove(),380)},250)}
 }
