@@ -32,14 +32,20 @@ Patric kann in der App eine Stelle antippen und einen Fehler melden. Das Issue h
 Prüfen, pushen, Issue schliessen und in einem Satz melden, was geändert wurde oder warum nichts.
 
 ## Reihen
-Eine Reihe erzählt eine grössere Geschichte in drei bis fünf Artikeln, jeden Tag ein Teil. Sie steht in `reihen.json` mit `id`, `title` und `plan` (die Titelfragen der Reihe nach). Der Artikel bekommt `"reihe":{"id":"…","n":1}`. Jeder Teil muss auch allein verständlich sein und beginnt mit höchstens einem Satz Rückblick. Ändert sich bei der Recherche ein Titel, den Plan anpassen.
+Eine Reihe erzählt eine grosse Geschichte in drei bis fünf Artikeln. Sie steht in `reihen.json` mit `id`, `title`, `faden` (die Geschichte in ein bis zwei Sätzen, nur für den Lauf) und `plan` (die Titel der Reihe nach). Der Artikel bekommt `"reihe":{"id":"…","n":1}`. Die App zeigt dann überall "Reihe, Teil 1 von 4" und den Namen. Den Namen der Reihe darum nie in Titel oder Text wiederholen.
 
-Patric mag Reihen und will viele davon, um tiefer in ein Thema zu gehen. Darum beginnt drei Tage nach dem Ende einer Reihe die nächste aus `reihen.json`, von oben nach unten. Das bestimmt `tools/thema.py`. Dazwischen erscheinen einzelne Artikel. Die geplanten Reihen zeigt die App im Archiv unter "Demnächst".
+**Nie Teile an Tagen hintereinander.** Patric will Abwechslung (1.1.2027). Zwischen zwei Teilen erscheinen drei bis sechs einzelne Artikel aus anderen Themen, das bestimmt `tools/thema.py`. Eine begonnene Reihe geht zu Ende, bevor die nächste beginnt, von oben nach unten.
 
-Meldet `tools/pruefen.py` weniger als fünf neue Reihen, hinten neue ergänzen, bis acht geplant sind. Eine gute Reihe hat einen Bogen, der neugierig auf den nächsten Tag macht. Benachbarte Reihen kommen aus verschiedenen Gebieten. Jeder Titel beginnt mit Warum und stimmt in seiner Annahme.
+**Ein roter Faden.** Vor dem Schreiben `faden` und die bisherigen Teile der Reihe lesen.
+- Jeder Teil ist ein Kapitel derselben Geschichte und beantwortet eine Frage, die sich aus dem letzten ergibt.
+- Ab Teil 2 steht früh im Text ein Satz, der an den letzten Teil anschliesst, als Teil der Erzählung und für alle verständlich, die ihn verpasst haben. Kein "Im letzten Teil".
+- Die letzten ein bis zwei Sätze öffnen die Tür zum nächsten Teil, mit einer Tatsache, die neugierig macht. Kein "Mehr dazu im nächsten Teil". Der letzte Teil schliesst den Bogen zum Anfang.
+- Jeder Teil hat eine eigene Szene und muss auch allein spannend sein.
+
+Ändert sich bei der Recherche ein Titel, den Plan anpassen. Stimmt die Annahme eines geplanten Titels nicht, einen neuen suchen. Meldet `tools/pruefen.py` weniger als fünf neue Reihen, hinten neue ergänzen, bis acht geplant sind. Benachbarte Reihen kommen aus verschiedenen Gebieten. Für die Titel im Plan gelten die gleichen Regeln wie für jeden Titel.
 
 ## Fragen zum Antippen
-`fragen.json` enthält Fragen, von denen die App jeden Tag drei vorschlägt. Meldet `tools/pruefen.py` weniger als 30 offene, auf 50 auffüllen: erledigte entfernen, neue hinten anfügen. Jede beginnt mit Warum, stimmt in ihrer Annahme und mischt die Themen.
+`fragen.json` enthält Fragen, von denen die App jeden Tag drei vorschlägt. Meldet `tools/pruefen.py` weniger als 30 offene, auf 50 auffüllen: erledigte entfernen, neue hinten anfügen. Jede beginnt mit Warum, stimmt in ihrer Annahme und mischt die Themen. Es gelten die Regeln für Titel.
 
 ## Thema
 Das Thema ist zufällig, damit man nie weiss, was kommt. Kein Wochenplan.
@@ -85,7 +91,15 @@ Nicht geeignet sind Kuriositäten ohne Bezug und Fragen, die sich niemand stellt
 
 Nichts, was schon in `articles.json` steht. Tagespolitik nur als kurzer Bezug, sachlich und ohne Partei zu ergreifen.
 
-**Jeder Titel ist eine Frage und beginnt mit "Warum".** So heisst die App. Die Frage muss natürlich klingen. `short` steht gleich darunter, beantwortet sie in ein bis zwei kurzen Sätzen und beginnt **immer** mit "Weil". Die Antwort steht also am Anfang, der Artikel erzählt danach, wie es dazu kam. Er wiederholt sie im ersten Absatz nicht. Ist der Grund nicht gesichert, sagt `short` das im zweiten Satz.
+**Jeder Titel ist eine Frage und beginnt mit "Warum".** So heisst die App. Er entscheidet, ob Patric den Artikel öffnet, und soll "Oh, das will ich wissen" auslösen. Darum vor dem Festlegen mindestens acht Titel aufschreiben und den stärksten nehmen.
+- Ein guter Titel hat einen Widerspruch, eine Überraschung oder einen Menschen in einer ungewöhnlichen Lage. Er nennt etwas, das man sich vorstellen kann.
+- Höchstens etwa 11 Wörter, Alltagssprache. Keine Fachwörter, keine Schulbuchfrage, keine Jahreszahl, die nur Fachleute einordnen.
+- Er verspricht nur, was der Artikel belegt. Nichts übertreiben, kein "unglaublich", kein "Geheimnis".
+- Bei Krieg, Völkermord und Leid bleibt er schlicht.
+
+Schwach: "Warum brach 1798 die alte Eidgenossenschaft zusammen?" Stark: "Warum zerfiel die alte Schweiz in nur sechs Wochen?" Schwach: "Warum wollte Kennedy unbedingt auf den Mond?" Stark: "Warum versprach Kennedy den Mond, ohne zu wissen, wie man hinkommt?" Vorbilder: "Warum trank ein Arzt absichtlich Bakterien?" und "Warum kostete Happy Birthday im Film Tausende Dollar?"
+
+`short` steht gleich darunter, beantwortet sie in ein bis zwei kurzen Sätzen und beginnt **immer** mit "Weil". Die Antwort steht also am Anfang, der Artikel erzählt danach, wie es dazu kam. Er wiederholt sie im ersten Absatz nicht. Ist der Grund nicht gesichert, sagt `short` das im zweiten Satz.
 
 ## Schwierige Kapitel
 Zur Bildung gehört auch, was nicht schön ist: Kriege, Diktatoren, Völkermord, Sklaverei, Terror, Verbrechen, umstrittene Menschen. Patric will das ausdrücklich. Meldet `thema.py` "schwieriges Kapitel", handelt der Artikel davon. Nicht ausweichen und nichts beschönigen.

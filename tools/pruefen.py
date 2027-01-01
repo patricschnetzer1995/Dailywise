@@ -56,6 +56,8 @@ for a in A:
     if t := a.get("reihe"):
         if not any(r["id"] == t["id"] and 1 <= t["n"] <= len(r["plan"]) for r in REIHEN): f("reihe steht nicht in reihen.json")
         if any(x is not a and x.get("reihe") == t for x in A): f("dieser Teil der Reihe ist doppelt")
+        if any(r["id"] == t["id"] and t["n"] <= len(r["plan"]) and r["plan"][t["n"] - 1] != a["title"] for r in REIHEN): f("Titel und plan in reihen.json sind verschieden")
+        if a["date"] > "2027-01-02" and any(x is not a and "reihe" in x and abs((date.fromisoformat(x["date"]) - date.fromisoformat(a["date"])).days) < 4 for x in A): f("zu nah am letzten Teil einer Reihe, dazwischen gehören mindestens drei andere Artikel")
     if t := a.get("audio"):
         soll = 2 + sum("p" in b or "h" in b for b in a["body"])
         if not (R / t["src"]).is_file(): f("Aufnahme fehlt")
@@ -68,7 +70,7 @@ for k, x in json.loads((R / "tage.json").read_text()).items():
     if not isinstance(x["y"], int) or not x["u"].startswith("https://") or not 5 <= len(x["t"].split()) <= 30 or re.search("[ß„“”«»]", x["t"]): F.append(f"tage.json {k}: Jahr, Link oder Text stimmt nicht")
 if len(set(FRAGEN)) != len(FRAGEN) or any(not x.startswith("Warum ") or not x.endswith("?") for x in FRAGEN): F.append("fragen.json: doppelte Frage oder kein Warum …?")
 if (n := len(set(FRAGEN) - {a["title"] for a in A})) < 30: H.append(f"fragen.json: nur noch {n} offene Fragen, bitte auf 50 auffüllen")
-if any(not r.get("title") or not 3 <= len(r["plan"]) <= 5 for r in REIHEN): F.append("reihen.json: eine Reihe braucht einen Titel und 3 bis 5 Teile")
+if any(not r.get("title") or not r.get("faden") or not 3 <= len(r["plan"]) <= 5 for r in REIHEN): F.append("reihen.json: eine Reihe braucht title, faden und 3 bis 5 Teile")
 if (n := sum(not any(a.get("reihe", {}).get("id") == r["id"] for a in A) for r in REIHEN)) < 5: H.append(f"reihen.json: nur noch {n} neue Reihen geplant, bitte auf 8 auffüllen")
 if len(THEMEN) != 20: F.append("tools/thema.py: es müssen 20 Themen sein")
 print("\n".join(["Hinweis: " + x for x in H] + ["FEHLER: " + x for x in F]) or "Alles in Ordnung.")
