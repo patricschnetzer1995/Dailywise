@@ -1,4 +1,4 @@
-const C="dailywise-14";
+const C="dailywise-15";
 const THEMEN=["geschichte","schweiz","politik","wirtschaft","geografie","persoenlichkeiten","natur","klima","koerper","essen","psychologie","religion","technik","ki","wissenschaft","weltall","kunst","musik","sprache","sport"];
 const CORE=["./","articles.json","tage.json","fragen.json","reihen.json","icon-192.png","fonts/inter.woff2","fonts/serif.woff2",...THEMEN.map(t=>`art/thema-${t}.webp`)].map(p=>new URL(p,self.registration.scope).href);
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:"reload"})))).catch(()=>{}))});
