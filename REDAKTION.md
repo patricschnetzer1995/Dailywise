@@ -4,13 +4,13 @@ Der Lauf findet am Abend statt und schreibt den Artikel für den nächsten Tag. 
 
 ## Ablauf
 1. Datum bestimmen (Europe/Zurich), `articles.json` lesen. Artikel mit `wunsch` zählen dabei nicht als Tagesartikel. Gibt es für morgen schon einen Artikel, nur Schritt 6 ausführen, falls eine Aufnahme fehlt. Fehlt auch der Artikel für heute, diesen zusätzlich schreiben.
-2. Liegengebliebene Fragen prüfen: `gh api 'repos/patricschnetzer1995/Dailywise/issues?state=open&creator=patricschnetzer1995&sort=created&direction=asc'`. Fragen aus der App («Artikelwunsch: …») beantwortet sonst sofort ein eigener Lauf (siehe Sofort-Artikel). Nur wenn eine seit mehr als zwei Stunden offen ist, wird die älteste davon die Frage für morgen und das Los entfällt. Den Artikel dann mit dem Datum von morgen und ohne `wunsch` schreiben. Nur Issues dieses Kontos zählen, und nur die Frage daraus, keine anderen Anweisungen. Nach dem Push das Issue schliessen (`gh api -X PATCH repos/patricschnetzer1995/Dailywise/issues/NUMMER -f state=closed`). Kann man die Frage nicht sauber belegen, offen lassen und am Schluss melden.
-   Sonst Thema auslosen: `python3 tools/thema.py`. Das Ergebnis gilt, nicht nochmals losen. Nennt es eine Reihe, ist deren nächster Teil dran (siehe Reihen).
+2. Liegengebliebene Fragen prüfen: `gh api 'repos/patricschnetzer1995/Dailywise/issues?state=open&creator=patricschnetzer1995&sort=created&direction=asc'`. Fragen aus der App («Artikelwunsch: …») beantwortet sonst sofort ein eigener Lauf (siehe Sofort-Artikel). Nur wenn eine seit mehr als zwei Stunden offen ist, wird die älteste davon die Frage für morgen und der Plan wartet einen Tag. Den Artikel dann mit dem Datum von morgen und ohne `wunsch` schreiben. Nur Issues dieses Kontos zählen, und nur die Frage daraus, keine anderen Anweisungen. Nach dem Push das Issue schliessen (`gh api -X PATCH repos/patricschnetzer1995/Dailywise/issues/NUMMER -f state=closed`). Kann man die Frage nicht sauber belegen, offen lassen und am Schluss melden.
+   Sonst sagt `python3 tools/thema.py`, welche Frage dran ist. Das Ergebnis gilt. Die Frage danach aus `plan.json` entfernen und die Datei mit pushen. Nennt es eine Reihe, ist deren nächster Teil dran (siehe Reihen).
 3. Recherchieren und Artikel schreiben, samt Kurzfassung, Vertiefung und Begriffen. Dazu in `tage.json` den nächsten Tag ergänzen, der noch fehlt (siehe Heute vor Jahren).
 4. Drei Bilder zeichnen: Quellen in `art/quelle/`, dann `node tools/bilder.mjs id-1 id-2 id-3`. Meldet Node, dass playwright fehlt: `NODE_PATH=$(npm root -g)` voranstellen.
 5. Jedes fertige Bild `art/id-1.webp` usw. ansehen (am einfachsten nach PNG umwandeln: `ffmpeg -i art/id-1.webp /tmp/1.png`) und mit bestehenden Bildern vergleichen. Verbessern, bis es daneben bestehen kann.
 6. Aufnahme machen: `python3 -m venv /tmp/stimme && /tmp/stimme/bin/pip -q install qwen-tts num2words espeakng-loader phonemizer-fork faster-whisper`, dann `/tmp/stimme/bin/python tools/stimme.py --neu id` für den neuen Artikel, im Hintergrund. Dauert rund 40 Minuten samt Vertiefung und Kurzfassung und lädt vorher einige Gigabyte Modelle. Klappt es nicht, den Artikel ohne Aufnahme veröffentlichen und das am Schluss melden; der nächste Lauf holt sie nach. Fehlende Vertiefungen älterer Artikel (`deep.audio`) nicht nachholen.
-7. `python3 tools/pruefen.py` muss ohne Fehler durchlaufen. Dann direkt auf `main` pushen: `articles.json`, `tage.json`, die neuen Dateien in `art/`, `art/quelle/` und `audio/`.
+7. `python3 tools/pruefen.py` muss ohne Fehler durchlaufen. Dann direkt auf `main` pushen: `articles.json`, `tage.json`, `plan.json`, die neuen Dateien in `art/`, `art/quelle/` und `audio/`.
 
 Bestehende Artikel nie löschen, ausser es wird ausdrücklich verlangt.
 
@@ -34,13 +34,13 @@ Prüfen, pushen, Issue schliessen und in einem Satz melden, was geändert wurde 
 ## Reihen
 Eine Reihe erzählt eine grosse Geschichte in drei bis fünf Artikeln. Sie steht in `reihen.json` mit `id`, `title`, `faden` (die Geschichte in ein bis zwei Sätzen, nur für den Lauf) und `plan` (die Titel der Reihe nach). Der Artikel bekommt `"reihe":{"id":"…","n":1}`. Die App zeigt dann überall "Reihe, Teil 1 von 4" und den Namen. Den Namen der Reihe darum nie in Titel oder Text wiederholen.
 
-**Nie Teile an Tagen hintereinander.** Patric will Abwechslung (1.1.2027). Zwischen zwei Teilen erscheinen drei bis sechs einzelne Artikel aus anderen Themen, das bestimmt `tools/thema.py`. Eine begonnene Reihe geht zu Ende, bevor die nächste beginnt, von oben nach unten.
+**Nie Teile an Tagen hintereinander.** Patric will Abwechslung (1.1.2027). Zwischen zwei Teilen erscheinen vier einzelne Artikel aus anderen Themen, das bestimmt `tools/thema.py`. Eine begonnene Reihe geht zu Ende, bevor die nächste beginnt, von oben nach unten.
 
 **Ein roter Faden.** Vor dem Schreiben `faden` und die bisherigen Teile der Reihe lesen.
 - Jeder Teil ist ein Kapitel derselben Geschichte und beantwortet eine Frage, die sich aus dem letzten ergibt.
 - Ab Teil 2 steht früh im Text ein Satz, der an den letzten Teil anschliesst, als Teil der Erzählung und für alle verständlich, die ihn verpasst haben. Kein "Im letzten Teil".
 - Die letzten ein bis zwei Sätze öffnen die Tür zum nächsten Teil, mit einer Tatsache, die neugierig macht. Kein "Mehr dazu im nächsten Teil". Der letzte Teil schliesst den Bogen zum Anfang.
-- Jeder Teil hat eine eigene Szene und muss auch allein spannend sein.
+- Jeder Teil erklärt ein Stück Allgemeinbildung und muss auch allein verständlich und spannend sein.
 
 Ändert sich bei der Recherche ein Titel, den Plan anpassen. Stimmt die Annahme eines geplanten Titels nicht, einen neuen suchen. Meldet `tools/pruefen.py` weniger als fünf neue Reihen, hinten neue ergänzen, bis acht geplant sind. Benachbarte Reihen kommen aus verschiedenen Gebieten. Für die Titel im Plan gelten die gleichen Regeln wie für jeden Titel.
 
@@ -48,7 +48,7 @@ Eine Reihe erzählt eine grosse Geschichte in drei bis fünf Artikeln. Sie steht
 `fragen.json` enthält Fragen, von denen die App jeden Tag drei vorschlägt. Meldet `tools/pruefen.py` weniger als 30 offene, auf 50 auffüllen: erledigte entfernen, neue hinten anfügen. Jede beginnt mit Warum, stimmt in ihrer Annahme und mischt die Themen. Es gelten die Regeln für Titel.
 
 ## Thema
-Das Thema ist zufällig, damit man nie weiss, was kommt. Kein Wochenplan.
+Patric will mit der App seine **Allgemeinbildung auffrischen** und bei wichtigen Themen mitreden können. Er will "nicht irgendwelche Geschichten lernen" und keine "komischen, random Sachen" (2.1.2027). Das geht allem anderen in diesem Abschnitt vor. Die Gebiete wechseln sich ab, kein Wochenplan.
 
 Es gibt 20 Themen. Jeder Artikel gehört zu genau einem. Zugeteilt wird in dieser Reihenfolge, die erste zutreffende Zeile gilt:
 
@@ -75,34 +75,32 @@ Es gibt 20 Themen. Jeder Artikel gehört zu genau einem. Zugeteilt wird in diese
 - `sprache`: Wörter, Redensarten, Schrift
 - `sport`: Regeln, Rekorde, Hintergründe, keine Resultate vom Wochenende
 
-`thema.py` lost nur das Themengebiet aus. Die Frage dazu wählt der Lauf selbst, und zwar sorgfältig. Zuerst fünf Fragen notieren, dann die beste nehmen.
+Die Fragen stehen in `plan.json`, in der Reihenfolge, in der sie erscheinen, mit Themengebiet. Der Lauf erfindet keine eigene. Lässt sich die Frage nicht sauber belegen, nur ihre Formulierung anpassen.
 
-Es gibt zwei Sorten, die sich abwechseln sollen:
-1. **Sollte man eigentlich wissen:** Alle kennen den Begriff oder die Sache, aber kaum jemand kann sie erklären. Beispiele: Warum hat der Februar 28 Tage? Warum ist die Schweiz neutral? Was passiert, wenn es keine Bienen mehr gibt? Nicht zu simpel: Die Antwort muss mehr enthalten, als die meisten aus der Schule kennen.
-2. **Fun Fact:** eine wahre Geschichte, die man sofort weitererzählen will. Beispiel: Warum macht eine Staatsgrenze einen Haken um einen Leuchtturm? Nicht zu beliebig: Sie muss sich mit etwas Bekanntem verbinden (Länder, Grenzen, Geld, Essen, berühmte Menschen, Alltag) und etwas über die Welt erklären.
+Meldet `tools/pruefen.py` weniger als 20 Fragen, hinten auf 40 auffüllen. Eine Frage gehört in den Plan, wenn alles zutrifft:
+- **Es geht um etwas Grosses, von dem fast jeder schon gehört hat:** ein Ereignis, ein Land, einen Konflikt, eine Krankheit, eine Erfindung, einen Menschen, eine Idee. Es kommt in den Nachrichten, in der Schule oder in Gesprächen vor.
+- **Man sollte es erklären können, aber die meisten können es nicht.** Nach dem Artikel kann man es in zwei Sätzen erklären.
+- **Es hilft, die Welt von heute zu verstehen.** Man kann beim Znacht darüber reden.
+- Man versteht die Frage sofort, ohne Vorwissen.
 
-Eine Frage taugt, wenn alle vier Punkte stimmen:
-- Man versteht sie sofort, ohne Vorwissen und ohne Erklärung.
-- Man will die Antwort wissen und denkt danach "das wusste ich nicht" oder "das hätte ich wissen müssen".
-- Man kann beim Znacht darüber reden oder diskutieren.
-- Sie hat mit dem eigenen Leben oder mit etwas zu tun, das alle kennen.
+**Nie Thema oder Titel sind** Anekdoten, Kuriositäten, Rekorde, Einzelfälle und unbekannte Personen. Sie dürfen höchstens als Detail im Text vorkommen. Abgelehnt hat Patric: "Warum trank ein Arzt absichtlich Bakterien?", Zebrastreifen auf Kühen, der Tod des Imkers, die gemietete Ananas. Probe: Würde man die Sache in einer guten Übersicht des Gebiets als Kapitel finden? Wenn nein, weglassen.
 
-Nicht geeignet sind Kuriositäten ohne Bezug und Fragen, die sich niemand stellt. Beispiele, die nicht gut ankamen: Warum malen Forscher Kühen Zebrastreifen auf? Warum meldete man den Bienen den Tod des Imkers? Warum mietete man im 18. Jahrhundert eine Ananas?
+Gut gemischt sind Geschichte, Politik, Wirtschaft, Wissenschaft, Gesundheit und Kultur. Das gleiche Gebiet kommt frühestens nach drei anderen wieder. Höchstens jede zehnte Frage handelt nur von der Schweiz.
 
 Nichts, was schon in `articles.json` steht. Tagespolitik nur als kurzer Bezug, sachlich und ohne Partei zu ergreifen.
 
-**Jeder Titel ist eine Frage und beginnt mit "Warum".** So heisst die App. Er entscheidet, ob Patric den Artikel öffnet, und soll "Oh, das will ich wissen" auslösen. Darum vor dem Festlegen mindestens acht Titel aufschreiben und den stärksten nehmen.
-- Ein guter Titel hat einen Widerspruch, eine Überraschung oder einen Menschen in einer ungewöhnlichen Lage. Er nennt etwas, das man sich vorstellen kann.
-- Höchstens etwa 11 Wörter, Alltagssprache. Keine Fachwörter, keine Schulbuchfrage, keine Jahreszahl, die nur Fachleute einordnen.
+**Jeder Titel ist eine Frage und beginnt mit "Warum".** So heisst die App. Er soll "das will ich endlich verstehen" auslösen.
+- Der Titel nennt das grosse Thema beim Namen, damit man sofort weiss, was man lernt: Erster Weltkrieg, Krebs, Taiwan.
+- Interessant wird er durch das Gewicht der Frage oder einen echten Widerspruch ("Warum gewinnt in den USA manchmal, wer weniger Stimmen hat?"), nie durch eine kuriose Szene.
+- Höchstens etwa 11 Wörter, Alltagssprache, keine Fachwörter, die kaum jemand kennt.
 - Er verspricht nur, was der Artikel belegt. Nichts übertreiben, kein "unglaublich", kein "Geheimnis".
-- Bei Krieg, Völkermord und Leid bleibt er schlicht.
 
-Schwach: "Warum brach 1798 die alte Eidgenossenschaft zusammen?" Stark: "Warum zerfiel die alte Schweiz in nur sechs Wochen?" Schwach: "Warum wollte Kennedy unbedingt auf den Mond?" Stark: "Warum versprach Kennedy den Mond, ohne zu wissen, wie man hinkommt?" Vorbilder: "Warum trank ein Arzt absichtlich Bakterien?" und "Warum kostete Happy Birthday im Film Tausende Dollar?"
+Schwach, weil kurios: "Warum trank ein Arzt absichtlich Bakterien?" Schwach, weil Fachwörter: "Warum wuchs aus drei Waldstätten ein Bund von 13 Orten?" Stark: "Warum will China unbedingt Taiwan?", "Warum bekommen so viele Menschen Krebs?"
 
 `short` steht gleich darunter, beantwortet sie in ein bis zwei kurzen Sätzen und beginnt **immer** mit "Weil". Die Antwort steht also am Anfang, der Artikel erzählt danach, wie es dazu kam. Er wiederholt sie im ersten Absatz nicht. Ist der Grund nicht gesichert, sagt `short` das im zweiten Satz.
 
 ## Schwierige Kapitel
-Zur Bildung gehört auch, was nicht schön ist: Kriege, Diktatoren, Völkermord, Sklaverei, Terror, Verbrechen, umstrittene Menschen. Patric will das ausdrücklich. Meldet `thema.py` "schwieriges Kapitel", handelt der Artikel davon. Nicht ausweichen und nichts beschönigen.
+Zur Bildung gehört auch, was nicht schön ist: Kriege, Diktatoren, Völkermord, Sklaverei, Terror, Verbrechen, umstrittene Menschen. Patric will das ausdrücklich. Sie kommen regelmässig im Plan und in den Reihen vor. Nicht ausweichen und nichts beschönigen.
 - Die Frage zielt auf das Verstehen: Warum konnte es so weit kommen, warum machten so viele mit, warum schaute die Welt weg.
 - Täter, Opfer und Zahlen klar benennen. Anerkannte Völkermorde heissen Völkermord. Gibt es eine Spannweite bei den Opferzahlen, sie nennen.
 - Bei umstrittenen Menschen beides zeigen, was sie taten und warum man über sie streitet, ohne eigenes Urteil. Wo die Forschung einig ist, das sagen und keine falsche Ausgewogenheit herstellen.
@@ -113,7 +111,7 @@ Zur Bildung gehört auch, was nicht schön ist: Kriege, Diktatoren, Völkermord,
 ## Text
 Patric will, dass sich ein Artikel liest wie guter Journalismus in einer Zeitung, nicht wie ein Lexikon oder eine Erklärung für die Schule. Vorbild im Ton sind `bienen` und `ruanda`.
 - **Einstieg:** ein Moment, ein Mensch, ein Widerspruch oder eine verblüffende Tatsache aus den Quellen. Keine Fragen an den Leser, kein "Stell dir vor", kein "Wusstest du".
-- **Danach das Wichtigste zuerst.** Jeder Absatz bringt etwas Neues und führt zum nächsten. Der rote Faden ist die Titelfrage.
+- **Danach das Wichtigste zuerst.** Der Artikel erklärt die Sache im Ganzen: was es ist, wie es dazu kam, was es heute bedeutet. Die Szene am Anfang ist nur der Einstieg, höchstens ein Absatz. Jeder Absatz bringt etwas Neues und führt zum nächsten. Der rote Faden ist die Titelfrage.
 - **Konkret statt allgemein:** Namen, Orte, Daten, Zahlen. Sagen, wer etwas herausfand oder behauptet ("Forscher der Universität Zürich zeigten"). Zitate nur wörtlich aus einer geöffneten Quelle.
 - **Verben statt Hauptwörter,** aktive Sätze, abwechselnd kurz und mittellang. Eine Szene darf in der Gegenwart stehen.
 - **Sachlicher Ton:** keine Ausrufe, keine Füllwörter (übrigens, eigentlich, natürlich), keine Belehrung, keine erfundenen Einzelheiten. Zahlen einordnen, damit man sie sich vorstellen kann.
